@@ -3,13 +3,13 @@
  "county_name": "Ocean County",
  "state_name": "New Jersey",
  "framework_version": "v5.5.0",
- "build_timestamp": "2026-11-30T18:57:42Z",
+ "build_timestamp": "2026-12-02T01:59:25Z",
  "build_mode": "PARTIAL_BUILD",
- "total_leads": 4231,
+ "total_leads": 4245,
  "lead_counts_by_signal": {
   "foreclosure_sale_scheduled": 249,
   "foreclosure_notice_published": 2,
-  "probate_filing_recent": 3476,
+  "probate_filing_recent": 3490,
   "tax_default_brick": 504
  },
  "hls_brick_status": {
@@ -30,8 +30,8 @@
  },
  "tax_board_detail_indexed": 10,
  "lead_counts_by_status": {
-  "APPROVED_FOR_DASHBOARD": 589,
-  "REVIEW_REQUIRED": 3642
+  "APPROVED_FOR_DASHBOARD": 579,
+  "REVIEW_REQUIRED": 3666
  },
  "parcel_join": {
   "hits": 23,
@@ -59,7 +59,7 @@
     "OWNER_STATUS"
    ],
    "source_role": "BLOCKED_SOURCE",
-   "reported_at": "2026-11-30T18:56:53Z",
+   "reported_at": "2026-12-02T01:58:13Z",
    "v5_5_0_recon_anchor": "runs/ocean_nj/recon/source_of_record_matrix.json#sources"
   },
   {
@@ -76,7 +76,7 @@
     "RECORDED_EVENT"
    ],
    "source_role": "BLOCKED_SOURCE",
-   "reported_at": "2026-11-30T18:56:53Z",
+   "reported_at": "2026-12-02T01:58:13Z",
    "v5_5_0_recon_anchor": "runs/ocean_nj/recon/source_of_record_matrix.json#sources"
   },
   {
@@ -94,7 +94,7 @@
     "TAX_DEFAULT"
    ],
    "source_role": "BLOCKED_SOURCE",
-   "reported_at": "2026-11-30T18:56:53Z",
+   "reported_at": "2026-12-02T01:58:13Z",
    "v5_5_0_recon_anchor": "runs/ocean_nj/recon/source_of_record_matrix.json#sources"
   },
   {
@@ -109,7 +109,7 @@
    ],
    "intended_lead_origins": [],
    "source_role": "BLOCKED_SOURCE",
-   "reported_at": "2026-11-30T18:56:53Z",
+   "reported_at": "2026-12-02T01:58:13Z",
    "v5_5_0_recon_anchor": "runs/ocean_nj/recon/source_of_record_matrix.json#sources"
   }
  ],
@@ -122843,9 +122843,9 @@
   {
    "lead_id": "sheriff_foreclosure:CH_780272",
    "lead_origin_type": "RECORDED_EVENT",
-   "primary_event_date": "2026-12-01",
+   "primary_event_date": "2026-12-15",
    "scheduled_event_category": "UPCOMING_SALE",
-   "qualification_status": "QUALIFIED",
+   "qualification_status": "REVIEW_REQUIRED",
    "source_ids": [
     "sheriff_foreclosure",
     "njogis_parcels_modiv"
@@ -122860,10 +122860,10 @@
    "chancery_docket": "CH 780272",
    "plaintiff": "PINGORA LOAN SERVICING, LLC",
    "defendant_name": "NICOLE GENCARELLI, ET ALS",
-   "upset_amount": 244019.15,
+   "upset_amount": 244535.74,
    "sale_date": "2026-12-01",
-   "adjournment_date": null,
-   "sheriff_status": null,
+   "adjournment_date": "2026-12-15",
+   "sheriff_status": "ADJOURNED UNTIL",
    "attorney_firm": "KML LAW GROUP, P.C.",
    "attorney_phone": "215-627-1322",
    "property_address": "125 SOUTH COMMODORE DRIVE LITTLE EGG",
@@ -132489,7 +132489,7 @@
    "lead_id": "sheriff_foreclosure:CH_780230",
    "lead_origin_type": "RECORDED_EVENT",
    "primary_event_date": "2026-12-01",
-   "scheduled_event_category": "UPCOMING_SALE",
+   "scheduled_event_category": "PAST_SALE",
    "qualification_status": "QUALIFIED",
    "source_ids": [
     "sheriff_foreclosure",
@@ -132499,7 +132499,7 @@
     "sheriff_foreclosure:CH_780230",
     "njogis_parcels_modiv:1519_99.346_1"
    ],
-   "lead_status": "APPROVED_FOR_DASHBOARD",
+   "lead_status": "REVIEW_REQUIRED",
    "doc_type": "sheriff_sale_listing",
    "distress_signal": "foreclosure_sale_scheduled",
    "chancery_docket": "CH 780230",
@@ -156556,7 +156556,7 @@
    "lead_id": "sheriff_foreclosure:CH_773241",
    "lead_origin_type": "RECORDED_EVENT",
    "primary_event_date": "2026-12-01",
-   "scheduled_event_category": "UPCOMING_SALE",
+   "scheduled_event_category": "PAST_SALE",
    "qualification_status": "QUALIFIED",
    "source_ids": [
     "sheriff_foreclosure",
@@ -156566,7 +156566,7 @@
     "sheriff_foreclosure:CH_773241",
     "njogis_parcels_modiv:1506_42_1098"
    ],
-   "lead_status": "APPROVED_FOR_DASHBOARD",
+   "lead_status": "REVIEW_REQUIRED",
    "doc_type": "sheriff_sale_listing",
    "distress_signal": "foreclosure_sale_scheduled",
    "chancery_docket": "CH 773241",
@@ -158761,7 +158761,7 @@
    "lead_id": "sheriff_foreclosure:CH_780733",
    "lead_origin_type": "RECORDED_EVENT",
    "primary_event_date": "2026-12-01",
-   "scheduled_event_category": "UPCOMING_SALE",
+   "scheduled_event_category": "PAST_SALE",
    "qualification_status": "QUALIFIED",
    "source_ids": [
     "sheriff_foreclosure"
@@ -158769,7 +158769,7 @@
    "evidence_ids": [
     "sheriff_foreclosure:CH_780733"
    ],
-   "lead_status": "APPROVED_FOR_DASHBOARD",
+   "lead_status": "REVIEW_REQUIRED",
    "doc_type": "sheriff_sale_listing",
    "distress_signal": "foreclosure_sale_scheduled",
    "chancery_docket": "CH 780733",
@@ -159468,7 +159468,7 @@
    "lead_id": "sheriff_foreclosure:CH_780738",
    "lead_origin_type": "RECORDED_EVENT",
    "primary_event_date": "2026-12-01",
-   "scheduled_event_category": "UPCOMING_SALE",
+   "scheduled_event_category": "HISTORICAL_CONTEXT_ONLY",
    "qualification_status": "QUALIFIED",
    "source_ids": [
     "sheriff_foreclosure",
@@ -159478,16 +159478,16 @@
     "sheriff_foreclosure:CH_780738",
     "njogis_parcels_modiv:1515_150.06_25"
    ],
-   "lead_status": "APPROVED_FOR_DASHBOARD",
+   "lead_status": "REVIEW_REQUIRED",
    "doc_type": "sheriff_sale_listing",
    "distress_signal": "foreclosure_sale_scheduled",
    "chancery_docket": "CH 780738",
    "plaintiff": "THE BANK OF NEW YORK MELLON F/K/A T",
    "defendant_name": "GARY MILLER, ET ALS",
-   "upset_amount": 193612.22,
+   "upset_amount": 185965.33,
    "sale_date": "2026-12-01",
    "adjournment_date": null,
-   "sheriff_status": null,
+   "sheriff_status": "CANCELLATION",
    "attorney_firm": null,
    "attorney_phone": null,
    "property_address": "56 CAREY STREET",
@@ -175769,9 +175769,9 @@
   {
    "lead_id": "sheriff_foreclosure:CH_780619",
    "lead_origin_type": "RECORDED_EVENT",
-   "primary_event_date": "2026-12-01",
+   "primary_event_date": "2027-01-05",
    "scheduled_event_category": "UPCOMING_SALE",
-   "qualification_status": "QUALIFIED",
+   "qualification_status": "REVIEW_REQUIRED",
    "source_ids": [
     "sheriff_foreclosure",
     "njogis_parcels_modiv"
@@ -175786,10 +175786,10 @@
    "chancery_docket": "CH 780619",
    "plaintiff": "U.S. BANK NATIONAL ASSOCIATION, AS",
    "defendant_name": "ELIZABETH KRALJEV-VARELLAS, ETC., ET ALS",
-   "upset_amount": 383210.99,
+   "upset_amount": 385413.27,
    "sale_date": "2026-12-01",
-   "adjournment_date": null,
-   "sheriff_status": null,
+   "adjournment_date": "2027-01-05",
+   "sheriff_status": "ADJOURNED UNTIL",
    "attorney_firm": "ROBERTSON ANSCHUTZ SCHNEID CRANE & PARTNERS PLLC.",
    "attorney_phone": "973-575-0707",
    "property_address": "4 CHIPPEWA RD TOMS",
@@ -176135,9 +176135,9 @@
   {
    "lead_id": "sheriff_foreclosure:CH_780754",
    "lead_origin_type": "RECORDED_EVENT",
-   "primary_event_date": "2026-12-01",
+   "primary_event_date": "2027-01-19",
    "scheduled_event_category": "UPCOMING_SALE",
-   "qualification_status": "QUALIFIED",
+   "qualification_status": "REVIEW_REQUIRED",
    "source_ids": [
     "sheriff_foreclosure"
    ],
@@ -176150,10 +176150,10 @@
    "chancery_docket": "CH 780754",
    "plaintiff": "WELLS FARGO BANK, N.A. SBM TO WELLS",
    "defendant_name": "ANTHONY DIPASTINA, ET ALS",
-   "upset_amount": 353157.92,
+   "upset_amount": 356021.71,
    "sale_date": "2026-12-01",
-   "adjournment_date": null,
-   "sheriff_status": null,
+   "adjournment_date": "2027-01-19",
+   "sheriff_status": "ADJOURNED UNTIL",
    "attorney_firm": "ROBERTSON ANSCHUTZ SCHNEID CRANE & PARTNERS PLLC.",
    "attorney_phone": "973-575-0707",
    "property_address": "101 PKWY PT.PLEASANT",
@@ -176637,7 +176637,7 @@
    "lead_id": "sheriff_foreclosure:CH_780759",
    "lead_origin_type": "RECORDED_EVENT",
    "primary_event_date": "2026-12-01",
-   "scheduled_event_category": "UPCOMING_SALE",
+   "scheduled_event_category": "HISTORICAL_CONTEXT_ONLY",
    "qualification_status": "QUALIFIED",
    "source_ids": [
     "sheriff_foreclosure",
@@ -176647,16 +176647,16 @@
     "sheriff_foreclosure:CH_780759",
     "njogis_parcels_modiv:1515_524.03_16"
    ],
-   "lead_status": "APPROVED_FOR_DASHBOARD",
+   "lead_status": "REVIEW_REQUIRED",
    "doc_type": "sheriff_sale_listing",
    "distress_signal": "foreclosure_sale_scheduled",
    "chancery_docket": "CH 780759",
    "plaintiff": "FAIRWAYS AT LAKE RIDGE HOMEOWNERS A",
    "defendant_name": "JOSEPH J. KULBACKY, ETC., ET ALS",
-   "upset_amount": 11068.16,
+   "upset_amount": 10744.28,
    "sale_date": "2026-12-01",
    "adjournment_date": null,
-   "sheriff_status": null,
+   "sheriff_status": "CANCELLATION",
    "attorney_firm": "MCGOVERN LEGAL SERVICES, LLC.",
    "attorney_phone": "732-246-1221",
    "property_address": "87 FOXWOOD ROAD",
@@ -209334,7 +209334,7 @@
    "lead_id": "sheriff_foreclosure:CH_780024",
    "lead_origin_type": "RECORDED_EVENT",
    "primary_event_date": "2026-12-01",
-   "scheduled_event_category": "UPCOMING_SALE",
+   "scheduled_event_category": "PAST_SALE",
    "qualification_status": "QUALIFIED",
    "source_ids": [
     "sheriff_foreclosure",
@@ -209344,7 +209344,7 @@
     "sheriff_foreclosure:CH_780024",
     "njogis_parcels_modiv:1508_360_7"
    ],
-   "lead_status": "APPROVED_FOR_DASHBOARD",
+   "lead_status": "REVIEW_REQUIRED",
    "doc_type": "sheriff_sale_listing",
    "distress_signal": "foreclosure_sale_scheduled",
    "chancery_docket": "CH 780024",
@@ -209405,9 +209405,9 @@
   {
    "lead_id": "sheriff_foreclosure:CH_780049",
    "lead_origin_type": "RECORDED_EVENT",
-   "primary_event_date": "2026-12-01",
+   "primary_event_date": "2026-12-15",
    "scheduled_event_category": "UPCOMING_SALE",
-   "qualification_status": "QUALIFIED",
+   "qualification_status": "REVIEW_REQUIRED",
    "source_ids": [
     "sheriff_foreclosure",
     "njogis_parcels_modiv"
@@ -209422,10 +209422,10 @@
    "chancery_docket": "CH 780049",
    "plaintiff": "NATIONSTAR MORTGAGE LLC",
    "defendant_name": "LINDA STOUT, ETC., ET ALS",
-   "upset_amount": 243184.25,
+   "upset_amount": 243668.95,
    "sale_date": "2026-12-01",
-   "adjournment_date": null,
-   "sheriff_status": null,
+   "adjournment_date": "2026-12-15",
+   "sheriff_status": "ADJOURNED UNTIL",
    "attorney_firm": "STERN, LAVINTHAL & FRANKENBERG, LLC.",
    "attorney_phone": "973-797-1100",
    "property_address": "531 ALFRED LANE TOMS",
@@ -209536,9 +209536,9 @@
   {
    "lead_id": "sheriff_foreclosure:CH_780190",
    "lead_origin_type": "RECORDED_EVENT",
-   "primary_event_date": "2026-12-01",
+   "primary_event_date": "2027-01-19",
    "scheduled_event_category": "UPCOMING_SALE",
-   "qualification_status": "QUALIFIED",
+   "qualification_status": "REVIEW_REQUIRED",
    "source_ids": [
     "sheriff_foreclosure",
     "njogis_parcels_modiv"
@@ -209553,10 +209553,10 @@
    "chancery_docket": "CH 780190",
    "plaintiff": "NATIONSTAR MORTGAGE LLC",
    "defendant_name": "MARK REME, ET UX, ET AL",
-   "upset_amount": 425219.08,
+   "upset_amount": 428268.97,
    "sale_date": "2026-12-01",
-   "adjournment_date": null,
-   "sheriff_status": null,
+   "adjournment_date": "2027-01-19",
+   "sheriff_status": "ADJOURNED UNTIL",
    "attorney_firm": "BROCK & SCOTT PLLC",
    "attorney_phone": "844-856-6646",
    "property_address": "11 JENNIFER WAY",
@@ -209688,9 +209688,9 @@
   {
    "lead_id": "sheriff_foreclosure:CH_780460",
    "lead_origin_type": "RECORDED_EVENT",
-   "primary_event_date": "2026-12-01",
+   "primary_event_date": "2027-02-02",
    "scheduled_event_category": "UPCOMING_SALE",
-   "qualification_status": "QUALIFIED",
+   "qualification_status": "REVIEW_REQUIRED",
    "source_ids": [
     "sheriff_foreclosure"
    ],
@@ -209703,10 +209703,10 @@
    "chancery_docket": "CH 780460",
    "plaintiff": "THE BANK OF NEW YORK MELLON, AS SUC",
    "defendant_name": "HARRY HARRISON, ET ALS",
-   "upset_amount": 362288.04,
+   "upset_amount": 365832.97,
    "sale_date": "2026-12-01",
-   "adjournment_date": null,
-   "sheriff_status": null,
+   "adjournment_date": "2027-02-02",
+   "sheriff_status": "ADJOURNED UNTIL",
    "attorney_firm": "BROCK & SCOTT PLLC",
    "attorney_phone": "844-856-6646",
    "property_address": "118 ARCHERTOWN RD PLUMSTED",
@@ -209759,7 +209759,7 @@
    "lead_id": "sheriff_foreclosure:CH_780583",
    "lead_origin_type": "RECORDED_EVENT",
    "primary_event_date": "2026-12-01",
-   "scheduled_event_category": "UPCOMING_SALE",
+   "scheduled_event_category": "HISTORICAL_CONTEXT_ONLY",
    "qualification_status": "QUALIFIED",
    "source_ids": [
     "sheriff_foreclosure",
@@ -209769,16 +209769,16 @@
     "sheriff_foreclosure:CH_780583",
     "njogis_parcels_modiv:1517_325_22.07"
    ],
-   "lead_status": "APPROVED_FOR_DASHBOARD",
+   "lead_status": "REVIEW_REQUIRED",
    "doc_type": "sheriff_sale_listing",
    "distress_signal": "foreclosure_sale_scheduled",
    "chancery_docket": "CH 780583",
    "plaintiff": "U.S. BANK NATIONAL ASSOCIATION",
    "defendant_name": "DELIA E. PADILLA, ET VIR, ET ALS",
-   "upset_amount": 287847.5,
+   "upset_amount": 276324.76,
    "sale_date": "2026-12-01",
    "adjournment_date": null,
-   "sheriff_status": null,
+   "sheriff_status": "CANCELLATION",
    "attorney_firm": "MCCALLA RAYMER LEIBERT PIERCE, LLP",
    "attorney_phone": "732-902-5399",
    "property_address": "10 OSBORN COURT LITTLE EGG",
@@ -209934,9 +209934,9 @@
   {
    "lead_id": "sheriff_foreclosure:CH_780623",
    "lead_origin_type": "RECORDED_EVENT",
-   "primary_event_date": "2026-12-01",
+   "primary_event_date": "2027-01-05",
    "scheduled_event_category": "UPCOMING_SALE",
-   "qualification_status": "QUALIFIED",
+   "qualification_status": "REVIEW_REQUIRED",
    "source_ids": [
     "sheriff_foreclosure"
    ],
@@ -209949,10 +209949,10 @@
    "chancery_docket": "CH 780623",
    "plaintiff": "SILVER RIDGE PARK ASSOCIATION, INC.",
    "defendant_name": "STEPHEN SCHROEDER",
-   "upset_amount": 13971.53,
+   "upset_amount": 14024.2,
    "sale_date": "2026-12-01",
-   "adjournment_date": null,
-   "sheriff_status": null,
+   "adjournment_date": "2027-01-05",
+   "sheriff_status": "ADJOURNED UNTIL",
    "attorney_firm": null,
    "attorney_phone": null,
    "property_address": "48 CAMBRIDGE COURT TOMS",
@@ -210004,9 +210004,9 @@
   {
    "lead_id": "sheriff_foreclosure:CH_780799",
    "lead_origin_type": "RECORDED_EVENT",
-   "primary_event_date": "2026-12-01",
+   "primary_event_date": "2027-02-02",
    "scheduled_event_category": "UPCOMING_SALE",
-   "qualification_status": "QUALIFIED",
+   "qualification_status": "REVIEW_REQUIRED",
    "source_ids": [
     "sheriff_foreclosure"
    ],
@@ -210019,10 +210019,10 @@
    "chancery_docket": "CH 780799",
    "plaintiff": "LAKEVIEW LOAN SERVICING, LLC",
    "defendant_name": "RAMON VEGA, ET ALS",
-   "upset_amount": 257619.9,
+   "upset_amount": 260201.36,
    "sale_date": "2026-12-01",
-   "adjournment_date": null,
-   "sheriff_status": null,
+   "adjournment_date": "2027-02-02",
+   "sheriff_status": "ADJOURNED UNTIL",
    "attorney_firm": "MCCALLA RAYMER LEIBERRT PIERCE LLP",
    "attorney_phone": "732-902-5399",
    "property_address": "1401 OAKDALE STREET TOMS",
@@ -210074,9 +210074,9 @@
   {
    "lead_id": "sheriff_foreclosure:CH_780800",
    "lead_origin_type": "RECORDED_EVENT",
-   "primary_event_date": "2026-12-01",
+   "primary_event_date": "2027-01-05",
    "scheduled_event_category": "UPCOMING_SALE",
-   "qualification_status": "QUALIFIED",
+   "qualification_status": "REVIEW_REQUIRED",
    "source_ids": [
     "sheriff_foreclosure",
     "njogis_parcels_modiv"
@@ -210091,10 +210091,10 @@
    "chancery_docket": "CH 780800",
    "plaintiff": "CITIGROUP MORTGAGE LOAN TRUST 2024-",
    "defendant_name": "CHANA MIRIAM KESSERMAN",
-   "upset_amount": 267649.45,
+   "upset_amount": 269188.71,
    "sale_date": "2026-12-01",
-   "adjournment_date": null,
-   "sheriff_status": null,
+   "adjournment_date": "2027-01-05",
+   "sheriff_status": "ADJOURNED UNTIL",
    "attorney_firm": "FEIN, SUCH, KAHN & SHEPARD, PC",
    "attorney_phone": "973-538-4700",
    "property_address": "149 LUCY ROAD",
@@ -210378,9 +210378,9 @@
   {
    "lead_id": "sheriff_foreclosure:CH_780802",
    "lead_origin_type": "RECORDED_EVENT",
-   "primary_event_date": "2026-12-01",
+   "primary_event_date": "2027-01-05",
    "scheduled_event_category": "UPCOMING_SALE",
-   "qualification_status": "QUALIFIED",
+   "qualification_status": "REVIEW_REQUIRED",
    "source_ids": [
     "sheriff_foreclosure",
     "njogis_parcels_modiv"
@@ -210395,10 +210395,10 @@
    "chancery_docket": "CH 780802",
    "plaintiff": "LEISURE VILLAGE EAST ASSOCIATION, I",
    "defendant_name": "CHRISTOPHER FLEMING",
-   "upset_amount": 14618.86,
+   "upset_amount": 14706.71,
    "sale_date": "2026-12-01",
-   "adjournment_date": null,
-   "sheriff_status": null,
+   "adjournment_date": "2027-01-05",
+   "sheriff_status": "ADJOURNED UNTIL",
    "attorney_firm": "MCGOVERN LEGAL SERVICES, LLC.",
    "attorney_phone": "732-246-1221",
    "property_address": "1150B ARGYLL CIRCLE",
@@ -210484,9 +210484,9 @@
   {
    "lead_id": "sheriff_foreclosure:CH_780803",
    "lead_origin_type": "RECORDED_EVENT",
-   "primary_event_date": "2026-12-01",
+   "primary_event_date": "2026-12-15",
    "scheduled_event_category": "UPCOMING_SALE",
-   "qualification_status": "QUALIFIED",
+   "qualification_status": "REVIEW_REQUIRED",
    "source_ids": [
     "sheriff_foreclosure",
     "njogis_parcels_modiv"
@@ -210501,10 +210501,10 @@
    "chancery_docket": "CH 780803",
    "plaintiff": "LEISURE VILLAGE EAST ASSOCIATION, I",
    "defendant_name": "RUTH SHALITT, ETC., ET AL",
-   "upset_amount": 43583.6,
+   "upset_amount": 43714.1,
    "sale_date": "2026-12-01",
-   "adjournment_date": null,
-   "sheriff_status": null,
+   "adjournment_date": "2026-12-15",
+   "sheriff_status": "ADJOURNED UNTIL",
    "attorney_firm": "MCGOVERN LEGAL SERVICES, LLC.",
    "attorney_phone": "732-246-1221",
    "property_address": "1122A ARGYLL CIRCLE",
@@ -211024,9 +211024,9 @@
   {
    "lead_id": "sheriff_foreclosure:CH_780807",
    "lead_origin_type": "RECORDED_EVENT",
-   "primary_event_date": "2026-12-01",
+   "primary_event_date": "2027-01-05",
    "scheduled_event_category": "UPCOMING_SALE",
-   "qualification_status": "QUALIFIED",
+   "qualification_status": "REVIEW_REQUIRED",
    "source_ids": [
     "sheriff_foreclosure",
     "njogis_parcels_modiv"
@@ -211041,10 +211041,10 @@
    "chancery_docket": "CH 780807",
    "plaintiff": "LAKEVIEW LOAN SERVICING, LLC",
    "defendant_name": "THOMAS J. SCANLON JR, ET ALS",
-   "upset_amount": 314613.72,
+   "upset_amount": 316529.84,
    "sale_date": "2026-12-01",
-   "adjournment_date": null,
-   "sheriff_status": null,
+   "adjournment_date": "2027-01-05",
+   "sheriff_status": "ADJOURNED UNTIL",
    "attorney_firm": "BROCK & SCOTT PLLC",
    "attorney_phone": "844-856-6646",
    "property_address": "477 COLORADO AVE WEST",
@@ -211220,7 +211220,7 @@
    "lead_id": "sheriff_foreclosure:CH_780808",
    "lead_origin_type": "RECORDED_EVENT",
    "primary_event_date": "2026-12-01",
-   "scheduled_event_category": "UPCOMING_SALE",
+   "scheduled_event_category": "PAST_SALE",
    "qualification_status": "QUALIFIED",
    "source_ids": [
     "sheriff_foreclosure",
@@ -211230,7 +211230,7 @@
     "sheriff_foreclosure:CH_780808",
     "njogis_parcels_modiv:1519_102.24_29"
    ],
-   "lead_status": "APPROVED_FOR_DASHBOARD",
+   "lead_status": "REVIEW_REQUIRED",
    "doc_type": "sheriff_sale_listing",
    "distress_signal": "foreclosure_sale_scheduled",
    "chancery_docket": "CH 780808",
@@ -211350,7 +211350,7 @@
    "lead_id": "sheriff_foreclosure:CH_780809",
    "lead_origin_type": "RECORDED_EVENT",
    "primary_event_date": "2026-12-01",
-   "scheduled_event_category": "UPCOMING_SALE",
+   "scheduled_event_category": "PAST_SALE",
    "qualification_status": "QUALIFIED",
    "source_ids": [
     "sheriff_foreclosure",
@@ -211360,7 +211360,7 @@
     "sheriff_foreclosure:CH_780809",
     "njogis_parcels_modiv:1508_442.06_1"
    ],
-   "lead_status": "APPROVED_FOR_DASHBOARD",
+   "lead_status": "REVIEW_REQUIRED",
    "doc_type": "sheriff_sale_listing",
    "distress_signal": "foreclosure_sale_scheduled",
    "chancery_docket": "CH 780809",
@@ -211651,7 +211651,7 @@
    "lead_id": "sheriff_foreclosure:CH_780811",
    "lead_origin_type": "RECORDED_EVENT",
    "primary_event_date": "2026-12-01",
-   "scheduled_event_category": "UPCOMING_SALE",
+   "scheduled_event_category": "HISTORICAL_CONTEXT_ONLY",
    "qualification_status": "QUALIFIED",
    "source_ids": [
     "sheriff_foreclosure",
@@ -211661,16 +211661,16 @@
     "sheriff_foreclosure:CH_780811",
     "njogis_parcels_modiv:1531_44.82_4"
    ],
-   "lead_status": "APPROVED_FOR_DASHBOARD",
+   "lead_status": "REVIEW_REQUIRED",
    "doc_type": "sheriff_sale_listing",
    "distress_signal": "foreclosure_sale_scheduled",
    "chancery_docket": "CH 780811",
    "plaintiff": "WILMINGTON SAVINGS FUND SOCIETY, FS",
    "defendant_name": "JOHN MARKOWSKI, ET ALS",
-   "upset_amount": 255469.36,
+   "upset_amount": 246032.06,
    "sale_date": "2026-12-01",
    "adjournment_date": null,
-   "sheriff_status": null,
+   "sheriff_status": "CANCELLATION",
    "attorney_firm": "ROBERTSON ANSCHUTZ SCHNEID CRANE & PARTNERS PLLC.",
    "attorney_phone": "973-575-0707",
    "property_address": "232 NAVY LN",
@@ -214112,10 +214112,430 @@
    "owner_resolved": false,
    "owner_resolution_status": "DANIELS_LAW_REDACTED_AND_NO_PROBATE_ADDRESS",
    "enrichment_join_unavailable": true
+  },
+  {
+   "lead_id": "surrogate_probate:269741",
+   "lead_origin_type": "RECORDED_EVENT",
+   "additional_lead_origin_types": [
+    "OWNER_STATUS"
+   ],
+   "primary_event_date": "2026-09-24",
+   "qualification_status": "REVIEW_REQUIRED",
+   "source_ids": [
+    "surrogate_probate"
+   ],
+   "evidence_ids": [
+    "surrogate_probate:269741"
+   ],
+   "lead_status": "REVIEW_REQUIRED",
+   "doc_type": "probate_filing",
+   "distress_signal": "probate_filing_recent",
+   "probate_docket": "269741",
+   "probate_case_type": "Administration CTA",
+   "filed_date": "2026-09-24",
+   "decedent_name": "Noffsinger  Donald  A.",
+   "decedent_date_of_birth": "1929-04-18",
+   "decedent_date_of_death": "2026-05-12",
+   "property_city": "Lavallette",
+   "property_state": "NJ",
+   "owner_name": null,
+   "owner_resolved": false,
+   "owner_resolution_status": "DANIELS_LAW_REDACTED_AND_NO_PROBATE_ADDRESS",
+   "enrichment_join_unavailable": true
+  },
+  {
+   "lead_id": "surrogate_probate:270061",
+   "lead_origin_type": "RECORDED_EVENT",
+   "additional_lead_origin_types": [
+    "OWNER_STATUS"
+   ],
+   "primary_event_date": "2026-10-19",
+   "qualification_status": "REVIEW_REQUIRED",
+   "source_ids": [
+    "surrogate_probate"
+   ],
+   "evidence_ids": [
+    "surrogate_probate:270061"
+   ],
+   "lead_status": "REVIEW_REQUIRED",
+   "doc_type": "probate_filing",
+   "distress_signal": "probate_filing_recent",
+   "probate_docket": "270061",
+   "probate_case_type": "Administration",
+   "filed_date": "2026-10-19",
+   "decedent_name": "Schaefer Curt  E.",
+   "decedent_date_of_birth": "1959-07-06",
+   "decedent_date_of_death": "2026-08-11",
+   "property_city": "Manchester",
+   "property_state": "NJ",
+   "owner_name": null,
+   "owner_resolved": false,
+   "owner_resolution_status": "DANIELS_LAW_REDACTED_AND_NO_PROBATE_ADDRESS",
+   "enrichment_join_unavailable": true
+  },
+  {
+   "lead_id": "surrogate_probate:270623",
+   "lead_origin_type": "RECORDED_EVENT",
+   "additional_lead_origin_types": [
+    "OWNER_STATUS"
+   ],
+   "primary_event_date": "2026-11-30",
+   "qualification_status": "REVIEW_REQUIRED",
+   "source_ids": [
+    "surrogate_probate"
+   ],
+   "evidence_ids": [
+    "surrogate_probate:270623"
+   ],
+   "lead_status": "REVIEW_REQUIRED",
+   "doc_type": "probate_filing",
+   "distress_signal": "probate_filing_recent",
+   "probate_docket": "270623",
+   "probate_case_type": "Affidavit Next of Kin",
+   "filed_date": "2026-11-30",
+   "decedent_name": "Resnyk Lisa A.",
+   "decedent_date_of_birth": "1963-04-28",
+   "decedent_date_of_death": "2026-11-12",
+   "property_city": "Berkeley",
+   "property_state": "NJ",
+   "owner_name": null,
+   "owner_resolved": false,
+   "owner_resolution_status": "DANIELS_LAW_REDACTED_AND_NO_PROBATE_ADDRESS",
+   "enrichment_join_unavailable": true
+  },
+  {
+   "lead_id": "surrogate_probate:270625",
+   "lead_origin_type": "RECORDED_EVENT",
+   "additional_lead_origin_types": [
+    "OWNER_STATUS"
+   ],
+   "primary_event_date": "2026-11-30",
+   "qualification_status": "REVIEW_REQUIRED",
+   "source_ids": [
+    "surrogate_probate"
+   ],
+   "evidence_ids": [
+    "surrogate_probate:270625"
+   ],
+   "lead_status": "REVIEW_REQUIRED",
+   "doc_type": "probate_filing",
+   "distress_signal": "probate_filing_recent",
+   "probate_docket": "270625",
+   "probate_case_type": "Probate",
+   "filed_date": "2026-11-30",
+   "decedent_name": "Strutt Marcella M.",
+   "decedent_date_of_birth": "1941-04-15",
+   "decedent_date_of_death": "2025-05-01",
+   "property_city": "Point Pleasant Borough",
+   "property_state": "NJ",
+   "owner_name": null,
+   "owner_resolved": false,
+   "owner_resolution_status": "DANIELS_LAW_REDACTED_AND_NO_PROBATE_ADDRESS",
+   "enrichment_join_unavailable": true
+  },
+  {
+   "lead_id": "surrogate_probate:270628",
+   "lead_origin_type": "RECORDED_EVENT",
+   "additional_lead_origin_types": [
+    "OWNER_STATUS"
+   ],
+   "primary_event_date": "2026-11-30",
+   "qualification_status": "REVIEW_REQUIRED",
+   "source_ids": [
+    "surrogate_probate"
+   ],
+   "evidence_ids": [
+    "surrogate_probate:270628"
+   ],
+   "lead_status": "REVIEW_REQUIRED",
+   "doc_type": "probate_filing",
+   "distress_signal": "probate_filing_recent",
+   "probate_docket": "270628",
+   "probate_case_type": "Probate",
+   "filed_date": "2026-11-30",
+   "decedent_name": "Borio Edwina E.",
+   "decedent_date_of_birth": "1945-04-19",
+   "decedent_date_of_death": "2026-11-08",
+   "property_city": "Berkeley Township",
+   "property_state": "NJ",
+   "owner_name": null,
+   "owner_resolved": false,
+   "owner_resolution_status": "DANIELS_LAW_REDACTED_AND_NO_PROBATE_ADDRESS",
+   "enrichment_join_unavailable": true
+  },
+  {
+   "lead_id": "surrogate_probate:270633",
+   "lead_origin_type": "RECORDED_EVENT",
+   "additional_lead_origin_types": [
+    "OWNER_STATUS"
+   ],
+   "primary_event_date": "2026-12-01",
+   "qualification_status": "REVIEW_REQUIRED",
+   "source_ids": [
+    "surrogate_probate"
+   ],
+   "evidence_ids": [
+    "surrogate_probate:270633"
+   ],
+   "lead_status": "REVIEW_REQUIRED",
+   "doc_type": "probate_filing",
+   "distress_signal": "probate_filing_recent",
+   "probate_docket": "270633",
+   "probate_case_type": "Probate",
+   "filed_date": "2026-12-01",
+   "decedent_name": "Wolkowitz Barbara",
+   "decedent_date_of_birth": "1949-08-21",
+   "decedent_date_of_death": "2026-11-13",
+   "property_city": "Toms River",
+   "property_state": "NJ",
+   "owner_name": null,
+   "owner_resolved": false,
+   "owner_resolution_status": "DANIELS_LAW_REDACTED_AND_NO_PROBATE_ADDRESS",
+   "enrichment_join_unavailable": true
+  },
+  {
+   "lead_id": "surrogate_probate:270634",
+   "lead_origin_type": "RECORDED_EVENT",
+   "additional_lead_origin_types": [
+    "OWNER_STATUS"
+   ],
+   "primary_event_date": "2026-12-01",
+   "qualification_status": "REVIEW_REQUIRED",
+   "source_ids": [
+    "surrogate_probate"
+   ],
+   "evidence_ids": [
+    "surrogate_probate:270634"
+   ],
+   "lead_status": "REVIEW_REQUIRED",
+   "doc_type": "probate_filing",
+   "distress_signal": "probate_filing_recent",
+   "probate_docket": "270634",
+   "probate_case_type": "Probate",
+   "filed_date": "2026-12-01",
+   "decedent_name": "Lamb Elizabeth E.",
+   "decedent_date_of_birth": "1948-11-19",
+   "decedent_date_of_death": "2026-09-25",
+   "property_city": "Brick",
+   "property_state": "NJ",
+   "owner_name": null,
+   "owner_resolved": false,
+   "owner_resolution_status": "DANIELS_LAW_REDACTED_AND_NO_PROBATE_ADDRESS",
+   "enrichment_join_unavailable": true
+  },
+  {
+   "lead_id": "surrogate_probate:270635",
+   "lead_origin_type": "RECORDED_EVENT",
+   "additional_lead_origin_types": [
+    "OWNER_STATUS"
+   ],
+   "primary_event_date": "2026-12-01",
+   "qualification_status": "REVIEW_REQUIRED",
+   "source_ids": [
+    "surrogate_probate"
+   ],
+   "evidence_ids": [
+    "surrogate_probate:270635"
+   ],
+   "lead_status": "REVIEW_REQUIRED",
+   "doc_type": "probate_filing",
+   "distress_signal": "probate_filing_recent",
+   "probate_docket": "270635",
+   "probate_case_type": "Administration",
+   "filed_date": "2026-12-01",
+   "decedent_name": "Adametz Dennis Joseph Thomas",
+   "decedent_date_of_birth": "1981-09-26",
+   "decedent_date_of_death": "2026-11-04",
+   "property_city": "Brick",
+   "property_state": "NJ",
+   "owner_name": null,
+   "owner_resolved": false,
+   "owner_resolution_status": "DANIELS_LAW_REDACTED_AND_NO_PROBATE_ADDRESS",
+   "enrichment_join_unavailable": true
+  },
+  {
+   "lead_id": "surrogate_probate:270636",
+   "lead_origin_type": "RECORDED_EVENT",
+   "additional_lead_origin_types": [
+    "OWNER_STATUS"
+   ],
+   "primary_event_date": "2026-12-01",
+   "qualification_status": "REVIEW_REQUIRED",
+   "source_ids": [
+    "surrogate_probate"
+   ],
+   "evidence_ids": [
+    "surrogate_probate:270636"
+   ],
+   "lead_status": "REVIEW_REQUIRED",
+   "doc_type": "probate_filing",
+   "distress_signal": "probate_filing_recent",
+   "probate_docket": "270636",
+   "probate_case_type": "Probate",
+   "filed_date": "2026-12-01",
+   "decedent_name": "Orlofsky Marie T.",
+   "decedent_date_of_birth": "1953-10-12",
+   "decedent_date_of_death": "2026-11-19",
+   "property_city": "Brick",
+   "property_state": "NJ",
+   "owner_name": null,
+   "owner_resolved": false,
+   "owner_resolution_status": "DANIELS_LAW_REDACTED_AND_NO_PROBATE_ADDRESS",
+   "enrichment_join_unavailable": true
+  },
+  {
+   "lead_id": "surrogate_probate:270638",
+   "lead_origin_type": "RECORDED_EVENT",
+   "additional_lead_origin_types": [
+    "OWNER_STATUS"
+   ],
+   "primary_event_date": "2026-12-01",
+   "qualification_status": "REVIEW_REQUIRED",
+   "source_ids": [
+    "surrogate_probate"
+   ],
+   "evidence_ids": [
+    "surrogate_probate:270638"
+   ],
+   "lead_status": "REVIEW_REQUIRED",
+   "doc_type": "probate_filing",
+   "distress_signal": "probate_filing_recent",
+   "probate_docket": "270638",
+   "probate_case_type": "Affidavit of Surviving Spouse or Domestic Partner",
+   "filed_date": "2026-12-01",
+   "decedent_name": "Morgan Ritner J.",
+   "decedent_date_of_birth": "1957-03-12",
+   "decedent_date_of_death": "2026-10-25",
+   "property_city": "Jackson",
+   "property_state": "NJ",
+   "owner_name": null,
+   "owner_resolved": false,
+   "owner_resolution_status": "DANIELS_LAW_REDACTED_AND_NO_PROBATE_ADDRESS",
+   "enrichment_join_unavailable": true
+  },
+  {
+   "lead_id": "surrogate_probate:270640",
+   "lead_origin_type": "RECORDED_EVENT",
+   "additional_lead_origin_types": [
+    "OWNER_STATUS"
+   ],
+   "primary_event_date": "2026-12-01",
+   "qualification_status": "REVIEW_REQUIRED",
+   "source_ids": [
+    "surrogate_probate"
+   ],
+   "evidence_ids": [
+    "surrogate_probate:270640"
+   ],
+   "lead_status": "REVIEW_REQUIRED",
+   "doc_type": "probate_filing",
+   "distress_signal": "probate_filing_recent",
+   "probate_docket": "270640",
+   "probate_case_type": "Probate",
+   "filed_date": "2026-12-01",
+   "decedent_name": "Byington Barbara",
+   "decedent_date_of_birth": "1952-01-23",
+   "decedent_date_of_death": "2026-11-19",
+   "property_city": "Brick",
+   "property_state": "NJ",
+   "owner_name": null,
+   "owner_resolved": false,
+   "owner_resolution_status": "DANIELS_LAW_REDACTED_AND_NO_PROBATE_ADDRESS",
+   "enrichment_join_unavailable": true
+  },
+  {
+   "lead_id": "surrogate_probate:270642",
+   "lead_origin_type": "RECORDED_EVENT",
+   "additional_lead_origin_types": [
+    "OWNER_STATUS"
+   ],
+   "primary_event_date": "2026-12-01",
+   "qualification_status": "REVIEW_REQUIRED",
+   "source_ids": [
+    "surrogate_probate"
+   ],
+   "evidence_ids": [
+    "surrogate_probate:270642"
+   ],
+   "lead_status": "REVIEW_REQUIRED",
+   "doc_type": "probate_filing",
+   "distress_signal": "probate_filing_recent",
+   "probate_docket": "270642",
+   "probate_case_type": "Affidavit Next of Kin",
+   "filed_date": "2026-12-01",
+   "decedent_name": "Youmans Barry R.",
+   "decedent_date_of_birth": "1970-08-02",
+   "decedent_date_of_death": "2026-08-02",
+   "property_city": "Manchester",
+   "property_state": "NJ",
+   "owner_name": null,
+   "owner_resolved": false,
+   "owner_resolution_status": "DANIELS_LAW_REDACTED_AND_NO_PROBATE_ADDRESS",
+   "enrichment_join_unavailable": true
+  },
+  {
+   "lead_id": "surrogate_probate:270643",
+   "lead_origin_type": "RECORDED_EVENT",
+   "additional_lead_origin_types": [
+    "OWNER_STATUS"
+   ],
+   "primary_event_date": "2026-12-01",
+   "qualification_status": "REVIEW_REQUIRED",
+   "source_ids": [
+    "surrogate_probate"
+   ],
+   "evidence_ids": [
+    "surrogate_probate:270643"
+   ],
+   "lead_status": "REVIEW_REQUIRED",
+   "doc_type": "probate_filing",
+   "distress_signal": "probate_filing_recent",
+   "probate_docket": "270643",
+   "probate_case_type": "Affidavit of Surviving Spouse or Domestic Partner",
+   "filed_date": "2026-12-01",
+   "decedent_name": "Zimberg Sheldon",
+   "decedent_date_of_birth": "1936-10-28",
+   "decedent_date_of_death": "2026-05-22",
+   "property_city": "Beach Haven",
+   "property_state": "NJ",
+   "owner_name": null,
+   "owner_resolved": false,
+   "owner_resolution_status": "DANIELS_LAW_REDACTED_AND_NO_PROBATE_ADDRESS",
+   "enrichment_join_unavailable": true
+  },
+  {
+   "lead_id": "surrogate_probate:270644",
+   "lead_origin_type": "RECORDED_EVENT",
+   "additional_lead_origin_types": [
+    "OWNER_STATUS"
+   ],
+   "primary_event_date": "2026-12-01",
+   "qualification_status": "REVIEW_REQUIRED",
+   "source_ids": [
+    "surrogate_probate"
+   ],
+   "evidence_ids": [
+    "surrogate_probate:270644"
+   ],
+   "lead_status": "REVIEW_REQUIRED",
+   "doc_type": "probate_filing",
+   "distress_signal": "probate_filing_recent",
+   "probate_docket": "270644",
+   "probate_case_type": "Probate",
+   "filed_date": "2026-12-01",
+   "decedent_name": "Leach Gayle F.",
+   "decedent_date_of_birth": "1937-10-19",
+   "decedent_date_of_death": "2015-11-14",
+   "property_city": "Beachwood",
+   "property_state": "NJ",
+   "owner_name": null,
+   "owner_resolved": false,
+   "owner_resolution_status": "DANIELS_LAW_REDACTED_AND_NO_PROBATE_ADDRESS",
+   "enrichment_join_unavailable": true
   }
  ],
  "dealmachine_enrichment": {
-  "enriched_at": "2026-11-30T18:57:53.366497+00:00",
+  "enriched_at": "2026-12-02T01:59:34.567945+00:00",
   "scope": "COMMERCIAL_ENRICHMENT_SOURCE",
   "source": "dealmachine",
   "actionable_targets": 753,
@@ -214131,22 +214551,22 @@
   "emails_attached": 990,
   "credits_before": {
    "included": 100000,
-   "total_available": 32026,
+   "total_available": 31778,
    "total_cap": 100000,
    "base_included": 100000,
    "monthly_credit_grant_cap": 0,
    "monthly_included": 100000,
    "additional_credit_balance": 0,
-   "used": 67974,
-   "remaining": 32026,
-   "monthly_remaining": 32026,
+   "used": 68222,
+   "remaining": 31778,
+   "monthly_remaining": 31778,
    "additional_remaining": 0,
    "overage": 0,
    "pools": {
     "monthly": {
      "included": 100000,
-     "used": 67974,
-     "remaining": 32026
+     "used": 68222,
+     "remaining": 31778
     },
     "additional": {
      "available": 0,
@@ -214155,29 +214575,29 @@
     }
    },
    "breakdown": {
-    "properties": 42445,
-    "people": 25529,
+    "properties": 42591,
+    "people": 25631,
     "companies": 0
    }
   },
   "credits_after": {
    "included": 100000,
-   "total_available": 32026,
+   "total_available": 31778,
    "total_cap": 100000,
    "base_included": 100000,
    "monthly_credit_grant_cap": 0,
    "monthly_included": 100000,
    "additional_credit_balance": 0,
-   "used": 67974,
-   "remaining": 32026,
-   "monthly_remaining": 32026,
+   "used": 68222,
+   "remaining": 31778,
+   "monthly_remaining": 31778,
    "additional_remaining": 0,
    "overage": 0,
    "pools": {
     "monthly": {
      "included": 100000,
-     "used": 67974,
-     "remaining": 32026
+     "used": 68222,
+     "remaining": 31778
     },
     "additional": {
      "available": 0,
@@ -214186,8 +214606,8 @@
     }
    },
    "breakdown": {
-    "properties": 42445,
-    "people": 25529,
+    "properties": 42591,
+    "people": 25631,
     "companies": 0
    }
   }
