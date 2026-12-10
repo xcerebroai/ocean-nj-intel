@@ -3,7 +3,7 @@
  "county_name": "Ocean County",
  "state_name": "New Jersey",
  "framework_version": "v5.5.0",
- "build_timestamp": "2026-12-09T20:33:52Z",
+ "build_timestamp": "2026-12-10T22:24:52Z",
  "build_mode": "PARTIAL_BUILD",
  "total_leads": 4417,
  "lead_counts_by_signal": {
@@ -34,8 +34,8 @@
   "REVIEW_REQUIRED": 3818
  },
  "parcel_join": {
-  "hits": 43,
-  "misses": 15,
+  "hits": 0,
+  "misses": 0,
   "resolved_owner_fraction": 0.0,
   "enrichment_join_unavailable": true,
   "enrichment_join_unavailable_reason": "Daniel's Law (P.L. 2020, c. 125) redacts owner_name from NJOGIS Ocean County parcels/MOD-IV. Surrogate probate records carry decedent name + town but no street address. Owner-resolution path requires either S8 Tax Board owner probe OR S3 Clerk land-records unlock."
@@ -59,7 +59,7 @@
     "OWNER_STATUS"
    ],
    "source_role": "BLOCKED_SOURCE",
-   "reported_at": "2026-12-09T20:32:57Z",
+   "reported_at": "2026-12-10T22:22:23Z",
    "v5_5_0_recon_anchor": "runs/ocean_nj/recon/source_of_record_matrix.json#sources"
   },
   {
@@ -76,7 +76,7 @@
     "RECORDED_EVENT"
    ],
    "source_role": "BLOCKED_SOURCE",
-   "reported_at": "2026-12-09T20:32:57Z",
+   "reported_at": "2026-12-10T22:22:23Z",
    "v5_5_0_recon_anchor": "runs/ocean_nj/recon/source_of_record_matrix.json#sources"
   },
   {
@@ -94,7 +94,7 @@
     "TAX_DEFAULT"
    ],
    "source_role": "BLOCKED_SOURCE",
-   "reported_at": "2026-12-09T20:32:57Z",
+   "reported_at": "2026-12-10T22:22:23Z",
    "v5_5_0_recon_anchor": "runs/ocean_nj/recon/source_of_record_matrix.json#sources"
   },
   {
@@ -109,7 +109,7 @@
    ],
    "intended_lead_origins": [],
    "source_role": "BLOCKED_SOURCE",
-   "reported_at": "2026-12-09T20:32:57Z",
+   "reported_at": "2026-12-10T22:22:23Z",
    "v5_5_0_recon_anchor": "runs/ocean_nj/recon/source_of_record_matrix.json#sources"
   }
  ],
@@ -220933,7 +220933,7 @@
   }
  ],
  "dealmachine_enrichment": {
-  "enriched_at": "2026-12-09T20:34:02.606609+00:00",
+  "enriched_at": "2026-12-10T22:25:01.550293+00:00",
   "scope": "COMMERCIAL_ENRICHMENT_SOURCE",
   "source": "dealmachine",
   "actionable_targets": 768,
@@ -220949,22 +220949,22 @@
   "emails_attached": 990,
   "credits_before": {
    "included": 100000,
-   "total_available": 96624,
+   "total_available": 94614,
    "total_cap": 100000,
    "base_included": 100000,
    "monthly_credit_grant_cap": 0,
    "monthly_included": 100000,
    "additional_credit_balance": 0,
-   "used": 3376,
-   "remaining": 96624,
-   "monthly_remaining": 96624,
+   "used": 5386,
+   "remaining": 94614,
+   "monthly_remaining": 94614,
    "additional_remaining": 0,
    "overage": 0,
    "pools": {
     "monthly": {
      "included": 100000,
-     "used": 3376,
-     "remaining": 96624
+     "used": 5386,
+     "remaining": 94614
     },
     "additional": {
      "available": 0,
@@ -220973,29 +220973,29 @@
     }
    },
    "breakdown": {
-    "properties": 1869,
-    "people": 1507,
+    "properties": 3024,
+    "people": 2362,
     "companies": 0
    }
   },
   "credits_after": {
    "included": 100000,
-   "total_available": 96624,
+   "total_available": 94614,
    "total_cap": 100000,
    "base_included": 100000,
    "monthly_credit_grant_cap": 0,
    "monthly_included": 100000,
    "additional_credit_balance": 0,
-   "used": 3376,
-   "remaining": 96624,
-   "monthly_remaining": 96624,
+   "used": 5386,
+   "remaining": 94614,
+   "monthly_remaining": 94614,
    "additional_remaining": 0,
    "overage": 0,
    "pools": {
     "monthly": {
      "included": 100000,
-     "used": 3376,
-     "remaining": 96624
+     "used": 5386,
+     "remaining": 94614
     },
     "additional": {
      "available": 0,
@@ -221004,8 +221004,8 @@
     }
    },
    "breakdown": {
-    "properties": 1869,
-    "people": 1507,
+    "properties": 3024,
+    "people": 2362,
     "companies": 0
    }
   }
