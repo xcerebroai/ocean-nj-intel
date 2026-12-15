@@ -3,13 +3,13 @@
  "county_name": "Ocean County",
  "state_name": "New Jersey",
  "framework_version": "v5.5.0",
- "build_timestamp": "2026-12-13T21:17:24Z",
+ "build_timestamp": "2026-12-15T01:37:13Z",
  "build_mode": "PARTIAL_BUILD",
- "total_leads": 4446,
+ "total_leads": 4464,
  "lead_counts_by_signal": {
   "foreclosure_sale_scheduled": 264,
   "foreclosure_notice_published": 2,
-  "probate_filing_recent": 3676,
+  "probate_filing_recent": 3694,
   "tax_default_brick": 504
  },
  "hls_brick_status": {
@@ -30,8 +30,8 @@
  },
  "tax_board_detail_indexed": 10,
  "lead_counts_by_status": {
-  "APPROVED_FOR_DASHBOARD": 596,
-  "REVIEW_REQUIRED": 3850
+  "APPROVED_FOR_DASHBOARD": 594,
+  "REVIEW_REQUIRED": 3870
  },
  "parcel_join": {
   "hits": 43,
@@ -59,7 +59,7 @@
     "OWNER_STATUS"
    ],
    "source_role": "BLOCKED_SOURCE",
-   "reported_at": "2026-12-13T21:16:10Z",
+   "reported_at": "2026-12-15T01:19:31Z",
    "v5_5_0_recon_anchor": "runs/ocean_nj/recon/source_of_record_matrix.json#sources"
   },
   {
@@ -76,7 +76,7 @@
     "RECORDED_EVENT"
    ],
    "source_role": "BLOCKED_SOURCE",
-   "reported_at": "2026-12-13T21:16:10Z",
+   "reported_at": "2026-12-15T01:19:31Z",
    "v5_5_0_recon_anchor": "runs/ocean_nj/recon/source_of_record_matrix.json#sources"
   },
   {
@@ -94,7 +94,7 @@
     "TAX_DEFAULT"
    ],
    "source_role": "BLOCKED_SOURCE",
-   "reported_at": "2026-12-13T21:16:10Z",
+   "reported_at": "2026-12-15T01:19:31Z",
    "v5_5_0_recon_anchor": "runs/ocean_nj/recon/source_of_record_matrix.json#sources"
   },
   {
@@ -109,7 +109,7 @@
    ],
    "intended_lead_origins": [],
    "source_role": "BLOCKED_SOURCE",
-   "reported_at": "2026-12-13T21:16:10Z",
+   "reported_at": "2026-12-15T01:19:31Z",
    "v5_5_0_recon_anchor": "runs/ocean_nj/recon/source_of_record_matrix.json#sources"
   }
  ],
@@ -123878,9 +123878,9 @@
   {
    "lead_id": "sheriff_foreclosure:CH_780662",
    "lead_origin_type": "RECORDED_EVENT",
-   "primary_event_date": "2026-12-15",
+   "primary_event_date": "2027-02-16",
    "scheduled_event_category": "UPCOMING_SALE",
-   "qualification_status": "QUALIFIED",
+   "qualification_status": "REVIEW_REQUIRED",
    "source_ids": [
     "sheriff_foreclosure",
     "njogis_parcels_modiv"
@@ -123895,10 +123895,10 @@
    "chancery_docket": "CH 780662",
    "plaintiff": "CITIMORTGAGE, INC.",
    "defendant_name": "AVINOAM RUDICH, ET ALS",
-   "upset_amount": 955446.64,
+   "upset_amount": 964832.97,
    "sale_date": "2026-12-15",
-   "adjournment_date": null,
-   "sheriff_status": null,
+   "adjournment_date": "2027-02-16",
+   "sheriff_status": "ADJOURNED UNTIL",
    "attorney_firm": "POWERS KIRN, LLC",
    "attorney_phone": "856-802-1000",
    "property_address": "2287 MAPLE MANOR COURT TOMS",
@@ -147375,9 +147375,9 @@
   {
    "lead_id": "sheriff_foreclosure:CH_780216",
    "lead_origin_type": "RECORDED_EVENT",
-   "primary_event_date": "2026-12-15",
+   "primary_event_date": "2027-02-02",
    "scheduled_event_category": "UPCOMING_SALE",
-   "qualification_status": "QUALIFIED",
+   "qualification_status": "REVIEW_REQUIRED",
    "source_ids": [
     "sheriff_foreclosure",
     "njogis_parcels_modiv"
@@ -147392,10 +147392,10 @@
    "chancery_docket": "CH 780216",
    "plaintiff": "CARRINGTON MORTGAGE SERVICES, LLC",
    "defendant_name": "WAILANE MILLER, ET ALS",
-   "upset_amount": 516786.73,
+   "upset_amount": 520093.39,
    "sale_date": "2026-12-15",
-   "adjournment_date": null,
-   "sheriff_status": null,
+   "adjournment_date": "2027-02-02",
+   "sheriff_status": "ADJOURNED UNTIL",
    "attorney_firm": "HILL WALLACK LLP",
    "attorney_phone": "609-924-0808",
    "property_address": "266 HAWTHORNE LANE",
@@ -150443,7 +150443,7 @@
    "lead_id": "sheriff_foreclosure:CH_780717",
    "lead_origin_type": "RECORDED_EVENT",
    "primary_event_date": "2026-12-15",
-   "scheduled_event_category": "UPCOMING_SALE",
+   "scheduled_event_category": "HISTORICAL_CONTEXT_ONLY",
    "qualification_status": "QUALIFIED",
    "source_ids": [
     "sheriff_foreclosure",
@@ -150453,16 +150453,16 @@
     "sheriff_foreclosure:CH_780717",
     "njogis_parcels_modiv:1515_1051.07_14"
    ],
-   "lead_status": "APPROVED_FOR_DASHBOARD",
+   "lead_status": "REVIEW_REQUIRED",
    "doc_type": "sheriff_sale_listing",
    "distress_signal": "foreclosure_sale_scheduled",
    "chancery_docket": "CH 780717",
    "plaintiff": "LONGBRIDGE FINANCIAL, LLC",
    "defendant_name": "EDWARD B. WOLFE, ET ALS",
-   "upset_amount": 536032.5,
+   "upset_amount": 515162.55,
    "sale_date": "2026-12-15",
    "adjournment_date": null,
-   "sheriff_status": null,
+   "sheriff_status": "CANCELLATION",
    "attorney_firm": "ROBERTSON ANSCHUTZ SCHNEID CRANE & PARTNERS PLLC.",
    "attorney_phone": "973-575-0707",
    "property_address": "1192 CECIL COURT",
@@ -158042,9 +158042,9 @@
   {
    "lead_id": "sheriff_foreclosure:CH_780727",
    "lead_origin_type": "RECORDED_EVENT",
-   "primary_event_date": "2026-12-15",
+   "primary_event_date": "2027-01-19",
    "scheduled_event_category": "UPCOMING_SALE",
-   "qualification_status": "QUALIFIED",
+   "qualification_status": "REVIEW_REQUIRED",
    "source_ids": [
     "sheriff_foreclosure",
     "njogis_parcels_modiv"
@@ -158059,10 +158059,10 @@
    "chancery_docket": "CH 780727",
    "plaintiff": "MIDFIRST BANK",
    "defendant_name": "PRECINA T. RADDER, ET ALS",
-   "upset_amount": 272183.35,
+   "upset_amount": 273719.22,
    "sale_date": "2026-12-15",
-   "adjournment_date": null,
-   "sheriff_status": null,
+   "adjournment_date": "2027-01-19",
+   "sheriff_status": "ADJOURNED UNTIL",
    "attorney_firm": "GROSS POLOWY",
    "attorney_phone": "716-204-1700",
    "property_address": "603 MISSISSIPPI STREET TOMS",
@@ -176977,23 +176977,23 @@
    "lead_origin_type": "RECORDED_EVENT",
    "primary_event_date": "2026-12-15",
    "scheduled_event_category": "UPCOMING_SALE",
-   "qualification_status": "QUALIFIED",
+   "qualification_status": "REVIEW_REQUIRED",
    "source_ids": [
     "sheriff_foreclosure"
    ],
    "evidence_ids": [
     "sheriff_foreclosure:CH_780763"
    ],
-   "lead_status": "APPROVED_FOR_DASHBOARD",
+   "lead_status": "REVIEW_REQUIRED",
    "doc_type": "sheriff_sale_listing",
    "distress_signal": "foreclosure_sale_scheduled",
    "chancery_docket": "CH 780763",
    "plaintiff": "CITIZENS BANK, N.A.",
    "defendant_name": "JAMES AMBROSE MORAN, ETC., ET ALS",
-   "upset_amount": 411005.64,
+   "upset_amount": 395027.94,
    "sale_date": "2026-12-15",
    "adjournment_date": null,
-   "sheriff_status": null,
+   "sheriff_status": "BANKRUPTCY",
    "attorney_firm": "MCCABE, WEISBERG & CONWAY, LLC",
    "attorney_phone": "856-858-7080",
    "property_address": "104 BOWLINE ROAD",
@@ -184198,9 +184198,9 @@
   {
    "lead_id": "sheriff_foreclosure:CH_780765",
    "lead_origin_type": "RECORDED_EVENT",
-   "primary_event_date": "2026-12-15",
+   "primary_event_date": "2027-01-19",
    "scheduled_event_category": "UPCOMING_SALE",
-   "qualification_status": "QUALIFIED",
+   "qualification_status": "REVIEW_REQUIRED",
    "source_ids": [
     "sheriff_foreclosure",
     "njogis_parcels_modiv"
@@ -184215,10 +184215,10 @@
    "chancery_docket": "CH 780765",
    "plaintiff": "NEWREZ LLC D/B/A SHELLPOINT MORTGAG",
    "defendant_name": "JOHN FRANCIS CHUSSLER, SR., ET ALS",
-   "upset_amount": 465068.09,
+   "upset_amount": 467741.6,
    "sale_date": "2026-12-15",
-   "adjournment_date": null,
-   "sheriff_status": null,
+   "adjournment_date": "2027-01-19",
+   "sheriff_status": "ADJOURNED UNTIL",
    "attorney_firm": "HILL WALLACK LLP",
    "attorney_phone": "609-924-0808",
    "property_address": "202 LORRAINE PLACE",
@@ -193302,9 +193302,9 @@
   {
    "lead_id": "sheriff_foreclosure:CH_780786",
    "lead_origin_type": "RECORDED_EVENT",
-   "primary_event_date": "2026-12-15",
+   "primary_event_date": "2027-01-19",
    "scheduled_event_category": "UPCOMING_SALE",
-   "qualification_status": "QUALIFIED",
+   "qualification_status": "REVIEW_REQUIRED",
    "source_ids": [
     "sheriff_foreclosure",
     "njogis_parcels_modiv"
@@ -193319,10 +193319,10 @@
    "chancery_docket": "CH 780786",
    "plaintiff": "WELLS FARGO BANK, N.A.",
    "defendant_name": "CLIFFORD PECOTA,ETC., ET AL",
-   "upset_amount": 462435.88,
+   "upset_amount": 465095.89,
    "sale_date": "2026-12-15",
-   "adjournment_date": null,
-   "sheriff_status": null,
+   "adjournment_date": "2027-01-19",
+   "sheriff_status": "ADJOURNED UNTIL",
    "attorney_firm": "LOGS LEGAL GROUP LLP",
    "attorney_phone": "856-793-3080",
    "property_address": "80 IVINS DRIVE",
@@ -209405,9 +209405,9 @@
   {
    "lead_id": "sheriff_foreclosure:CH_780049",
    "lead_origin_type": "RECORDED_EVENT",
-   "primary_event_date": "2026-12-15",
+   "primary_event_date": "2027-02-02",
    "scheduled_event_category": "UPCOMING_SALE",
-   "qualification_status": "QUALIFIED",
+   "qualification_status": "REVIEW_REQUIRED",
    "source_ids": [
     "sheriff_foreclosure",
     "njogis_parcels_modiv"
@@ -209422,10 +209422,10 @@
    "chancery_docket": "CH 780049",
    "plaintiff": "NATIONSTAR MORTGAGE LLC",
    "defendant_name": "LINDA STOUT, ETC., ET ALS",
-   "upset_amount": 243668.95,
+   "upset_amount": 245277.21,
    "sale_date": "2026-12-15",
-   "adjournment_date": null,
-   "sheriff_status": null,
+   "adjournment_date": "2027-02-02",
+   "sheriff_status": "ADJOURNED UNTIL",
    "attorney_firm": "STERN, LAVINTHAL & FRANKENBERG, LLC.",
    "attorney_phone": "973-797-1100",
    "property_address": "531 ALFRED LANE TOMS",
@@ -214865,9 +214865,9 @@
   {
    "lead_id": "sheriff_foreclosure:CH_780815",
    "lead_origin_type": "RECORDED_EVENT",
-   "primary_event_date": "2026-12-15",
+   "primary_event_date": "2027-01-19",
    "scheduled_event_category": "UPCOMING_SALE",
-   "qualification_status": "QUALIFIED",
+   "qualification_status": "REVIEW_REQUIRED",
    "source_ids": [
     "sheriff_foreclosure"
    ],
@@ -214880,10 +214880,10 @@
    "chancery_docket": "CH 780815",
    "plaintiff": "TRUIST BANK",
    "defendant_name": "VICTOR PAPA JR, ET ALS",
-   "upset_amount": 275543.74,
+   "upset_amount": 277114.8,
    "sale_date": "2026-12-15",
-   "adjournment_date": null,
-   "sheriff_status": null,
+   "adjournment_date": "2027-01-19",
+   "sheriff_status": "ADJOURNED UNTIL",
    "attorney_firm": "BROCK & SCOTT PLLC",
    "attorney_phone": "844-856-6646",
    "property_address": "122 N MAIN ST FORKED",
@@ -214935,9 +214935,9 @@
   {
    "lead_id": "sheriff_foreclosure:CH_780816",
    "lead_origin_type": "RECORDED_EVENT",
-   "primary_event_date": "2026-12-15",
+   "primary_event_date": "2027-02-16",
    "scheduled_event_category": "UPCOMING_SALE",
-   "qualification_status": "QUALIFIED",
+   "qualification_status": "REVIEW_REQUIRED",
    "source_ids": [
     "sheriff_foreclosure",
     "njogis_parcels_modiv"
@@ -214952,10 +214952,10 @@
    "chancery_docket": "CH 780816",
    "plaintiff": "U.S. BANK TRUST NATIONAL ASSOCIATIO",
    "defendant_name": "BRETT W. SCHILLACI",
-   "upset_amount": 321942.99,
+   "upset_amount": 325133.38,
    "sale_date": "2026-12-15",
-   "adjournment_date": null,
-   "sheriff_status": null,
+   "adjournment_date": "2027-02-16",
+   "sheriff_status": "ADJOURNED UNTIL",
    "attorney_firm": "GROSS POLOWY LLC",
    "attorney_phone": "716-204-1700",
    "property_address": "130 SWAN BOULEVARD TOMS",
@@ -218327,7 +218327,7 @@
    "additional_lead_origin_types": [
     "OWNER_STATUS"
    ],
-   "primary_event_date": "2026-12-04",
+   "primary_event_date": "2026-12-14",
    "qualification_status": "REVIEW_REQUIRED",
    "source_ids": [
     "surrogate_probate"
@@ -218339,8 +218339,8 @@
    "doc_type": "probate_filing",
    "distress_signal": "probate_filing_recent",
    "probate_docket": "270696",
-   "probate_case_type": "Affidavit Next of Kin",
-   "filed_date": "2026-12-04",
+   "probate_case_type": "Ad Prosequendum",
+   "filed_date": "2026-12-14",
    "decedent_name": "Chitacapa Michelle F.",
    "decedent_date_of_birth": "1998-03-02",
    "decedent_date_of_death": "2026-10-29",
@@ -221800,10 +221800,550 @@
    "owner_resolved": false,
    "owner_resolution_status": "DANIELS_LAW_REDACTED_AND_NO_PROBATE_ADDRESS",
    "enrichment_join_unavailable": true
+  },
+  {
+   "lead_id": "surrogate_probate:270590",
+   "lead_origin_type": "RECORDED_EVENT",
+   "additional_lead_origin_types": [
+    "OWNER_STATUS"
+   ],
+   "primary_event_date": "2026-11-25",
+   "qualification_status": "REVIEW_REQUIRED",
+   "source_ids": [
+    "surrogate_probate"
+   ],
+   "evidence_ids": [
+    "surrogate_probate:270590"
+   ],
+   "lead_status": "REVIEW_REQUIRED",
+   "doc_type": "probate_filing",
+   "distress_signal": "probate_filing_recent",
+   "probate_docket": "270590",
+   "probate_case_type": "Administration",
+   "filed_date": "2026-11-25",
+   "decedent_name": "Mauthe  Dorothy",
+   "decedent_date_of_birth": "1941-04-04",
+   "decedent_date_of_death": "2026-10-06",
+   "property_city": "Little Egg Harbor",
+   "property_state": "NJ",
+   "owner_name": null,
+   "owner_resolved": false,
+   "owner_resolution_status": "DANIELS_LAW_REDACTED_AND_NO_PROBATE_ADDRESS",
+   "enrichment_join_unavailable": true
+  },
+  {
+   "lead_id": "surrogate_probate:270692",
+   "lead_origin_type": "RECORDED_EVENT",
+   "additional_lead_origin_types": [
+    "OWNER_STATUS"
+   ],
+   "primary_event_date": "2026-12-04",
+   "qualification_status": "REVIEW_REQUIRED",
+   "source_ids": [
+    "surrogate_probate"
+   ],
+   "evidence_ids": [
+    "surrogate_probate:270692"
+   ],
+   "lead_status": "REVIEW_REQUIRED",
+   "doc_type": "probate_filing",
+   "distress_signal": "probate_filing_recent",
+   "probate_docket": "270692",
+   "probate_case_type": "Probate",
+   "filed_date": "2026-12-04",
+   "decedent_name": "Calcaterra Mark",
+   "decedent_date_of_birth": "1955-06-16",
+   "decedent_date_of_death": "2026-10-14",
+   "property_city": "Toms River",
+   "property_state": "NJ",
+   "owner_name": null,
+   "owner_resolved": false,
+   "owner_resolution_status": "DANIELS_LAW_REDACTED_AND_NO_PROBATE_ADDRESS",
+   "enrichment_join_unavailable": true
+  },
+  {
+   "lead_id": "surrogate_probate:270733",
+   "lead_origin_type": "RECORDED_EVENT",
+   "additional_lead_origin_types": [
+    "OWNER_STATUS"
+   ],
+   "primary_event_date": "2026-12-07",
+   "qualification_status": "REVIEW_REQUIRED",
+   "source_ids": [
+    "surrogate_probate"
+   ],
+   "evidence_ids": [
+    "surrogate_probate:270733"
+   ],
+   "lead_status": "REVIEW_REQUIRED",
+   "doc_type": "probate_filing",
+   "distress_signal": "probate_filing_recent",
+   "probate_docket": "270733",
+   "probate_case_type": "Probate",
+   "filed_date": "2026-12-07",
+   "decedent_name": "Waring Karen",
+   "decedent_date_of_birth": "1942-02-01",
+   "decedent_date_of_death": "2026-11-04",
+   "property_city": "Toms River Township",
+   "property_state": "NJ",
+   "owner_name": null,
+   "owner_resolved": false,
+   "owner_resolution_status": "DANIELS_LAW_REDACTED_AND_NO_PROBATE_ADDRESS",
+   "enrichment_join_unavailable": true
+  },
+  {
+   "lead_id": "surrogate_probate:270758",
+   "lead_origin_type": "RECORDED_EVENT",
+   "additional_lead_origin_types": [
+    "OWNER_STATUS"
+   ],
+   "primary_event_date": "2026-12-08",
+   "qualification_status": "REVIEW_REQUIRED",
+   "source_ids": [
+    "surrogate_probate"
+   ],
+   "evidence_ids": [
+    "surrogate_probate:270758"
+   ],
+   "lead_status": "REVIEW_REQUIRED",
+   "doc_type": "probate_filing",
+   "distress_signal": "probate_filing_recent",
+   "probate_docket": "270758",
+   "probate_case_type": "Probate",
+   "filed_date": "2026-12-08",
+   "decedent_name": "Dawson Richard J.",
+   "decedent_date_of_birth": "1953-02-02",
+   "decedent_date_of_death": "2026-11-27",
+   "property_city": "Manchester",
+   "property_state": "NJ",
+   "owner_name": null,
+   "owner_resolved": false,
+   "owner_resolution_status": "DANIELS_LAW_REDACTED_AND_NO_PROBATE_ADDRESS",
+   "enrichment_join_unavailable": true
+  },
+  {
+   "lead_id": "surrogate_probate:270777",
+   "lead_origin_type": "RECORDED_EVENT",
+   "additional_lead_origin_types": [
+    "OWNER_STATUS"
+   ],
+   "primary_event_date": "2026-12-09",
+   "qualification_status": "REVIEW_REQUIRED",
+   "source_ids": [
+    "surrogate_probate"
+   ],
+   "evidence_ids": [
+    "surrogate_probate:270777"
+   ],
+   "lead_status": "REVIEW_REQUIRED",
+   "doc_type": "probate_filing",
+   "distress_signal": "probate_filing_recent",
+   "probate_docket": "270777",
+   "probate_case_type": "Caveats",
+   "filed_date": "2026-12-09",
+   "decedent_name": "Buscaino Joseph V.",
+   "decedent_date_of_birth": null,
+   "decedent_date_of_death": "2006-12-09",
+   "property_city": "Toms River",
+   "property_state": "NJ",
+   "owner_name": null,
+   "owner_resolved": false,
+   "owner_resolution_status": "DANIELS_LAW_REDACTED_AND_NO_PROBATE_ADDRESS",
+   "enrichment_join_unavailable": true
+  },
+  {
+   "lead_id": "surrogate_probate:266653",
+   "lead_origin_type": "RECORDED_EVENT",
+   "additional_lead_origin_types": [
+    "OWNER_STATUS"
+   ],
+   "primary_event_date": "2026-12-11",
+   "qualification_status": "REVIEW_REQUIRED",
+   "source_ids": [
+    "surrogate_probate"
+   ],
+   "evidence_ids": [
+    "surrogate_probate:266653"
+   ],
+   "lead_status": "REVIEW_REQUIRED",
+   "doc_type": "probate_filing",
+   "distress_signal": "probate_filing_recent",
+   "probate_docket": "266653",
+   "probate_case_type": "Probate",
+   "filed_date": "2026-12-11",
+   "decedent_name": "Brescia Rose Marie",
+   "decedent_date_of_birth": null,
+   "decedent_date_of_death": "2026-02-25",
+   "property_city": "Beach Wood",
+   "property_state": "NJ",
+   "owner_name": null,
+   "owner_resolved": false,
+   "owner_resolution_status": "DANIELS_LAW_REDACTED_AND_NO_PROBATE_ADDRESS",
+   "enrichment_join_unavailable": true
+  },
+  {
+   "lead_id": "surrogate_probate:270812",
+   "lead_origin_type": "RECORDED_EVENT",
+   "additional_lead_origin_types": [
+    "OWNER_STATUS"
+   ],
+   "primary_event_date": "2026-12-14",
+   "qualification_status": "REVIEW_REQUIRED",
+   "source_ids": [
+    "surrogate_probate"
+   ],
+   "evidence_ids": [
+    "surrogate_probate:270812"
+   ],
+   "lead_status": "REVIEW_REQUIRED",
+   "doc_type": "probate_filing",
+   "distress_signal": "probate_filing_recent",
+   "probate_docket": "270812",
+   "probate_case_type": "Probate",
+   "filed_date": "2026-12-14",
+   "decedent_name": "Cram Lawrence J.",
+   "decedent_date_of_birth": "1943-10-02",
+   "decedent_date_of_death": "2025-06-14",
+   "property_city": "Berkeley",
+   "property_state": "NJ",
+   "owner_name": null,
+   "owner_resolved": false,
+   "owner_resolution_status": "DANIELS_LAW_REDACTED_AND_NO_PROBATE_ADDRESS",
+   "enrichment_join_unavailable": true
+  },
+  {
+   "lead_id": "surrogate_probate:270813",
+   "lead_origin_type": "RECORDED_EVENT",
+   "additional_lead_origin_types": [
+    "OWNER_STATUS"
+   ],
+   "primary_event_date": "2026-12-14",
+   "qualification_status": "REVIEW_REQUIRED",
+   "source_ids": [
+    "surrogate_probate"
+   ],
+   "evidence_ids": [
+    "surrogate_probate:270813"
+   ],
+   "lead_status": "REVIEW_REQUIRED",
+   "doc_type": "probate_filing",
+   "distress_signal": "probate_filing_recent",
+   "probate_docket": "270813",
+   "probate_case_type": "Affidavit of Surviving Spouse or Domestic Partner",
+   "filed_date": "2026-12-14",
+   "decedent_name": "Siegel Ira",
+   "decedent_date_of_birth": "1938-11-05",
+   "decedent_date_of_death": "2026-12-06",
+   "property_city": "Brick Township",
+   "property_state": "NJ",
+   "owner_name": null,
+   "owner_resolved": false,
+   "owner_resolution_status": "DANIELS_LAW_REDACTED_AND_NO_PROBATE_ADDRESS",
+   "enrichment_join_unavailable": true
+  },
+  {
+   "lead_id": "surrogate_probate:270815",
+   "lead_origin_type": "RECORDED_EVENT",
+   "additional_lead_origin_types": [
+    "OWNER_STATUS"
+   ],
+   "primary_event_date": "2026-12-14",
+   "qualification_status": "REVIEW_REQUIRED",
+   "source_ids": [
+    "surrogate_probate"
+   ],
+   "evidence_ids": [
+    "surrogate_probate:270815"
+   ],
+   "lead_status": "REVIEW_REQUIRED",
+   "doc_type": "probate_filing",
+   "distress_signal": "probate_filing_recent",
+   "probate_docket": "270815",
+   "probate_case_type": "Probate",
+   "filed_date": "2026-12-14",
+   "decedent_name": "Samer  Richard",
+   "decedent_date_of_birth": "1937-07-14",
+   "decedent_date_of_death": "2026-11-27",
+   "property_city": "Manchester",
+   "property_state": "NJ",
+   "owner_name": null,
+   "owner_resolved": false,
+   "owner_resolution_status": "DANIELS_LAW_REDACTED_AND_NO_PROBATE_ADDRESS",
+   "enrichment_join_unavailable": true
+  },
+  {
+   "lead_id": "surrogate_probate:270816",
+   "lead_origin_type": "RECORDED_EVENT",
+   "additional_lead_origin_types": [
+    "OWNER_STATUS"
+   ],
+   "primary_event_date": "2026-12-14",
+   "qualification_status": "REVIEW_REQUIRED",
+   "source_ids": [
+    "surrogate_probate"
+   ],
+   "evidence_ids": [
+    "surrogate_probate:270816"
+   ],
+   "lead_status": "REVIEW_REQUIRED",
+   "doc_type": "probate_filing",
+   "distress_signal": "probate_filing_recent",
+   "probate_docket": "270816",
+   "probate_case_type": "Recording Foreign Will",
+   "filed_date": "2026-12-14",
+   "decedent_name": "James Frances",
+   "decedent_date_of_birth": "1950-10-05",
+   "decedent_date_of_death": "2020-10-16",
+   "property_city": "New Port Richey",
+   "property_state": "NJ",
+   "owner_name": null,
+   "owner_resolved": false,
+   "owner_resolution_status": "DANIELS_LAW_REDACTED_AND_NO_PROBATE_ADDRESS",
+   "enrichment_join_unavailable": true
+  },
+  {
+   "lead_id": "surrogate_probate:270817",
+   "lead_origin_type": "RECORDED_EVENT",
+   "additional_lead_origin_types": [
+    "OWNER_STATUS"
+   ],
+   "primary_event_date": "2026-12-14",
+   "qualification_status": "REVIEW_REQUIRED",
+   "source_ids": [
+    "surrogate_probate"
+   ],
+   "evidence_ids": [
+    "surrogate_probate:270817"
+   ],
+   "lead_status": "REVIEW_REQUIRED",
+   "doc_type": "probate_filing",
+   "distress_signal": "probate_filing_recent",
+   "probate_docket": "270817",
+   "probate_case_type": "Probate",
+   "filed_date": "2026-12-14",
+   "decedent_name": "Van Cleaf Henrietta R.",
+   "decedent_date_of_birth": "1943-05-01",
+   "decedent_date_of_death": "2026-11-06",
+   "property_city": "Manchester",
+   "property_state": "NJ",
+   "owner_name": null,
+   "owner_resolved": false,
+   "owner_resolution_status": "DANIELS_LAW_REDACTED_AND_NO_PROBATE_ADDRESS",
+   "enrichment_join_unavailable": true
+  },
+  {
+   "lead_id": "surrogate_probate:270818",
+   "lead_origin_type": "RECORDED_EVENT",
+   "additional_lead_origin_types": [
+    "OWNER_STATUS"
+   ],
+   "primary_event_date": "2026-12-14",
+   "qualification_status": "REVIEW_REQUIRED",
+   "source_ids": [
+    "surrogate_probate"
+   ],
+   "evidence_ids": [
+    "surrogate_probate:270818"
+   ],
+   "lead_status": "REVIEW_REQUIRED",
+   "doc_type": "probate_filing",
+   "distress_signal": "probate_filing_recent",
+   "probate_docket": "270818",
+   "probate_case_type": "Administration",
+   "filed_date": "2026-12-14",
+   "decedent_name": "Berl Chaim Zelig A",
+   "decedent_date_of_birth": "2008-08-29",
+   "decedent_date_of_death": "2025-05-23",
+   "property_city": "Lakewood",
+   "property_state": "NJ",
+   "owner_name": null,
+   "owner_resolved": false,
+   "owner_resolution_status": "DANIELS_LAW_REDACTED_AND_NO_PROBATE_ADDRESS",
+   "enrichment_join_unavailable": true
+  },
+  {
+   "lead_id": "surrogate_probate:270821",
+   "lead_origin_type": "RECORDED_EVENT",
+   "additional_lead_origin_types": [
+    "OWNER_STATUS"
+   ],
+   "primary_event_date": "2026-12-14",
+   "qualification_status": "REVIEW_REQUIRED",
+   "source_ids": [
+    "surrogate_probate"
+   ],
+   "evidence_ids": [
+    "surrogate_probate:270821"
+   ],
+   "lead_status": "REVIEW_REQUIRED",
+   "doc_type": "probate_filing",
+   "distress_signal": "probate_filing_recent",
+   "probate_docket": "270821",
+   "probate_case_type": "Affidavit Next of Kin",
+   "filed_date": "2026-12-14",
+   "decedent_name": "Lawrence Rose A.",
+   "decedent_date_of_birth": "1931-04-05",
+   "decedent_date_of_death": "2026-06-30",
+   "property_city": "Toms River",
+   "property_state": "NJ",
+   "owner_name": null,
+   "owner_resolved": false,
+   "owner_resolution_status": "DANIELS_LAW_REDACTED_AND_NO_PROBATE_ADDRESS",
+   "enrichment_join_unavailable": true
+  },
+  {
+   "lead_id": "surrogate_probate:270822",
+   "lead_origin_type": "RECORDED_EVENT",
+   "additional_lead_origin_types": [
+    "OWNER_STATUS"
+   ],
+   "primary_event_date": "2026-12-14",
+   "qualification_status": "REVIEW_REQUIRED",
+   "source_ids": [
+    "surrogate_probate"
+   ],
+   "evidence_ids": [
+    "surrogate_probate:270822"
+   ],
+   "lead_status": "REVIEW_REQUIRED",
+   "doc_type": "probate_filing",
+   "distress_signal": "probate_filing_recent",
+   "probate_docket": "270822",
+   "probate_case_type": "Probate",
+   "filed_date": "2026-12-14",
+   "decedent_name": "Sawicki James J. Sr.",
+   "decedent_date_of_birth": "1950-07-25",
+   "decedent_date_of_death": "2026-12-02",
+   "property_city": "Manchester",
+   "property_state": "NJ",
+   "owner_name": null,
+   "owner_resolved": false,
+   "owner_resolution_status": "DANIELS_LAW_REDACTED_AND_NO_PROBATE_ADDRESS",
+   "enrichment_join_unavailable": true
+  },
+  {
+   "lead_id": "surrogate_probate:270823",
+   "lead_origin_type": "RECORDED_EVENT",
+   "additional_lead_origin_types": [
+    "OWNER_STATUS"
+   ],
+   "primary_event_date": "2026-12-14",
+   "qualification_status": "REVIEW_REQUIRED",
+   "source_ids": [
+    "surrogate_probate"
+   ],
+   "evidence_ids": [
+    "surrogate_probate:270823"
+   ],
+   "lead_status": "REVIEW_REQUIRED",
+   "doc_type": "probate_filing",
+   "distress_signal": "probate_filing_recent",
+   "probate_docket": "270823",
+   "probate_case_type": "Probate",
+   "filed_date": "2026-12-14",
+   "decedent_name": "Chambers Robert M.",
+   "decedent_date_of_birth": "1937-10-25",
+   "decedent_date_of_death": "2026-12-02",
+   "property_city": "Lakewood",
+   "property_state": "NJ",
+   "owner_name": null,
+   "owner_resolved": false,
+   "owner_resolution_status": "DANIELS_LAW_REDACTED_AND_NO_PROBATE_ADDRESS",
+   "enrichment_join_unavailable": true
+  },
+  {
+   "lead_id": "surrogate_probate:270824",
+   "lead_origin_type": "RECORDED_EVENT",
+   "additional_lead_origin_types": [
+    "OWNER_STATUS"
+   ],
+   "primary_event_date": "2026-12-14",
+   "qualification_status": "REVIEW_REQUIRED",
+   "source_ids": [
+    "surrogate_probate"
+   ],
+   "evidence_ids": [
+    "surrogate_probate:270824"
+   ],
+   "lead_status": "REVIEW_REQUIRED",
+   "doc_type": "probate_filing",
+   "distress_signal": "probate_filing_recent",
+   "probate_docket": "270824",
+   "probate_case_type": "Probate",
+   "filed_date": "2026-12-14",
+   "decedent_name": "Gangi Joseph",
+   "decedent_date_of_birth": "1963-09-28",
+   "decedent_date_of_death": "2026-12-01",
+   "property_city": "Jackson",
+   "property_state": "NJ",
+   "owner_name": null,
+   "owner_resolved": false,
+   "owner_resolution_status": "DANIELS_LAW_REDACTED_AND_NO_PROBATE_ADDRESS",
+   "enrichment_join_unavailable": true
+  },
+  {
+   "lead_id": "surrogate_probate:270827",
+   "lead_origin_type": "RECORDED_EVENT",
+   "additional_lead_origin_types": [
+    "OWNER_STATUS"
+   ],
+   "primary_event_date": "2026-12-14",
+   "qualification_status": "REVIEW_REQUIRED",
+   "source_ids": [
+    "surrogate_probate"
+   ],
+   "evidence_ids": [
+    "surrogate_probate:270827"
+   ],
+   "lead_status": "REVIEW_REQUIRED",
+   "doc_type": "probate_filing",
+   "distress_signal": "probate_filing_recent",
+   "probate_docket": "270827",
+   "probate_case_type": "Probate",
+   "filed_date": "2026-12-14",
+   "decedent_name": "Lemmerman Bonnie",
+   "decedent_date_of_birth": "1947-12-07",
+   "decedent_date_of_death": "2026-11-30",
+   "property_city": "Jackson",
+   "property_state": "NJ",
+   "owner_name": null,
+   "owner_resolved": false,
+   "owner_resolution_status": "DANIELS_LAW_REDACTED_AND_NO_PROBATE_ADDRESS",
+   "enrichment_join_unavailable": true
+  },
+  {
+   "lead_id": "surrogate_probate:270828",
+   "lead_origin_type": "RECORDED_EVENT",
+   "additional_lead_origin_types": [
+    "OWNER_STATUS"
+   ],
+   "primary_event_date": "2026-12-14",
+   "qualification_status": "REVIEW_REQUIRED",
+   "source_ids": [
+    "surrogate_probate"
+   ],
+   "evidence_ids": [
+    "surrogate_probate:270828"
+   ],
+   "lead_status": "REVIEW_REQUIRED",
+   "doc_type": "probate_filing",
+   "distress_signal": "probate_filing_recent",
+   "probate_docket": "270828",
+   "probate_case_type": "Caveats",
+   "filed_date": "2026-12-14",
+   "decedent_name": "Drzewiecki Edward  J. Jr.",
+   "decedent_date_of_birth": null,
+   "decedent_date_of_death": "2026-11-21",
+   "property_city": "Little Egg Harbor",
+   "property_state": "NJ",
+   "owner_name": null,
+   "owner_resolved": false,
+   "owner_resolution_status": "DANIELS_LAW_REDACTED_AND_NO_PROBATE_ADDRESS",
+   "enrichment_join_unavailable": true
   }
  ],
  "dealmachine_enrichment": {
-  "enriched_at": "2026-12-13T21:17:34.753206+00:00",
+  "enriched_at": "2026-12-15T01:37:24.392315+00:00",
   "scope": "COMMERCIAL_ENRICHMENT_SOURCE",
   "source": "dealmachine",
   "actionable_targets": 768,
@@ -221819,22 +222359,22 @@
   "emails_attached": 990,
   "credits_before": {
    "included": 100000,
-   "total_available": 85937,
+   "total_available": 33373,
    "total_cap": 100000,
    "base_included": 100000,
    "monthly_credit_grant_cap": 0,
    "monthly_included": 100000,
    "additional_credit_balance": 0,
-   "used": 14063,
-   "remaining": 85937,
-   "monthly_remaining": 85937,
+   "used": 66627,
+   "remaining": 33373,
+   "monthly_remaining": 33373,
    "additional_remaining": 0,
    "overage": 0,
    "pools": {
     "monthly": {
      "included": 100000,
-     "used": 14063,
-     "remaining": 85937
+     "used": 66627,
+     "remaining": 33373
     },
     "additional": {
      "available": 0,
@@ -221843,29 +222383,29 @@
     }
    },
    "breakdown": {
-    "properties": 10475,
-    "people": 3588,
+    "properties": 62700,
+    "people": 3927,
     "companies": 0
    }
   },
   "credits_after": {
    "included": 100000,
-   "total_available": 85937,
+   "total_available": 33373,
    "total_cap": 100000,
    "base_included": 100000,
    "monthly_credit_grant_cap": 0,
    "monthly_included": 100000,
    "additional_credit_balance": 0,
-   "used": 14063,
-   "remaining": 85937,
-   "monthly_remaining": 85937,
+   "used": 66627,
+   "remaining": 33373,
+   "monthly_remaining": 33373,
    "additional_remaining": 0,
    "overage": 0,
    "pools": {
     "monthly": {
      "included": 100000,
-     "used": 14063,
-     "remaining": 85937
+     "used": 66627,
+     "remaining": 33373
     },
     "additional": {
      "available": 0,
@@ -221874,8 +222414,8 @@
     }
    },
    "breakdown": {
-    "properties": 10475,
-    "people": 3588,
+    "properties": 62700,
+    "people": 3927,
     "companies": 0
    }
   }
