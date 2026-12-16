@@ -1,5 +1,115 @@
 {
   "mode": "live",
-  "pushed": 0,
-  "results": []
+  "attempted": 12,
+  "pushed": 12,
+  "results": [
+    {
+      "key": "1530_20.31_16|CH779531",
+      "status": 201,
+      "contact_id": "Iiwc75Ye51yzVXdPk6XM",
+      "tags": [
+        "ocean-new-lead",
+        "ocean county"
+      ]
+    },
+    {
+      "key": "1508_412.10_12|CH780275",
+      "status": 201,
+      "contact_id": "LXgWHd5yx2MGnBxKakE8",
+      "tags": [
+        "ocean-new-lead",
+        "ocean county"
+      ]
+    },
+    {
+      "key": "1530_21.20_21|CH780594",
+      "status": 201,
+      "contact_id": "62ynGGMpZJg1zbvJgdU2",
+      "tags": [
+        "ocean-new-lead",
+        "ocean county"
+      ]
+    },
+    {
+      "key": "1508_540.05_7|CH780828",
+      "status": 201,
+      "contact_id": "Njhev81k7EJkMvjRFKFd",
+      "tags": [
+        "ocean-new-lead",
+        "ocean county"
+      ]
+    },
+    {
+      "key": "1515_1587_1222.02|CH780829",
+      "status": 201,
+      "contact_id": "B4lTlyn0BVpp7NHeK8lQ",
+      "tags": [
+        "ocean-new-lead",
+        "ocean county"
+      ]
+    },
+    {
+      "key": "1507_159_171|CH780831",
+      "status": 201,
+      "contact_id": "nN63R7eAQVBg77S6seRc",
+      "tags": [
+        "ocean-new-lead",
+        "ocean county"
+      ]
+    },
+    {
+      "key": "1531_147.37_307|CH780834",
+      "status": 201,
+      "contact_id": "2OXC8TFzv2EChB5bIXU2",
+      "tags": [
+        "ocean-new-lead",
+        "ocean county"
+      ]
+    },
+    {
+      "key": "1530_21.14_5|CH780838",
+      "status": 201,
+      "contact_id": "FnWzpS5ssjz0eEldhOb6",
+      "tags": [
+        "ocean-new-lead",
+        "ocean county"
+      ]
+    },
+    {
+      "key": "1515_524.01_90|CH780839",
+      "status": 201,
+      "contact_id": "mdxkyAvLVEmypVT9qBcy",
+      "tags": [
+        "ocean-new-lead",
+        "ocean county"
+      ]
+    },
+    {
+      "key": "1501_92.82_7|CH780840",
+      "status": 201,
+      "contact_id": "IOf6u3NIl5A2MOjlol1f",
+      "tags": [
+        "ocean-new-lead",
+        "ocean county"
+      ]
+    },
+    {
+      "key": "1508_414.02_3|CH780841",
+      "status": 201,
+      "contact_id": "pXobUrwgGiGy6hCPl31G",
+      "tags": [
+        "ocean-new-lead",
+        "ocean county"
+      ]
+    },
+    {
+      "key": "1517_326.20_4|CH780842",
+      "status": 201,
+      "contact_id": "O4K2Oywy1jLsgRRofkd6",
+      "tags": [
+        "ocean-new-lead",
+        "ocean county"
+      ]
+    }
+  ]
 }
