@@ -3,13 +3,13 @@
  "county_name": "Ocean County",
  "state_name": "New Jersey",
  "framework_version": "v5.5.0",
- "build_timestamp": "2026-12-16T02:11:42Z",
+ "build_timestamp": "2026-12-16T17:01:09Z",
  "build_mode": "PARTIAL_BUILD",
- "total_leads": 4487,
+ "total_leads": 4513,
  "lead_counts_by_signal": {
-  "foreclosure_sale_scheduled": 264,
+  "foreclosure_sale_scheduled": 285,
   "foreclosure_notice_published": 2,
-  "probate_filing_recent": 3717,
+  "probate_filing_recent": 3722,
   "tax_default_brick": 504
  },
  "hls_brick_status": {
@@ -30,12 +30,12 @@
  },
  "tax_board_detail_indexed": 10,
  "lead_counts_by_status": {
-  "APPROVED_FOR_DASHBOARD": 573,
-  "REVIEW_REQUIRED": 3914
+  "APPROVED_FOR_DASHBOARD": 598,
+  "REVIEW_REQUIRED": 3915
  },
  "parcel_join": {
-  "hits": 43,
-  "misses": 15,
+  "hits": 27,
+  "misses": 8,
   "resolved_owner_fraction": 0.0,
   "enrichment_join_unavailable": true,
   "enrichment_join_unavailable_reason": "Daniel's Law (P.L. 2020, c. 125) redacts owner_name from NJOGIS Ocean County parcels/MOD-IV. Surrogate probate records carry decedent name + town but no street address. Owner-resolution path requires either S8 Tax Board owner probe OR S3 Clerk land-records unlock."
@@ -59,7 +59,7 @@
     "OWNER_STATUS"
    ],
    "source_role": "BLOCKED_SOURCE",
-   "reported_at": "2026-12-16T02:10:33Z",
+   "reported_at": "2026-12-16T16:59:54Z",
    "v5_5_0_recon_anchor": "runs/ocean_nj/recon/source_of_record_matrix.json#sources"
   },
   {
@@ -76,7 +76,7 @@
     "RECORDED_EVENT"
    ],
    "source_role": "BLOCKED_SOURCE",
-   "reported_at": "2026-12-16T02:10:33Z",
+   "reported_at": "2026-12-16T16:59:54Z",
    "v5_5_0_recon_anchor": "runs/ocean_nj/recon/source_of_record_matrix.json#sources"
   },
   {
@@ -94,7 +94,7 @@
     "TAX_DEFAULT"
    ],
    "source_role": "BLOCKED_SOURCE",
-   "reported_at": "2026-12-16T02:10:33Z",
+   "reported_at": "2026-12-16T16:59:54Z",
    "v5_5_0_recon_anchor": "runs/ocean_nj/recon/source_of_record_matrix.json#sources"
   },
   {
@@ -109,7 +109,7 @@
    ],
    "intended_lead_origins": [],
    "source_role": "BLOCKED_SOURCE",
-   "reported_at": "2026-12-16T02:10:33Z",
+   "reported_at": "2026-12-16T16:59:54Z",
    "v5_5_0_recon_anchor": "runs/ocean_nj/recon/source_of_record_matrix.json#sources"
   }
  ],
@@ -878,25 +878,25 @@
   {
    "lead_id": "sheriff_foreclosure:CH_780408",
    "lead_origin_type": "RECORDED_EVENT",
-   "primary_event_date": "2026-08-11",
-   "scheduled_event_category": "PAST_SALE",
-   "qualification_status": "REVIEW_REQUIRED",
+   "primary_event_date": "2027-01-05",
+   "scheduled_event_category": "UPCOMING_SALE",
+   "qualification_status": "QUALIFIED",
    "source_ids": [
     "sheriff_foreclosure"
    ],
    "evidence_ids": [
     "sheriff_foreclosure:CH_780408"
    ],
-   "lead_status": "REVIEW_REQUIRED",
+   "lead_status": "APPROVED_FOR_DASHBOARD",
    "doc_type": "sheriff_sale_listing",
    "distress_signal": "foreclosure_sale_scheduled",
    "chancery_docket": "CH 780408",
    "plaintiff": "MCLP ASSET COMPANY, INC.",
    "defendant_name": "JOHN PADILLA, ET UX, ET ALS",
-   "upset_amount": 551068.29,
-   "sale_date": "2026-08-11",
+   "upset_amount": 586898.83,
+   "sale_date": "2027-01-05",
    "adjournment_date": null,
-   "sheriff_status": "BANKRUPTCY",
+   "sheriff_status": null,
    "attorney_firm": "KNUCKLES & MANFRO, LLP",
    "attorney_phone": "201-391-0370",
    "property_address": "215 FREEHOLD ROAD",
@@ -1825,9 +1825,9 @@
   {
    "lead_id": "sheriff_foreclosure:CH_780667",
    "lead_origin_type": "RECORDED_EVENT",
-   "primary_event_date": "2026-09-08",
-   "scheduled_event_category": "PAST_SALE",
-   "qualification_status": "REVIEW_REQUIRED",
+   "primary_event_date": "2027-01-05",
+   "scheduled_event_category": "UPCOMING_SALE",
+   "qualification_status": "QUALIFIED",
    "source_ids": [
     "sheriff_foreclosure",
     "njogis_parcels_modiv"
@@ -1836,16 +1836,16 @@
     "sheriff_foreclosure:CH_780667",
     "njogis_parcels_modiv:1506_730_5"
    ],
-   "lead_status": "REVIEW_REQUIRED",
+   "lead_status": "APPROVED_FOR_DASHBOARD",
    "doc_type": "sheriff_sale_listing",
    "distress_signal": "foreclosure_sale_scheduled",
    "chancery_docket": "CH 780667",
    "plaintiff": "AMERICAN NEIGHBORHOOD MORTGAGE ACCE",
    "defendant_name": "MATTHEW STERN, ET ALS",
-   "upset_amount": 554449.51,
-   "sale_date": "2026-09-08",
+   "upset_amount": 588369.51,
+   "sale_date": "2027-01-05",
    "adjournment_date": null,
-   "sheriff_status": "BANKRUPTCY",
+   "sheriff_status": null,
    "attorney_firm": "KML LAW GROUP, P.C.",
    "attorney_phone": "215-627-1322",
    "property_address": "530 EASTERN BLVD",
@@ -132294,9 +132294,9 @@
   {
    "lead_id": "sheriff_foreclosure:CH_779761",
    "lead_origin_type": "RECORDED_EVENT",
-   "primary_event_date": "2026-09-08",
-   "scheduled_event_category": "PAST_SALE",
-   "qualification_status": "REVIEW_REQUIRED",
+   "primary_event_date": "2027-01-05",
+   "scheduled_event_category": "UPCOMING_SALE",
+   "qualification_status": "QUALIFIED",
    "source_ids": [
     "sheriff_foreclosure",
     "njogis_parcels_modiv"
@@ -132305,16 +132305,16 @@
     "sheriff_foreclosure:CH_779761",
     "njogis_parcels_modiv:1501_92.40_6"
    ],
-   "lead_status": "REVIEW_REQUIRED",
+   "lead_status": "APPROVED_FOR_DASHBOARD",
    "doc_type": "sheriff_sale_listing",
    "distress_signal": "foreclosure_sale_scheduled",
    "chancery_docket": "CH 779761",
    "plaintiff": "AJAX MORTGAGE LOAN TRUST 2021-F, MO",
    "defendant_name": "HOLLY A. DAUBER, ET ALS",
-   "upset_amount": 636920.05,
-   "sale_date": "2026-09-08",
+   "upset_amount": 674198.18,
+   "sale_date": "2027-01-05",
    "adjournment_date": null,
-   "sheriff_status": "BANKRUPTCY",
+   "sheriff_status": null,
    "attorney_firm": "FRIEDMAN VARTOLO LLP",
    "attorney_phone": "212-471-5100",
    "property_address": "152 NAUTILUS DRIVE",
@@ -175771,7 +175771,7 @@
    "lead_origin_type": "RECORDED_EVENT",
    "primary_event_date": "2027-01-05",
    "scheduled_event_category": "UPCOMING_SALE",
-   "qualification_status": "REVIEW_REQUIRED",
+   "qualification_status": "QUALIFIED",
    "source_ids": [
     "sheriff_foreclosure",
     "njogis_parcels_modiv"
@@ -175787,9 +175787,9 @@
    "plaintiff": "U.S. BANK NATIONAL ASSOCIATION, AS",
    "defendant_name": "ELIZABETH KRALJEV-VARELLAS, ETC., ET ALS",
    "upset_amount": 385413.27,
-   "sale_date": "2026-12-01",
-   "adjournment_date": "2027-01-05",
-   "sheriff_status": "ADJOURNED UNTIL",
+   "sale_date": "2027-01-05",
+   "adjournment_date": null,
+   "sheriff_status": null,
    "attorney_firm": "ROBERTSON ANSCHUTZ SCHNEID CRANE & PARTNERS PLLC.",
    "attorney_phone": "973-575-0707",
    "property_address": "4 CHIPPEWA RD TOMS",
@@ -191265,7 +191265,7 @@
    "lead_origin_type": "RECORDED_EVENT",
    "primary_event_date": "2027-01-05",
    "scheduled_event_category": "UPCOMING_SALE",
-   "qualification_status": "REVIEW_REQUIRED",
+   "qualification_status": "QUALIFIED",
    "source_ids": [
     "sheriff_foreclosure",
     "njogis_parcels_modiv"
@@ -191281,9 +191281,9 @@
    "plaintiff": "PHH MORTGAGE CORPORATION",
    "defendant_name": "WADE E. WNEK",
    "upset_amount": 741531.06,
-   "sale_date": "2026-11-17",
-   "adjournment_date": "2027-01-05",
-   "sheriff_status": "ADJOURNED UNTIL",
+   "sale_date": "2027-01-05",
+   "adjournment_date": null,
+   "sheriff_status": null,
    "attorney_firm": "ROBERTSON ANSCHUTZ SCHNEID CRANE & PARTNERS PLLC.",
    "attorney_phone": "973-575-0707",
    "property_address": "956 YELLOWBANK RD TOMS",
@@ -191523,8 +191523,8 @@
   {
    "lead_id": "sheriff_foreclosure:CH_780628",
    "lead_origin_type": "RECORDED_EVENT",
-   "primary_event_date": "2026-11-17",
-   "scheduled_event_category": "PAST_SALE",
+   "primary_event_date": "2027-01-05",
+   "scheduled_event_category": "UPCOMING_SALE",
    "qualification_status": "QUALIFIED",
    "source_ids": [
     "sheriff_foreclosure"
@@ -191532,14 +191532,14 @@
    "evidence_ids": [
     "sheriff_foreclosure:CH_780628"
    ],
-   "lead_status": "REVIEW_REQUIRED",
+   "lead_status": "APPROVED_FOR_DASHBOARD",
    "doc_type": "sheriff_sale_listing",
    "distress_signal": "foreclosure_sale_scheduled",
    "chancery_docket": "CH 780628",
    "plaintiff": "ROCKET MORTGAGE, LLC F/K/A QUICKEN",
    "defendant_name": "ROBERT M. PLACER, ET AL",
-   "upset_amount": 440541.1,
-   "sale_date": "2026-11-17",
+   "upset_amount": 444103.02,
+   "sale_date": "2027-01-05",
    "adjournment_date": null,
    "sheriff_status": null,
    "attorney_firm": "STERN & EISENBERG, PC",
@@ -209936,7 +209936,7 @@
    "lead_origin_type": "RECORDED_EVENT",
    "primary_event_date": "2027-01-05",
    "scheduled_event_category": "UPCOMING_SALE",
-   "qualification_status": "REVIEW_REQUIRED",
+   "qualification_status": "QUALIFIED",
    "source_ids": [
     "sheriff_foreclosure"
    ],
@@ -209950,9 +209950,9 @@
    "plaintiff": "SILVER RIDGE PARK ASSOCIATION, INC.",
    "defendant_name": "STEPHEN SCHROEDER",
    "upset_amount": 14024.2,
-   "sale_date": "2026-12-01",
-   "adjournment_date": "2027-01-05",
-   "sheriff_status": "ADJOURNED UNTIL",
+   "sale_date": "2027-01-05",
+   "adjournment_date": null,
+   "sheriff_status": null,
    "attorney_firm": null,
    "attorney_phone": null,
    "property_address": "48 CAMBRIDGE COURT TOMS",
@@ -210076,7 +210076,7 @@
    "lead_origin_type": "RECORDED_EVENT",
    "primary_event_date": "2027-01-05",
    "scheduled_event_category": "UPCOMING_SALE",
-   "qualification_status": "REVIEW_REQUIRED",
+   "qualification_status": "QUALIFIED",
    "source_ids": [
     "sheriff_foreclosure",
     "njogis_parcels_modiv"
@@ -210092,9 +210092,9 @@
    "plaintiff": "CITIGROUP MORTGAGE LOAN TRUST 2024-",
    "defendant_name": "CHANA MIRIAM KESSERMAN",
    "upset_amount": 269188.71,
-   "sale_date": "2026-12-01",
-   "adjournment_date": "2027-01-05",
-   "sheriff_status": "ADJOURNED UNTIL",
+   "sale_date": "2027-01-05",
+   "adjournment_date": null,
+   "sheriff_status": null,
    "attorney_firm": "FEIN, SUCH, KAHN & SHEPARD, PC",
    "attorney_phone": "973-538-4700",
    "property_address": "149 LUCY ROAD",
@@ -210227,7 +210227,7 @@
    "lead_origin_type": "RECORDED_EVENT",
    "primary_event_date": "2027-01-05",
    "scheduled_event_category": "UPCOMING_SALE",
-   "qualification_status": "REVIEW_REQUIRED",
+   "qualification_status": "QUALIFIED",
    "source_ids": [
     "sheriff_foreclosure",
     "njogis_parcels_modiv"
@@ -210243,9 +210243,9 @@
    "plaintiff": "CARRINGTON MORTGAGE SERVICES, LLC",
    "defendant_name": "JENNIFER LYNN BACHMAN, ET ALS",
    "upset_amount": 454613.13,
-   "sale_date": "2026-12-01",
-   "adjournment_date": "2027-01-05",
-   "sheriff_status": "ADJOURNED UNTIL",
+   "sale_date": "2027-01-05",
+   "adjournment_date": null,
+   "sheriff_status": null,
    "attorney_firm": "MCCALLA RAYMER LEIBERRT PIERCE LLP",
    "attorney_phone": "732-902-5399",
    "property_address": "22 LAWRENCE AVENUE",
@@ -210380,7 +210380,7 @@
    "lead_origin_type": "RECORDED_EVENT",
    "primary_event_date": "2027-01-05",
    "scheduled_event_category": "UPCOMING_SALE",
-   "qualification_status": "REVIEW_REQUIRED",
+   "qualification_status": "QUALIFIED",
    "source_ids": [
     "sheriff_foreclosure",
     "njogis_parcels_modiv"
@@ -210396,9 +210396,9 @@
    "plaintiff": "LEISURE VILLAGE EAST ASSOCIATION, I",
    "defendant_name": "CHRISTOPHER FLEMING",
    "upset_amount": 14706.71,
-   "sale_date": "2026-12-01",
-   "adjournment_date": "2027-01-05",
-   "sheriff_status": "ADJOURNED UNTIL",
+   "sale_date": "2027-01-05",
+   "adjournment_date": null,
+   "sheriff_status": null,
    "attorney_firm": "MCGOVERN LEGAL SERVICES, LLC.",
    "attorney_phone": "732-246-1221",
    "property_address": "1150B ARGYLL CIRCLE",
@@ -210720,7 +210720,7 @@
    "lead_origin_type": "RECORDED_EVENT",
    "primary_event_date": "2027-01-05",
    "scheduled_event_category": "UPCOMING_SALE",
-   "qualification_status": "REVIEW_REQUIRED",
+   "qualification_status": "QUALIFIED",
    "source_ids": [
     "sheriff_foreclosure",
     "njogis_parcels_modiv"
@@ -210736,9 +210736,9 @@
    "plaintiff": "LAKEVIEW LOAN SERVICING, LLC",
    "defendant_name": "KYLE THORNTON, ET ALS",
    "upset_amount": 392711.47,
-   "sale_date": "2026-12-01",
-   "adjournment_date": "2027-01-05",
-   "sheriff_status": "ADJOURNED UNTIL",
+   "sale_date": "2027-01-05",
+   "adjournment_date": null,
+   "sheriff_status": null,
    "attorney_firm": "BROCK & SCOTT PLLC",
    "attorney_phone": "844-856-6646",
    "property_address": "30 BUTTERNUT LANE",
@@ -210873,7 +210873,7 @@
    "lead_origin_type": "RECORDED_EVENT",
    "primary_event_date": "2027-01-05",
    "scheduled_event_category": "UPCOMING_SALE",
-   "qualification_status": "REVIEW_REQUIRED",
+   "qualification_status": "QUALIFIED",
    "source_ids": [
     "sheriff_foreclosure",
     "njogis_parcels_modiv"
@@ -210889,9 +210889,9 @@
    "plaintiff": "NATIONSTAR MORTGAGE LLC",
    "defendant_name": "GARY LEE ENGLE, ET ALS",
    "upset_amount": 412241.51,
-   "sale_date": "2026-12-01",
-   "adjournment_date": "2027-01-05",
-   "sheriff_status": "ADJOURNED UNTIL",
+   "sale_date": "2027-01-05",
+   "adjournment_date": null,
+   "sheriff_status": null,
    "attorney_firm": "FRENKEL LAMBERT WEISS WEISMAN & GORDON, LLP",
    "attorney_phone": "973-325-8800",
    "property_address": "25 BOOM LANE",
@@ -211026,7 +211026,7 @@
    "lead_origin_type": "RECORDED_EVENT",
    "primary_event_date": "2027-01-05",
    "scheduled_event_category": "UPCOMING_SALE",
-   "qualification_status": "REVIEW_REQUIRED",
+   "qualification_status": "QUALIFIED",
    "source_ids": [
     "sheriff_foreclosure",
     "njogis_parcels_modiv"
@@ -211042,9 +211042,9 @@
    "plaintiff": "LAKEVIEW LOAN SERVICING, LLC",
    "defendant_name": "THOMAS J. SCANLON JR, ET ALS",
    "upset_amount": 316529.84,
-   "sale_date": "2026-12-01",
-   "adjournment_date": "2027-01-05",
-   "sheriff_status": "ADJOURNED UNTIL",
+   "sale_date": "2027-01-05",
+   "adjournment_date": null,
+   "sheriff_status": null,
    "attorney_firm": "BROCK & SCOTT PLLC",
    "attorney_phone": "844-856-6646",
    "property_address": "477 COLORADO AVE WEST",
@@ -211219,8 +211219,8 @@
   {
    "lead_id": "sheriff_foreclosure:CH_780808",
    "lead_origin_type": "RECORDED_EVENT",
-   "primary_event_date": "2026-12-01",
-   "scheduled_event_category": "PAST_SALE",
+   "primary_event_date": "2027-01-05",
+   "scheduled_event_category": "UPCOMING_SALE",
    "qualification_status": "QUALIFIED",
    "source_ids": [
     "sheriff_foreclosure",
@@ -211230,14 +211230,14 @@
     "sheriff_foreclosure:CH_780808",
     "njogis_parcels_modiv:1519_102.24_29"
    ],
-   "lead_status": "REVIEW_REQUIRED",
+   "lead_status": "APPROVED_FOR_DASHBOARD",
    "doc_type": "sheriff_sale_listing",
    "distress_signal": "foreclosure_sale_scheduled",
    "chancery_docket": "CH 780808",
    "plaintiff": "LOANDEPOT.COM, LLC",
    "defendant_name": "FREDERICK HARKER, ET ALS",
-   "upset_amount": 173557.98,
-   "sale_date": "2026-12-01",
+   "upset_amount": 174615.52,
+   "sale_date": "2027-01-05",
    "adjournment_date": null,
    "sheriff_status": null,
    "attorney_firm": "BROCK & SCOTT PLLC",
@@ -223030,41 +223030,3528 @@
    "owner_resolved": false,
    "owner_resolution_status": "DANIELS_LAW_REDACTED_AND_NO_PROBATE_ADDRESS",
    "enrichment_join_unavailable": true
+  },
+  {
+   "lead_id": "sheriff_foreclosure:CH_779531",
+   "lead_origin_type": "RECORDED_EVENT",
+   "primary_event_date": "2027-01-05",
+   "scheduled_event_category": "UPCOMING_SALE",
+   "qualification_status": "QUALIFIED",
+   "source_ids": [
+    "sheriff_foreclosure",
+    "njogis_parcels_modiv"
+   ],
+   "evidence_ids": [
+    "sheriff_foreclosure:CH_779531",
+    "njogis_parcels_modiv:1530_20.31_16"
+   ],
+   "lead_status": "APPROVED_FOR_DASHBOARD",
+   "doc_type": "sheriff_sale_listing",
+   "distress_signal": "foreclosure_sale_scheduled",
+   "chancery_docket": "CH 779531",
+   "plaintiff": "U.S. BANK NATIONAL ASSOCIATION NOT",
+   "defendant_name": "CAROLYN BARNETT, ET VIR, ET ALS",
+   "upset_amount": 381183.08,
+   "sale_date": "2027-01-05",
+   "adjournment_date": null,
+   "sheriff_status": null,
+   "attorney_firm": "FRIEDMAN VARTOLO LLP",
+   "attorney_phone": "212-471-5100",
+   "property_address": null,
+   "property_city": null,
+   "property_state": "NJ",
+   "property_zip": null,
+   "block": "20.31",
+   "lot": "16",
+   "owner_name": "Frederick Basso",
+   "owner_resolved": true,
+   "owner_resolution_status": "DEALMACHINE_RESOLVED",
+   "parcel_id": "1530_20.31_16",
+   "parcel_muni": "SOUTH TOMS RIVER BORO",
+   "parcel_address": "143 DITTMAR DR",
+   "land_value": 66600,
+   "improvement_value": 115300,
+   "net_value": 181900,
+   "year_built": 1962,
+   "acreage": 0.2282,
+   "dwelling_units": 1,
+   "last_sale_price": 10,
+   "last_sale_date": "2006-01-12",
+   "prop_class": "2",
+   "dealmachine": {
+    "source": "dealmachine",
+    "scope": "COMMERCIAL_ENRICHMENT_SOURCE",
+    "matched": true,
+    "enrichment_status": "enriched",
+    "matched_by": "apn",
+    "enriched_at": "2026-12-16T17:01:34.763663+00:00",
+    "billing_cycle": "2026-12-07T18:06:43.000Z",
+    "owner_name": "Frederick Basso",
+    "owner_names": [
+     "Frederick Basso",
+     "Carolyn Basso"
+    ],
+    "phones": [
+     "7327798603",
+     "7326879546",
+     "6093893238",
+     "7326876879"
+    ],
+    "emails": [
+     "ANGEL4BASS92405@GMAIL.COM",
+     "BASSOYANK@AOL.COM",
+     "ANGEL4BASS92405@AOL.COM",
+     "CBASSO0422@ICLOUD.COM"
+    ],
+    "contacts": [
+     {
+      "dm_person_id": "per_15033007459",
+      "full_name": "Frederick Basso",
+      "first_name": "Frederick",
+      "last_name": "Basso",
+      "contact_type": "owner",
+      "is_resident": true,
+      "phones": [
+       {
+        "number": "7327798603",
+        "type": "wireless",
+        "do_not_call": true
+       },
+       {
+        "number": "7326879546",
+        "type": "wireless",
+        "do_not_call": false
+       },
+       {
+        "number": "6093893238",
+        "type": "wireless",
+        "do_not_call": false
+       }
+      ],
+      "emails": [
+       "ANGEL4BASS92405@GMAIL.COM",
+       "BASSOYANK@AOL.COM"
+      ]
+     },
+     {
+      "dm_person_id": "per_150187561468",
+      "full_name": "Carolyn Basso",
+      "first_name": "Carolyn",
+      "last_name": "Basso",
+      "contact_type": "owner",
+      "is_resident": true,
+      "phones": [
+       {
+        "number": "7326876879",
+        "type": "wireless",
+        "do_not_call": true
+       },
+       {
+        "number": "7327798603",
+        "type": "wireless",
+        "do_not_call": true
+       },
+       {
+        "number": "7326879546",
+        "type": "wireless",
+        "do_not_call": false
+       }
+      ],
+      "emails": [
+       "ANGEL4BASS92405@AOL.COM",
+       "ANGEL4BASS92405@GMAIL.COM",
+       "CBASSO0422@ICLOUD.COM"
+      ]
+     }
+    ],
+    "mailing_address": "143 Dittmar Dr Toms River, NJ 08757",
+    "property": {
+     "dm_property_id": "prop_86926314",
+     "full_address": "143 Dittmar Dr Toms River, NJ 08757",
+     "address": "143 Dittmar Dr",
+     "city": "Toms River",
+     "state": "NJ",
+     "zip": "08757",
+     "latitude": 39.943859,
+     "longitude": -74.218659,
+     "estimated_value": 437000,
+     "estimated_equity_amount": 364641,
+     "estimated_equity_percentage": 84,
+     "year_built": 1962,
+     "living_area_sqft": 1515,
+     "lot_size_sqft": 9940,
+     "num_bedrooms": 5,
+     "num_bathrooms": 1,
+     "last_sale_date": "2005-03-09",
+     "last_sale_amount": 205000,
+     "total_assessed_value": 181900,
+     "annual_property_tax_amount": 6403,
+     "num_mortgages": 1,
+     "total_original_loan_amount": 158847,
+     "total_estimated_loan_balance": 72359,
+     "owner_occupied": true,
+     "apn": "30-00020-31-00016"
+    },
+    "mortgages": [
+     {
+      "mortgage_number": 1,
+      "id": "2108976146",
+      "transaction_id": "2108976146",
+      "lender_name": "Allied Home Mortgage Capital C",
+      "is_private_lender": false,
+      "loan_type_id": 27,
+      "loan_type": "Unknown",
+      "loan_financing_type": "Unknown Financing Type",
+      "loan_amount": 158847,
+      "loan_balance": 72359,
+      "loan_interest_rate": 5.75,
+      "loan_term_months": 360,
+      "loan_start_date": "2004-12-06",
+      "loan_recording_date": "2004-12-06",
+      "loan_due_date": "2034-12-01",
+      "has_adjustable_rate_rider": false,
+      "lien_position": 1,
+      "estimated_payment_amount": 926.99,
+      "classification": "primary",
+      "classification_label": "Primary mortgage",
+      "classification_reason": "The mortgage record identifies this as lien position 1."
+     }
+    ],
+    "credits": {
+     "properties": 1,
+     "people": 2
+    }
+   },
+   "dm_enrichment_status": "enriched",
+   "enrichment_sources": [
+    "dealmachine"
+   ],
+   "owner_name_source": "dealmachine",
+   "owner_resolution_status_prior": "DANIELS_LAW_REDACTED",
+   "daniels_law_backfilled": true,
+   "owner_occupied": true,
+   "owner_mailing_address": "143 DITTMAR DR",
+   "owner_mailing_city": "SO TOMS RIVER",
+   "owner_mailing_state": "NJ",
+   "owner_mailing_zip": "08757",
+   "absentee": false,
+   "out_of_state": false
+  },
+  {
+   "lead_id": "sheriff_foreclosure:CH_780275",
+   "lead_origin_type": "RECORDED_EVENT",
+   "primary_event_date": "2027-01-05",
+   "scheduled_event_category": "UPCOMING_SALE",
+   "qualification_status": "QUALIFIED",
+   "source_ids": [
+    "sheriff_foreclosure",
+    "njogis_parcels_modiv"
+   ],
+   "evidence_ids": [
+    "sheriff_foreclosure:CH_780275",
+    "njogis_parcels_modiv:1508_412.10_12"
+   ],
+   "lead_status": "APPROVED_FOR_DASHBOARD",
+   "doc_type": "sheriff_sale_listing",
+   "distress_signal": "foreclosure_sale_scheduled",
+   "chancery_docket": "CH 780275",
+   "plaintiff": "ROCKET MORTGAGE, LLC F/K/A QUICKEN",
+   "defendant_name": "VINCENT AQUILA, ET AL",
+   "upset_amount": 88154.16,
+   "sale_date": "2027-01-05",
+   "adjournment_date": null,
+   "sheriff_status": null,
+   "attorney_firm": "BROCK & SCOTT PLLC",
+   "attorney_phone": "844-856-6646",
+   "property_address": "66 HEATHER NARROWS TOMS",
+   "property_city": "RIVER",
+   "property_state": "NJ",
+   "property_zip": "08755",
+   "block": "412.10",
+   "lot": "12",
+   "owner_name": "Vincent Aquila",
+   "owner_resolved": true,
+   "owner_resolution_status": "DEALMACHINE_RESOLVED",
+   "parcel_id": "1508_412.10_12",
+   "parcel_muni": "TOMS RIVER TWP",
+   "parcel_address": "66 HEATHER NARROWS",
+   "land_value": 41000,
+   "improvement_value": 92400,
+   "net_value": 133400,
+   "year_built": 1967,
+   "acreage": 0.156,
+   "dwelling_units": 1,
+   "last_sale_price": 147000,
+   "last_sale_date": "2005-04-25",
+   "prop_class": "2",
+   "dealmachine": {
+    "source": "dealmachine",
+    "scope": "COMMERCIAL_ENRICHMENT_SOURCE",
+    "matched": true,
+    "enrichment_status": "enriched",
+    "matched_by": "apn",
+    "enriched_at": "2026-12-16T17:01:34.763663+00:00",
+    "billing_cycle": "2026-12-07T18:06:43.000Z",
+    "owner_name": "Vincent Aquila",
+    "owner_names": [
+     "Vincent Aquila"
+    ],
+    "phones": [
+     "5185690948",
+     "5183146684",
+     "7322447415"
+    ],
+    "emails": [
+     "DELLTRAINER@HOTMAIL.COM"
+    ],
+    "contacts": [
+     {
+      "dm_person_id": "per_150817082519",
+      "full_name": "Vincent Aquila",
+      "first_name": "Vincent",
+      "last_name": "Aquila",
+      "contact_type": "owner",
+      "is_resident": true,
+      "phones": [
+       {
+        "number": "5185690948",
+        "type": "wireless",
+        "do_not_call": true
+       },
+       {
+        "number": "5183146684",
+        "type": "landline",
+        "do_not_call": true
+       },
+       {
+        "number": "7322447415",
+        "type": "landline",
+        "do_not_call": true
+       }
+      ],
+      "emails": [
+       "DELLTRAINER@HOTMAIL.COM"
+      ]
+     }
+    ],
+    "mailing_address": "66 Heather Narrows Toms River, NJ 08755",
+    "property": {
+     "dm_property_id": "prop_86758010",
+     "full_address": "66 Heather Narrows Toms River, NJ 08755",
+     "address": "66 Heather Narrows",
+     "city": "Toms River",
+     "state": "NJ",
+     "zip": "08755",
+     "latitude": 39.999803,
+     "longitude": -74.227461,
+     "estimated_value": 277000,
+     "estimated_equity_amount": 145788,
+     "estimated_equity_percentage": 53,
+     "year_built": 1967,
+     "living_area_sqft": 896,
+     "lot_size_sqft": 6795,
+     "num_bedrooms": 2,
+     "num_bathrooms": 1,
+     "last_sale_date": "2005-06-30",
+     "last_sale_amount": 147000,
+     "total_assessed_value": 133400,
+     "annual_property_tax_amount": 2608,
+     "num_mortgages": 2,
+     "total_original_loan_amount": 173250,
+     "total_estimated_loan_balance": 131212,
+     "owner_occupied": true,
+     "apn": "08-00412-10-00012"
+    },
+    "mortgages": [
+     {
+      "mortgage_number": 1,
+      "id": "2105893512",
+      "transaction_id": "2105893512",
+      "lender_name": "Quicken Loans INC",
+      "is_private_lender": false,
+      "loan_type_id": 20,
+      "loan_type": "New Conventional",
+      "loan_financing_type": "Unknown Financing Type",
+      "loan_amount": 86625,
+      "loan_balance": 61130,
+      "loan_interest_rate": 3.92,
+      "loan_term_months": 360,
+      "loan_start_date": "2013-07-26",
+      "loan_recording_date": "2013-07-26",
+      "loan_due_date": "2043-08-01",
+      "has_adjustable_rate_rider": false,
+      "lien_position": 1,
+      "estimated_payment_amount": 409.58,
+      "classification": "primary",
+      "classification_label": "Primary mortgage",
+      "classification_reason": "The mortgage record identifies this as lien position 1."
+     },
+     {
+      "mortgage_number": 2,
+      "id": "21198841498",
+      "transaction_id": "21198841498",
+      "lender_name": "Quicken Loans INC",
+      "is_private_lender": false,
+      "loan_type_id": 20,
+      "loan_type": "New Conventional",
+      "loan_financing_type": "Unknown Financing Type",
+      "loan_amount": 86625,
+      "loan_balance": 70082,
+      "loan_interest_rate": 2.8,
+      "loan_term_months": 272,
+      "loan_start_date": "2020-11-25",
+      "loan_recording_date": "2020-11-25",
+      "loan_due_date": "2043-08-01",
+      "has_adjustable_rate_rider": false,
+      "lien_position": 2,
+      "estimated_payment_amount": 430.52,
+      "classification": "subordinate",
+      "classification_label": "Possible second lien",
+      "classification_reason": "The mortgage record identifies this as lien position 2."
+     }
+    ],
+    "credits": {
+     "properties": 1,
+     "people": 1
+    }
+   },
+   "dm_enrichment_status": "enriched",
+   "enrichment_sources": [
+    "dealmachine"
+   ],
+   "owner_name_source": "dealmachine",
+   "owner_resolution_status_prior": "DANIELS_LAW_REDACTED",
+   "daniels_law_backfilled": true,
+   "owner_occupied": true,
+   "owner_mailing_address": "66 HEATHER NARROWS",
+   "owner_mailing_city": "TOMS RIVER,",
+   "owner_mailing_state": "NJ",
+   "owner_mailing_zip": "08755",
+   "absentee": false,
+   "out_of_state": false
+  },
+  {
+   "lead_id": "sheriff_foreclosure:CH_780594",
+   "lead_origin_type": "RECORDED_EVENT",
+   "primary_event_date": "2027-01-05",
+   "scheduled_event_category": "HISTORICAL_CONTEXT_ONLY",
+   "qualification_status": "QUALIFIED",
+   "source_ids": [
+    "sheriff_foreclosure",
+    "njogis_parcels_modiv"
+   ],
+   "evidence_ids": [
+    "sheriff_foreclosure:CH_780594",
+    "njogis_parcels_modiv:1530_21.20_21"
+   ],
+   "lead_status": "REVIEW_REQUIRED",
+   "doc_type": "sheriff_sale_listing",
+   "distress_signal": "foreclosure_sale_scheduled",
+   "chancery_docket": "CH 780594",
+   "plaintiff": "DEUTSCHE BANK NATIONAL TRUST COMPAN",
+   "defendant_name": "ROBERT L. HAILEY, ET ALS",
+   "upset_amount": 473884.02,
+   "sale_date": "2027-01-05",
+   "adjournment_date": null,
+   "sheriff_status": "CANCELLATION",
+   "attorney_firm": "BROCK & SCOTT PLLC",
+   "attorney_phone": "844-856-6646",
+   "property_address": null,
+   "property_city": null,
+   "property_state": "NJ",
+   "property_zip": null,
+   "block": "21.20",
+   "lot": "21",
+   "owner_name": "Robert Hailey",
+   "owner_resolved": true,
+   "owner_resolution_status": "DEALMACHINE_RESOLVED",
+   "parcel_id": "1530_21.20_21",
+   "parcel_muni": "SOUTH TOMS RIVER BORO",
+   "parcel_address": "436 BROOK FOREST DR",
+   "land_value": 65100,
+   "improvement_value": 89000,
+   "net_value": 154100,
+   "year_built": 1961,
+   "acreage": 0.17,
+   "dwelling_units": 1,
+   "last_sale_price": 132000,
+   "last_sale_date": "2002-05-03",
+   "prop_class": "2",
+   "dealmachine": {
+    "source": "dealmachine",
+    "scope": "COMMERCIAL_ENRICHMENT_SOURCE",
+    "matched": true,
+    "enrichment_status": "enriched",
+    "matched_by": "apn",
+    "enriched_at": "2026-12-16T17:01:34.763663+00:00",
+    "billing_cycle": "2026-12-07T18:06:43.000Z",
+    "owner_name": "Robert Hailey",
+    "owner_names": [
+     "Robert Hailey",
+     "Hailey Catena"
+    ],
+    "phones": [
+     "7326089151",
+     "7326446888",
+     "7322811728",
+     "7324309026"
+    ],
+    "emails": [
+     "HAILEYROBERT7@GMAIL.COM",
+     "CATENAHAILEY5@AOL.COM",
+     "GIFTEDPREACHA99@GMAIL.COM",
+     "CATENAHAILEY5@GMAIL.COM",
+     "KITTYKATPAT12@HOTMAIL.COM"
+    ],
+    "contacts": [
+     {
+      "dm_person_id": "per_150376780272",
+      "full_name": "Robert Hailey",
+      "first_name": "Robert",
+      "last_name": "Hailey",
+      "contact_type": "owner",
+      "is_resident": true,
+      "phones": [
+       {
+        "number": "7326089151",
+        "type": "landline",
+        "do_not_call": false
+       },
+       {
+        "number": "7326446888",
+        "type": "wireless",
+        "do_not_call": false
+       },
+       {
+        "number": "7322811728",
+        "type": "landline",
+        "do_not_call": false
+       }
+      ],
+      "emails": [
+       "HAILEYROBERT7@GMAIL.COM",
+       "CATENAHAILEY5@AOL.COM",
+       "GIFTEDPREACHA99@GMAIL.COM"
+      ]
+     },
+     {
+      "dm_person_id": "per_150479104479",
+      "full_name": "Hailey Catena",
+      "first_name": "Hailey",
+      "last_name": "Catena",
+      "contact_type": "owner",
+      "is_resident": true,
+      "phones": [
+       {
+        "number": "7322811728",
+        "type": "landline",
+        "do_not_call": false
+       },
+       {
+        "number": "7324309026",
+        "type": "wireless",
+        "do_not_call": false
+       }
+      ],
+      "emails": [
+       "CATENAHAILEY5@GMAIL.COM",
+       "CATENAHAILEY5@AOL.COM",
+       "KITTYKATPAT12@HOTMAIL.COM"
+      ]
+     }
+    ],
+    "mailing_address": "436 Brook Forest Dr Toms River, NJ 08757",
+    "property": {
+     "dm_property_id": "prop_86959920",
+     "full_address": "436 Brook Forest Dr Toms River, NJ 08757",
+     "address": "436 Brook Forest Dr",
+     "city": "Toms River",
+     "state": "NJ",
+     "zip": "08757",
+     "latitude": 39.935458339,
+     "longitude": -74.21678039,
+     "estimated_value": 408000,
+     "estimated_equity_amount": 251925,
+     "estimated_equity_percentage": 62,
+     "year_built": 1961,
+     "living_area_sqft": 1248,
+     "lot_size_sqft": 7405,
+     "num_bedrooms": 3,
+     "num_bathrooms": 2,
+     "last_sale_date": "2002-05-13",
+     "last_sale_amount": 132000,
+     "total_assessed_value": 154100,
+     "annual_property_tax_amount": 5424,
+     "num_mortgages": 1,
+     "total_original_loan_amount": 237500,
+     "total_estimated_loan_balance": 156075,
+     "owner_occupied": true,
+     "apn": "30-00021-20-00021"
+    },
+    "mortgages": [
+     {
+      "mortgage_number": 1,
+      "id": "2023808580",
+      "transaction_id": "2023808580",
+      "lender_name": "Mjs Lending INC",
+      "is_private_lender": false,
+      "loan_type_id": 27,
+      "loan_type": "Unknown",
+      "loan_financing_type_id": 1,
+      "loan_financing_type": "Adjustable Rate",
+      "loan_amount": 237500,
+      "loan_balance": 156075,
+      "loan_interest_rate": 9.42,
+      "loan_term_months": 360,
+      "loan_start_date": "2007-01-08",
+      "loan_recording_date": "2007-01-08",
+      "loan_due_date": "2037-02-01",
+      "has_adjustable_rate_rider": true,
+      "lien_position": 1,
+      "estimated_payment_amount": 1983.18,
+      "classification": "primary",
+      "classification_label": "Primary mortgage",
+      "classification_reason": "The mortgage record identifies this as lien position 1."
+     }
+    ],
+    "credits": {
+     "properties": 1,
+     "people": 2
+    }
+   },
+   "dm_enrichment_status": "enriched",
+   "enrichment_sources": [
+    "dealmachine"
+   ],
+   "owner_name_source": "dealmachine",
+   "owner_resolution_status_prior": "DANIELS_LAW_REDACTED",
+   "daniels_law_backfilled": true,
+   "owner_occupied": true,
+   "owner_mailing_address": "436 BROOK FOREST DR",
+   "owner_mailing_city": "SO TOMS RIVER",
+   "owner_mailing_state": "NJ",
+   "owner_mailing_zip": "08757",
+   "absentee": false,
+   "out_of_state": false
+  },
+  {
+   "lead_id": "sheriff_foreclosure:CH_780620",
+   "lead_origin_type": "RECORDED_EVENT",
+   "primary_event_date": "2027-02-02",
+   "scheduled_event_category": "UPCOMING_SALE",
+   "qualification_status": "REVIEW_REQUIRED",
+   "source_ids": [
+    "sheriff_foreclosure",
+    "njogis_parcels_modiv"
+   ],
+   "evidence_ids": [
+    "sheriff_foreclosure:CH_780620",
+    "njogis_parcels_modiv:1508_192.42_15"
+   ],
+   "lead_status": "APPROVED_FOR_DASHBOARD",
+   "doc_type": "sheriff_sale_listing",
+   "distress_signal": "foreclosure_sale_scheduled",
+   "chancery_docket": "CH 780620",
+   "plaintiff": "FIFTH THIRD BANK N.A.",
+   "defendant_name": "JOHN F. NEWMAN, ETC.,ET ALS",
+   "upset_amount": 375528.82,
+   "sale_date": "2027-01-05",
+   "adjournment_date": "2027-02-02",
+   "sheriff_status": "ADJOURNED UNTIL",
+   "attorney_firm": "ROBERTSON ANSCHUTZ SCHNEID CRANE & PARTNERS PLLC.",
+   "attorney_phone": "973-575-0707",
+   "property_address": "1617 SWEETBAY DR TOMS",
+   "property_city": "RIVER",
+   "property_state": "NJ",
+   "property_zip": "08755",
+   "block": "192.42",
+   "lot": "15",
+   "owner_name": "Joan Newman",
+   "owner_resolved": true,
+   "owner_resolution_status": "DEALMACHINE_RESOLVED",
+   "parcel_id": "1508_192.42_15",
+   "parcel_muni": "TOMS RIVER TWP",
+   "parcel_address": "1617 SWEETBAY DRIVE",
+   "land_value": 88000,
+   "improvement_value": 221700,
+   "net_value": 309700,
+   "year_built": 1994,
+   "acreage": 0.132,
+   "dwelling_units": 1,
+   "last_sale_price": 355000,
+   "last_sale_date": "2021-11-11",
+   "prop_class": "2",
+   "dealmachine": {
+    "source": "dealmachine",
+    "scope": "COMMERCIAL_ENRICHMENT_SOURCE",
+    "matched": true,
+    "enrichment_status": "enriched",
+    "matched_by": "apn",
+    "enriched_at": "2026-12-16T17:01:34.763663+00:00",
+    "billing_cycle": "2026-12-07T18:06:43.000Z",
+    "owner_name": "Joan Newman",
+    "owner_names": [
+     "Joan Newman"
+    ],
+    "phones": [
+     "7323597680"
+    ],
+    "emails": [],
+    "contacts": [
+     {
+      "dm_person_id": "per_150384831365",
+      "full_name": "Joan Newman",
+      "first_name": "Joan",
+      "last_name": "Newman",
+      "contact_type": "owner",
+      "is_resident": true,
+      "phones": [
+       {
+        "number": "7323597680",
+        "type": "landline",
+        "do_not_call": true
+       }
+      ],
+      "emails": []
+     }
+    ],
+    "mailing_address": "1617 Sweetbay Dr Toms River, NJ 08755",
+    "property": {
+     "dm_property_id": "prop_86730495",
+     "full_address": "1617 Sweetbay Dr Toms River, NJ 08755",
+     "address": "1617 Sweetbay Dr",
+     "city": "Toms River",
+     "state": "NJ",
+     "zip": "08755",
+     "latitude": 40.030860704,
+     "longitude": -74.19013469,
+     "estimated_value": 466000,
+     "estimated_equity_amount": 161519,
+     "estimated_equity_percentage": 35,
+     "year_built": 1994,
+     "living_area_sqft": 2145,
+     "lot_size_sqft": 5750,
+     "num_bedrooms": 2,
+     "num_bathrooms": 2,
+     "last_sale_date": "2021-12-08",
+     "last_sale_amount": 355000,
+     "total_assessed_value": 309700,
+     "annual_property_tax_amount": 6055,
+     "num_mortgages": 1,
+     "total_original_loan_amount": 337200,
+     "total_estimated_loan_balance": 304481,
+     "owner_occupied": true,
+     "apn": "08-00192-42-00015"
+    },
+    "mortgages": [
+     {
+      "mortgage_number": 1,
+      "id": "11874578278",
+      "transaction_id": "11874578278",
+      "lender_name": "New Jersey Lenders Corp",
+      "is_private_lender": false,
+      "loan_type_id": 20,
+      "loan_type": "New Conventional",
+      "loan_financing_type": "Unknown Financing Type",
+      "loan_amount": 337200,
+      "loan_balance": 304481,
+      "loan_interest_rate": 3.14,
+      "loan_term_months": 360,
+      "loan_start_date": "2021-12-08",
+      "loan_recording_date": "2021-12-08",
+      "loan_due_date": "2051-12-01",
+      "has_adjustable_rate_rider": false,
+      "lien_position": 1,
+      "estimated_payment_amount": 1447.24,
+      "classification": "primary",
+      "classification_label": "Primary mortgage",
+      "classification_reason": "The mortgage record identifies this as lien position 1."
+     }
+    ],
+    "credits": {
+     "properties": 1,
+     "people": 1
+    }
+   },
+   "dm_enrichment_status": "enriched",
+   "enrichment_sources": [
+    "dealmachine"
+   ],
+   "owner_name_source": "dealmachine",
+   "owner_resolution_status_prior": "DANIELS_LAW_REDACTED",
+   "daniels_law_backfilled": true,
+   "owner_occupied": true,
+   "owner_mailing_address": "1617 SWEETBAY DRIVE",
+   "owner_mailing_city": "TOMS RIVER",
+   "owner_mailing_state": "NJ",
+   "owner_mailing_zip": "08755",
+   "absentee": false,
+   "out_of_state": false
+  },
+  {
+   "lead_id": "sheriff_foreclosure:CH_780827",
+   "lead_origin_type": "RECORDED_EVENT",
+   "primary_event_date": "2027-01-05",
+   "scheduled_event_category": "UPCOMING_SALE",
+   "qualification_status": "QUALIFIED",
+   "source_ids": [
+    "sheriff_foreclosure"
+   ],
+   "evidence_ids": [
+    "sheriff_foreclosure:CH_780827"
+   ],
+   "lead_status": "APPROVED_FOR_DASHBOARD",
+   "doc_type": "sheriff_sale_listing",
+   "distress_signal": "foreclosure_sale_scheduled",
+   "chancery_docket": "CH 780827",
+   "plaintiff": "CITIZENS BANK, N.A.",
+   "defendant_name": "DANIEL A. BORRERO, ET AL",
+   "upset_amount": 322048.66,
+   "sale_date": "2027-01-05",
+   "adjournment_date": null,
+   "sheriff_status": null,
+   "attorney_firm": "MCCABE, WEISBERG & CONWAY, LLC",
+   "attorney_phone": "856-858-7080",
+   "property_address": "212 SPRAY ROAD STAFFORD",
+   "property_city": "TWP.",
+   "property_state": "NJ",
+   "property_zip": "08050",
+   "block": "44.174",
+   "lot": "4",
+   "owner_name": null,
+   "owner_resolved": false,
+   "owner_resolution_status": "PARCEL_NOT_JOINED",
+   "parcel_id": null,
+   "parcel_muni": null,
+   "parcel_address": null,
+   "land_value": null,
+   "improvement_value": null,
+   "net_value": null,
+   "year_built": null,
+   "acreage": null,
+   "dwelling_units": null,
+   "last_sale_price": null,
+   "last_sale_date": null,
+   "prop_class": null,
+   "dealmachine": {
+    "source": "dealmachine",
+    "scope": "COMMERCIAL_ENRICHMENT_SOURCE",
+    "matched": false,
+    "enrichment_status": "no_dm_record",
+    "matched_by": "address",
+    "enriched_at": "2026-12-16T17:01:34.763663+00:00",
+    "billing_cycle": "2026-12-07T18:06:43.000Z",
+    "match_failure": {
+     "code": "not_found",
+     "reason": "No matching record found."
+    }
+   },
+   "dm_enrichment_status": "no_dm_record",
+   "enrichment_sources": [
+    "dealmachine"
+   ],
+   "owner_occupied": null,
+   "owner_mailing_address": null,
+   "owner_mailing_city": null,
+   "owner_mailing_state": null,
+   "owner_mailing_zip": null,
+   "absentee": false,
+   "out_of_state": false
+  },
+  {
+   "lead_id": "sheriff_foreclosure:CH_780828",
+   "lead_origin_type": "RECORDED_EVENT",
+   "primary_event_date": "2027-01-05",
+   "scheduled_event_category": "UPCOMING_SALE",
+   "qualification_status": "QUALIFIED",
+   "source_ids": [
+    "sheriff_foreclosure",
+    "njogis_parcels_modiv"
+   ],
+   "evidence_ids": [
+    "sheriff_foreclosure:CH_780828",
+    "njogis_parcels_modiv:1508_540.05_7"
+   ],
+   "lead_status": "APPROVED_FOR_DASHBOARD",
+   "doc_type": "sheriff_sale_listing",
+   "distress_signal": "foreclosure_sale_scheduled",
+   "chancery_docket": "CH 780828",
+   "plaintiff": "WILMINGTON SAVINGS FUND SOCIETY, FS",
+   "defendant_name": "JOHN V. GUISEPPONE, ET ALS",
+   "upset_amount": 540552.31,
+   "sale_date": "2027-01-05",
+   "adjournment_date": null,
+   "sheriff_status": null,
+   "attorney_firm": "MCCALLA RAYMER LEIBERRT PIERCE LLP",
+   "attorney_phone": "732-902-5399",
+   "property_address": "22 CYPRESS ROAD TOMS",
+   "property_city": "RIVER",
+   "property_state": "NJ",
+   "property_zip": "08753",
+   "block": "540.05",
+   "lot": "7",
+   "owner_name": "John Guiseppone",
+   "owner_resolved": true,
+   "owner_resolution_status": "DEALMACHINE_RESOLVED",
+   "parcel_id": "1508_540.05_7",
+   "parcel_muni": "TOMS RIVER TWP",
+   "parcel_address": "22 CYPRESS ROAD",
+   "land_value": 146000,
+   "improvement_value": 329400,
+   "net_value": 475400,
+   "year_built": 1962,
+   "acreage": 0.363,
+   "dwelling_units": 1,
+   "last_sale_price": 435000,
+   "last_sale_date": "2020-10-29",
+   "prop_class": "2",
+   "dealmachine": {
+    "source": "dealmachine",
+    "scope": "COMMERCIAL_ENRICHMENT_SOURCE",
+    "matched": true,
+    "enrichment_status": "enriched",
+    "matched_by": "apn",
+    "enriched_at": "2026-12-16T17:01:34.763663+00:00",
+    "billing_cycle": "2026-12-07T18:06:43.000Z",
+    "owner_name": "John Guiseppone",
+    "owner_names": [
+     "John Guiseppone",
+     "Lauren Guiseppone"
+    ],
+    "phones": [
+     "7189875487",
+     "7183175167",
+     "7322400268",
+     "9174050040"
+    ],
+    "emails": [
+     "JOHNVG1124@GMAIL.COM",
+     "WHITEBOYJOHN1124@YAHOO.COM",
+     "PUMASXCHEER@AOL.COM",
+     "LAURENAUTERII@GMAIL.COM"
+    ],
+    "contacts": [
+     {
+      "dm_person_id": "per_15028132195454",
+      "full_name": "John Guiseppone",
+      "first_name": "John",
+      "last_name": "Guiseppone",
+      "contact_type": "owner",
+      "is_resident": true,
+      "phones": [
+       {
+        "number": "7189875487",
+        "type": "landline",
+        "do_not_call": true
+       },
+       {
+        "number": "7183175167",
+        "type": "landline",
+        "do_not_call": true
+       },
+       {
+        "number": "7322400268",
+        "type": "landline",
+        "do_not_call": false
+       }
+      ],
+      "emails": [
+       "JOHNVG1124@GMAIL.COM",
+       "WHITEBOYJOHN1124@YAHOO.COM"
+      ]
+     },
+     {
+      "dm_person_id": "per_1501161838500",
+      "full_name": "Lauren Guiseppone",
+      "first_name": "Lauren",
+      "last_name": "Guiseppone",
+      "contact_type": "owner",
+      "is_resident": true,
+      "phones": [
+       {
+        "number": "7189875487",
+        "type": "landline",
+        "do_not_call": true
+       },
+       {
+        "number": "7183175167",
+        "type": "landline",
+        "do_not_call": true
+       },
+       {
+        "number": "9174050040",
+        "type": "wireless",
+        "do_not_call": false
+       }
+      ],
+      "emails": [
+       "PUMASXCHEER@AOL.COM",
+       "LAURENAUTERII@GMAIL.COM"
+      ]
+     }
+    ],
+    "mailing_address": "22 Cypress Rd Toms River, NJ 08753",
+    "property": {
+     "dm_property_id": "prop_86777315",
+     "full_address": "22 Cypress Rd Toms River, NJ 08753",
+     "address": "22 Cypress Rd",
+     "city": "Toms River",
+     "state": "NJ",
+     "zip": "08753",
+     "latitude": 39.974938,
+     "longitude": -74.204426,
+     "estimated_value": 689000,
+     "estimated_equity_amount": 562262,
+     "estimated_equity_percentage": 82,
+     "year_built": 1962,
+     "living_area_sqft": 2538,
+     "lot_size_sqft": 15812,
+     "num_bedrooms": 5,
+     "num_bathrooms": 3,
+     "last_sale_date": "2020-12-02",
+     "last_sale_amount": 435000,
+     "total_assessed_value": 475400,
+     "annual_property_tax_amount": 9289,
+     "num_mortgages": 1,
+     "total_original_loan_amount": 128136,
+     "total_estimated_loan_balance": 126738,
+     "owner_occupied": true,
+     "apn": "08-00540-05-00007"
+    },
+    "mortgages": [
+     {
+      "mortgage_number": 1,
+      "id": "21253105105",
+      "transaction_id": "21253105105",
+      "lender_name": "Secretary/Housing & Urban Dev",
+      "is_private_lender": false,
+      "loan_type_id": 12,
+      "loan_type": "FHA",
+      "loan_financing_type": "Unknown Financing Type",
+      "loan_amount": 128136,
+      "loan_balance": 126738,
+      "loan_interest_rate": 7.09,
+      "loan_term_months": 479,
+      "loan_start_date": "2024-07-16",
+      "loan_recording_date": "2024-07-16",
+      "loan_due_date": "2064-07-01",
+      "has_adjustable_rate_rider": false,
+      "lien_position": 1,
+      "estimated_payment_amount": 804.97,
+      "classification": "primary",
+      "classification_label": "Primary mortgage",
+      "classification_reason": "The mortgage record identifies this as lien position 1."
+     }
+    ],
+    "credits": {
+     "properties": 1,
+     "people": 2
+    }
+   },
+   "dm_enrichment_status": "enriched",
+   "enrichment_sources": [
+    "dealmachine"
+   ],
+   "owner_name_source": "dealmachine",
+   "owner_resolution_status_prior": "DANIELS_LAW_REDACTED",
+   "daniels_law_backfilled": true,
+   "owner_occupied": true,
+   "owner_mailing_address": "22 CYPRESS ROAD",
+   "owner_mailing_city": "TOMS RIVER",
+   "owner_mailing_state": "NJ",
+   "owner_mailing_zip": "08753",
+   "absentee": false,
+   "out_of_state": false
+  },
+  {
+   "lead_id": "sheriff_foreclosure:CH_780829",
+   "lead_origin_type": "RECORDED_EVENT",
+   "primary_event_date": "2027-01-05",
+   "scheduled_event_category": "UPCOMING_SALE",
+   "qualification_status": "QUALIFIED",
+   "source_ids": [
+    "sheriff_foreclosure",
+    "njogis_parcels_modiv"
+   ],
+   "evidence_ids": [
+    "sheriff_foreclosure:CH_780829",
+    "njogis_parcels_modiv:1515_1587_1222.02"
+   ],
+   "lead_status": "APPROVED_FOR_DASHBOARD",
+   "doc_type": "sheriff_sale_listing",
+   "distress_signal": "foreclosure_sale_scheduled",
+   "chancery_docket": "CH 780829",
+   "plaintiff": "LEISURE VILLAGE EAST ASSOCIATION, I",
+   "defendant_name": null,
+   "upset_amount": 7136.93,
+   "sale_date": "2027-01-05",
+   "adjournment_date": null,
+   "sheriff_status": null,
+   "attorney_firm": "MCGOVERN LEGAL SERVICES, LLC.",
+   "attorney_phone": "732-246-1221",
+   "property_address": "1222B ARGYLL",
+   "property_city": "LAKEWOOD",
+   "property_state": "NJ",
+   "property_zip": "08701",
+   "block": "1587",
+   "lot": "1222.02",
+   "owner_name": "Alejandro Gabat",
+   "owner_resolved": true,
+   "owner_resolution_status": "DEALMACHINE_RESOLVED",
+   "parcel_id": "1515_1587_1222.02",
+   "parcel_muni": "LAKEWOOD TWP",
+   "parcel_address": "1222B ARGYLL CIRCLE",
+   "land_value": 15000,
+   "improvement_value": 63100,
+   "net_value": 78100,
+   "year_built": 1973,
+   "acreage": 0.0,
+   "dwelling_units": 1,
+   "last_sale_price": 143000,
+   "last_sale_date": "2005-04-29",
+   "prop_class": "2",
+   "dealmachine": {
+    "source": "dealmachine",
+    "scope": "COMMERCIAL_ENRICHMENT_SOURCE",
+    "matched": true,
+    "enrichment_status": "enriched",
+    "matched_by": "apn",
+    "enriched_at": "2026-12-16T17:01:34.763663+00:00",
+    "billing_cycle": "2026-12-07T18:06:43.000Z",
+    "owner_name": "Alejandro Gabat",
+    "owner_names": [
+     "Alejandro Gabat"
+    ],
+    "phones": [
+     "2016589847",
+     "7322028477",
+     "9149682504"
+    ],
+    "emails": [
+     "AGABAT@GMAIL.COM"
+    ],
+    "contacts": [
+     {
+      "dm_person_id": "per_1508701216466",
+      "full_name": "Alejandro Gabat",
+      "first_name": "Alejandro",
+      "last_name": "Gabat",
+      "contact_type": "owner",
+      "is_resident": true,
+      "phones": [
+       {
+        "number": "2016589847",
+        "type": "wireless",
+        "do_not_call": true
+       },
+       {
+        "number": "7322028477",
+        "type": "landline",
+        "do_not_call": false
+       },
+       {
+        "number": "9149682504",
+        "type": "landline",
+        "do_not_call": false
+       }
+      ],
+      "emails": [
+       "AGABAT@GMAIL.COM"
+      ]
+     }
+    ],
+    "mailing_address": "1222B Argyll Cir Lakewood, NJ 08701",
+    "property": {
+     "dm_property_id": "prop_86830943",
+     "full_address": "1222B Argyll Cir Lakewood, NJ 08701",
+     "address": "1222B Argyll Cir",
+     "city": "Lakewood",
+     "state": "NJ",
+     "zip": "08701",
+     "latitude": 40.030962592,
+     "longitude": -74.16323728,
+     "estimated_value": 239000,
+     "estimated_equity_amount": 239000,
+     "estimated_equity_percentage": 100,
+     "year_built": 1973,
+     "living_area_sqft": 982,
+     "lot_size_sqft": 1389,
+     "num_bedrooms": 2,
+     "num_bathrooms": 1,
+     "last_sale_date": "2005-04-29",
+     "last_sale_amount": 143000,
+     "total_assessed_value": 78100,
+     "annual_property_tax_amount": 2020,
+     "num_mortgages": 0,
+     "total_original_loan_amount": 0,
+     "total_estimated_loan_balance": 0,
+     "owner_occupied": true,
+     "apn": "15-01587-0000-01222-02"
+    },
+    "mortgages": [],
+    "credits": {
+     "properties": 1,
+     "people": 1
+    }
+   },
+   "dm_enrichment_status": "enriched",
+   "enrichment_sources": [
+    "dealmachine"
+   ],
+   "owner_name_source": "dealmachine",
+   "owner_resolution_status_prior": "DANIELS_LAW_REDACTED",
+   "daniels_law_backfilled": true,
+   "owner_occupied": true,
+   "owner_mailing_address": "1222B ARGYLL CIRCLE",
+   "owner_mailing_city": "LAKEWOOD",
+   "owner_mailing_state": "NJ",
+   "owner_mailing_zip": "08701",
+   "absentee": false,
+   "out_of_state": false
+  },
+  {
+   "lead_id": "sheriff_foreclosure:CH_780830",
+   "lead_origin_type": "RECORDED_EVENT",
+   "primary_event_date": "2027-01-05",
+   "scheduled_event_category": "UPCOMING_SALE",
+   "qualification_status": "QUALIFIED",
+   "source_ids": [
+    "sheriff_foreclosure"
+   ],
+   "evidence_ids": [
+    "sheriff_foreclosure:CH_780830"
+   ],
+   "lead_status": "APPROVED_FOR_DASHBOARD",
+   "doc_type": "sheriff_sale_listing",
+   "distress_signal": "foreclosure_sale_scheduled",
+   "chancery_docket": "CH 780830",
+   "plaintiff": "WILMINGTON SAVINGS FUND SOCIETY, FS",
+   "defendant_name": "1324 SIXTH LLC, ET ALS",
+   "upset_amount": 463074.04,
+   "sale_date": "2027-01-05",
+   "adjournment_date": null,
+   "sheriff_status": null,
+   "attorney_firm": "FRIEDMAN VARTOLO LLP",
+   "attorney_phone": "212-471-5100",
+   "property_address": "1324 SIXTH AVENUE TOMS",
+   "property_city": "RIVER",
+   "property_state": "NJ",
+   "property_zip": "08757",
+   "block": "1.112",
+   "lot": "15,16,17",
+   "owner_name": null,
+   "owner_resolved": false,
+   "owner_resolution_status": "PARCEL_NOT_JOINED",
+   "parcel_id": null,
+   "parcel_muni": null,
+   "parcel_address": null,
+   "land_value": null,
+   "improvement_value": null,
+   "net_value": null,
+   "year_built": null,
+   "acreage": null,
+   "dwelling_units": null,
+   "last_sale_price": null,
+   "last_sale_date": null,
+   "prop_class": null,
+   "dealmachine": {
+    "source": "dealmachine",
+    "scope": "COMMERCIAL_ENRICHMENT_SOURCE",
+    "matched": false,
+    "enrichment_status": "no_dm_record",
+    "matched_by": "address",
+    "enriched_at": "2026-12-16T17:01:34.763663+00:00",
+    "billing_cycle": "2026-12-07T18:06:43.000Z",
+    "match_failure": {
+     "code": "not_found",
+     "reason": "No matching record found."
+    }
+   },
+   "dm_enrichment_status": "no_dm_record",
+   "enrichment_sources": [
+    "dealmachine"
+   ],
+   "owner_occupied": null,
+   "owner_mailing_address": null,
+   "owner_mailing_city": null,
+   "owner_mailing_state": null,
+   "owner_mailing_zip": null,
+   "absentee": false,
+   "out_of_state": false
+  },
+  {
+   "lead_id": "sheriff_foreclosure:CH_780831",
+   "lead_origin_type": "RECORDED_EVENT",
+   "primary_event_date": "2027-01-05",
+   "scheduled_event_category": "UPCOMING_SALE",
+   "qualification_status": "QUALIFIED",
+   "source_ids": [
+    "sheriff_foreclosure",
+    "njogis_parcels_modiv"
+   ],
+   "evidence_ids": [
+    "sheriff_foreclosure:CH_780831",
+    "njogis_parcels_modiv:1507_159_171"
+   ],
+   "lead_status": "APPROVED_FOR_DASHBOARD",
+   "doc_type": "sheriff_sale_listing",
+   "distress_signal": "foreclosure_sale_scheduled",
+   "chancery_docket": "CH 780831",
+   "plaintiff": "NEWREZ LLC D/B/A SHELLPOINT MORTGAG",
+   "defendant_name": "GEORGIA DUFFY, ET AL",
+   "upset_amount": 146442.9,
+   "sale_date": "2027-01-05",
+   "adjournment_date": null,
+   "sheriff_status": null,
+   "attorney_firm": "HILL WALLACK LLP",
+   "attorney_phone": "609-924-0808",
+   "property_address": "26 WINTERGREEN AVENUE",
+   "property_city": "BRICK",
+   "property_state": "NJ",
+   "property_zip": "08723",
+   "block": "159",
+   "lot": "171",
+   "owner_name": "GEORGIA DUFFY",
+   "owner_resolved": true,
+   "owner_resolution_status": "DEALMACHINE_RESOLVED",
+   "parcel_id": "1507_159_171",
+   "parcel_muni": "BRICK TWP",
+   "parcel_address": "26 WINTERGREEN AVE.",
+   "land_value": 104000,
+   "improvement_value": 116300,
+   "net_value": 220300,
+   "year_built": 1955,
+   "acreage": 0.1607,
+   "dwelling_units": 1,
+   "last_sale_price": 182500,
+   "last_sale_date": "2013-05-31",
+   "prop_class": "2",
+   "dealmachine": {
+    "source": "dealmachine",
+    "scope": "COMMERCIAL_ENRICHMENT_SOURCE",
+    "matched": true,
+    "enrichment_status": "enriched",
+    "matched_by": "apn",
+    "enriched_at": "2026-12-16T17:01:34.763663+00:00",
+    "billing_cycle": "2026-12-07T18:06:43.000Z",
+    "owner_name": "GEORGIA DUFFY",
+    "owner_names": [
+     "GEORGIA DUFFY"
+    ],
+    "phones": [],
+    "emails": [
+     "GDUFF910@GMAIL.COM",
+     "X_ROCKSTAR910@YAHOO.COM",
+     "GEORGIA.DUFFY@IMPACT-XM.COM"
+    ],
+    "contacts": [
+     {
+      "dm_person_id": "per_15054143991",
+      "full_name": "GEORGIA DUFFY",
+      "first_name": "GEORGIA",
+      "last_name": "DUFFY",
+      "contact_type": "owner",
+      "is_resident": false,
+      "phones": [],
+      "emails": [
+       "GDUFF910@GMAIL.COM",
+       "X_ROCKSTAR910@YAHOO.COM",
+       "GEORGIA.DUFFY@IMPACT-XM.COM"
+      ]
+     }
+    ],
+    "mailing_address": "26 Wintergreen Ave Brick, NJ, 08723",
+    "property": {
+     "dm_property_id": "prop_86746604",
+     "full_address": "26 Wintergreen Ave Brick, NJ, 08723",
+     "address": "26 Wintergreen Ave",
+     "city": "Brick",
+     "state": "NJ",
+     "zip": "08723",
+     "latitude": 40.046899,
+     "longitude": -74.107542,
+     "estimated_value": 476000,
+     "estimated_equity_amount": 380563,
+     "estimated_equity_percentage": 81,
+     "year_built": 1955,
+     "living_area_sqft": 1560,
+     "lot_size_sqft": 7000,
+     "num_bedrooms": 3,
+     "num_bathrooms": 2,
+     "last_sale_date": "2013-06-07T00:00:00.000Z",
+     "last_sale_amount": 182500,
+     "total_assessed_value": 220300,
+     "annual_property_tax_amount": 5979,
+     "num_mortgages": 1,
+     "total_original_loan_amount": 136875,
+     "total_estimated_loan_balance": 95437,
+     "owner_occupied": true,
+     "apn": "07-00159-0000-00171"
+    },
+    "mortgages": [
+     {
+      "mortgage_number": 1,
+      "id": "1192533359",
+      "transaction_id": "1192533359",
+      "lender_name": "GREENWAY MORTGAGE FUNDING CORP",
+      "is_private_lender": false,
+      "loan_type_id": 20,
+      "loan_type": "New Conventional",
+      "loan_financing_type": "Unknown Financing Type",
+      "loan_amount": 136875,
+      "loan_balance": 95437,
+      "loan_interest_rate": 3.43,
+      "loan_term_months": 360,
+      "loan_start_date": "2013-06-07T00:00:00.000Z",
+      "loan_recording_date": "2013-06-07T00:00:00.000Z",
+      "loan_due_date": "2043-07-01T00:00:00.000Z",
+      "has_adjustable_rate_rider": false,
+      "lien_position": 1,
+      "estimated_payment_amount": 609.29,
+      "classification": "primary",
+      "classification_label": "Primary mortgage",
+      "classification_reason": "DataTree marks this mortgage as lien position 1."
+     }
+    ],
+    "credits": {
+     "properties": 1,
+     "people": 1
+    }
+   },
+   "dm_enrichment_status": "enriched",
+   "enrichment_sources": [
+    "dealmachine"
+   ],
+   "owner_name_source": "dealmachine",
+   "owner_resolution_status_prior": "DANIELS_LAW_REDACTED",
+   "daniels_law_backfilled": true,
+   "owner_occupied": true,
+   "owner_mailing_address": "26 WINTERGREEN AVE",
+   "owner_mailing_city": "BRICK",
+   "owner_mailing_state": "NJ",
+   "owner_mailing_zip": "08723",
+   "absentee": false,
+   "out_of_state": false
+  },
+  {
+   "lead_id": "sheriff_foreclosure:CH_780832",
+   "lead_origin_type": "RECORDED_EVENT",
+   "primary_event_date": "2027-01-05",
+   "scheduled_event_category": "UPCOMING_SALE",
+   "qualification_status": "QUALIFIED",
+   "source_ids": [
+    "sheriff_foreclosure"
+   ],
+   "evidence_ids": [
+    "sheriff_foreclosure:CH_780832"
+   ],
+   "lead_status": "APPROVED_FOR_DASHBOARD",
+   "doc_type": "sheriff_sale_listing",
+   "distress_signal": "foreclosure_sale_scheduled",
+   "chancery_docket": "CH 780832",
+   "plaintiff": "WILMINGTON SAVINGS FUND SOCIETY, FS",
+   "defendant_name": "ANTHONY RAPISARDI, SR., ET ALS",
+   "upset_amount": 481272.92,
+   "sale_date": "2027-01-05",
+   "adjournment_date": null,
+   "sheriff_status": null,
+   "attorney_firm": "HILL WALLACK LLP",
+   "attorney_phone": "609-924-0808",
+   "property_address": "380 GOLF VIEW DRIVE",
+   "property_city": "TUCKERTON",
+   "property_state": "NJ",
+   "property_zip": "08087",
+   "block": "191.02",
+   "lot": "40",
+   "owner_name": null,
+   "owner_resolved": false,
+   "owner_resolution_status": "PARCEL_NOT_JOINED",
+   "parcel_id": null,
+   "parcel_muni": null,
+   "parcel_address": null,
+   "land_value": null,
+   "improvement_value": null,
+   "net_value": null,
+   "year_built": null,
+   "acreage": null,
+   "dwelling_units": null,
+   "last_sale_price": null,
+   "last_sale_date": null,
+   "prop_class": null,
+   "dealmachine": {
+    "source": "dealmachine",
+    "scope": "COMMERCIAL_ENRICHMENT_SOURCE",
+    "matched": false,
+    "enrichment_status": "no_dm_record",
+    "matched_by": "address",
+    "enriched_at": "2026-12-16T17:01:34.763663+00:00",
+    "billing_cycle": "2026-12-07T18:06:43.000Z",
+    "match_failure": {
+     "code": "not_found",
+     "reason": "No matching record found."
+    }
+   },
+   "dm_enrichment_status": "no_dm_record",
+   "enrichment_sources": [
+    "dealmachine"
+   ],
+   "owner_occupied": null,
+   "owner_mailing_address": null,
+   "owner_mailing_city": null,
+   "owner_mailing_state": null,
+   "owner_mailing_zip": null,
+   "absentee": false,
+   "out_of_state": false
+  },
+  {
+   "lead_id": "sheriff_foreclosure:CH_780833",
+   "lead_origin_type": "RECORDED_EVENT",
+   "primary_event_date": "2027-01-05",
+   "scheduled_event_category": "UPCOMING_SALE",
+   "qualification_status": "QUALIFIED",
+   "source_ids": [
+    "sheriff_foreclosure"
+   ],
+   "evidence_ids": [
+    "sheriff_foreclosure:CH_780833"
+   ],
+   "lead_status": "APPROVED_FOR_DASHBOARD",
+   "doc_type": "sheriff_sale_listing",
+   "distress_signal": "foreclosure_sale_scheduled",
+   "chancery_docket": "CH 780833",
+   "plaintiff": "WILMINGTON SAVINGS FUND SOCIETY, FS",
+   "defendant_name": "LAVINIA RUNYON, ET ALS",
+   "upset_amount": 433067.7,
+   "sale_date": "2027-01-05",
+   "adjournment_date": null,
+   "sheriff_status": null,
+   "attorney_firm": "HILL WALLACK LLP",
+   "attorney_phone": "609-924-0808",
+   "property_address": "1006 ANCHOR WAY LACEY",
+   "property_city": "TOWNSHIP",
+   "property_state": "NJ",
+   "property_zip": "08731",
+   "block": "168",
+   "lot": "16 ADDL 17",
+   "owner_name": null,
+   "owner_resolved": false,
+   "owner_resolution_status": "PARCEL_NOT_JOINED",
+   "parcel_id": null,
+   "parcel_muni": null,
+   "parcel_address": null,
+   "land_value": null,
+   "improvement_value": null,
+   "net_value": null,
+   "year_built": null,
+   "acreage": null,
+   "dwelling_units": null,
+   "last_sale_price": null,
+   "last_sale_date": null,
+   "prop_class": null,
+   "dealmachine": {
+    "source": "dealmachine",
+    "scope": "COMMERCIAL_ENRICHMENT_SOURCE",
+    "matched": false,
+    "enrichment_status": "no_dm_record",
+    "matched_by": "address",
+    "enriched_at": "2026-12-16T17:01:34.763663+00:00",
+    "billing_cycle": "2026-12-07T18:06:43.000Z",
+    "match_failure": {
+     "code": "not_found",
+     "reason": "No matching record found."
+    }
+   },
+   "dm_enrichment_status": "no_dm_record",
+   "enrichment_sources": [
+    "dealmachine"
+   ],
+   "owner_occupied": null,
+   "owner_mailing_address": null,
+   "owner_mailing_city": null,
+   "owner_mailing_state": null,
+   "owner_mailing_zip": null,
+   "absentee": false,
+   "out_of_state": false
+  },
+  {
+   "lead_id": "sheriff_foreclosure:CH_780834",
+   "lead_origin_type": "RECORDED_EVENT",
+   "primary_event_date": "2027-03-02",
+   "scheduled_event_category": "UPCOMING_SALE",
+   "qualification_status": "REVIEW_REQUIRED",
+   "source_ids": [
+    "sheriff_foreclosure",
+    "njogis_parcels_modiv"
+   ],
+   "evidence_ids": [
+    "sheriff_foreclosure:CH_780834",
+    "njogis_parcels_modiv:1531_147.37_307"
+   ],
+   "lead_status": "APPROVED_FOR_DASHBOARD",
+   "doc_type": "sheriff_sale_listing",
+   "distress_signal": "foreclosure_sale_scheduled",
+   "chancery_docket": "CH 780834",
+   "plaintiff": "WILMINGTON SAVINGS FUND SOCIETY, FS",
+   "defendant_name": "PETER J. DEVICO, ETC., ET ALS",
+   "upset_amount": 487422.16,
+   "sale_date": "2027-01-05",
+   "adjournment_date": "2027-03-02",
+   "sheriff_status": "ADJOURNED UNTIL",
+   "attorney_firm": "HILL WALLACK LLP",
+   "attorney_phone": "609-924-0808",
+   "property_address": "12 ANDREW DRIVE",
+   "property_city": "MANAHAWKIN",
+   "property_state": "NJ",
+   "property_zip": "08050",
+   "block": "147.37",
+   "lot": "307",
+   "owner_name": "Peter Devico",
+   "owner_resolved": true,
+   "owner_resolution_status": "DEALMACHINE_RESOLVED",
+   "parcel_id": "1531_147.37_307",
+   "parcel_muni": "STAFFORD TWP",
+   "parcel_address": "12 ANDREW DRIVE",
+   "land_value": 184900,
+   "improvement_value": 185000,
+   "net_value": 369900,
+   "year_built": 1990,
+   "acreage": 0.0,
+   "dwelling_units": 1,
+   "last_sale_price": 281500,
+   "last_sale_date": "2002-04-18",
+   "prop_class": "2",
+   "dealmachine": {
+    "source": "dealmachine",
+    "scope": "COMMERCIAL_ENRICHMENT_SOURCE",
+    "matched": true,
+    "enrichment_status": "enriched",
+    "matched_by": "apn",
+    "enriched_at": "2026-12-16T17:01:34.763663+00:00",
+    "billing_cycle": "2026-12-07T18:06:43.000Z",
+    "owner_name": "Peter Devico",
+    "owner_names": [
+     "Peter Devico",
+     "Lazara Devico"
+    ],
+    "phones": [
+     "9083377799",
+     "6095979764",
+     "9085429688",
+     "6095979776"
+    ],
+    "emails": [
+     "PETERDEVICO1@GMAIL.COM",
+     "PJDEVICO@VERIZON.NET",
+     "BUSTERVICO@AOL.COM",
+     "MARIADEVICO@GMAIL.COM"
+    ],
+    "contacts": [
+     {
+      "dm_person_id": "per_1501433083100",
+      "full_name": "Peter Devico",
+      "first_name": "Peter",
+      "last_name": "Devico",
+      "contact_type": "owner",
+      "is_resident": false,
+      "phones": [
+       {
+        "number": "9083377799",
+        "type": "wireless",
+        "do_not_call": true
+       },
+       {
+        "number": "6095979764",
+        "type": "landline",
+        "do_not_call": false
+       },
+       {
+        "number": "9085429688",
+        "type": "landline",
+        "do_not_call": true
+       }
+      ],
+      "emails": [
+       "PETERDEVICO1@GMAIL.COM",
+       "PJDEVICO@VERIZON.NET",
+       "BUSTERVICO@AOL.COM"
+      ]
+     },
+     {
+      "dm_person_id": "per_15046293590",
+      "full_name": "Lazara Devico",
+      "first_name": "Lazara",
+      "last_name": "Devico",
+      "contact_type": "owner",
+      "is_resident": false,
+      "phones": [
+       {
+        "number": "9085429688",
+        "type": "landline",
+        "do_not_call": true
+       },
+       {
+        "number": "6095979776",
+        "type": "landline",
+        "do_not_call": false
+       },
+       {
+        "number": "6095979764",
+        "type": "landline",
+        "do_not_call": false
+       }
+      ],
+      "emails": [
+       "MARIADEVICO@GMAIL.COM"
+      ]
+     }
+    ],
+    "mailing_address": null,
+    "property": {
+     "dm_property_id": "prop_86917596",
+     "full_address": "12 Andrew Dr Manahawkin, NJ 08050",
+     "address": "12 Andrew Dr",
+     "city": "Manahawkin",
+     "state": "NJ",
+     "zip": "08050",
+     "latitude": 39.659398,
+     "longitude": -74.227237,
+     "estimated_value": 949000,
+     "estimated_equity_amount": 777276,
+     "estimated_equity_percentage": 82,
+     "year_built": 1990,
+     "living_area_sqft": 1726,
+     "lot_size_sqft": 7421,
+     "num_bedrooms": 3,
+     "num_bathrooms": 2,
+     "last_sale_date": "2002-05-23",
+     "last_sale_amount": 281500,
+     "total_assessed_value": 866600,
+     "annual_property_tax_amount": 9702,
+     "num_mortgages": 1,
+     "total_original_loan_amount": 450000,
+     "total_estimated_loan_balance": 171724,
+     "owner_occupied": false,
+     "apn": "31-00147-37-00307"
+    },
+    "mortgages": [
+     {
+      "mortgage_number": 1,
+      "id": "2105045517",
+      "transaction_id": "2105045517",
+      "lender_name": "Suntrust Mortgage INC",
+      "is_private_lender": false,
+      "loan_type_id": 27,
+      "loan_type": "Unknown",
+      "loan_financing_type_id": 1,
+      "loan_financing_type": "Adjustable Rate",
+      "loan_amount": 450000,
+      "loan_balance": 171724,
+      "loan_interest_rate": 1.25,
+      "loan_term_months": 360,
+      "loan_start_date": "2006-08-04",
+      "loan_recording_date": "2006-08-04",
+      "loan_due_date": "2036-08-01",
+      "has_adjustable_rate_rider": true,
+      "lien_position": 1,
+      "estimated_payment_amount": 1499.63,
+      "classification": "primary",
+      "classification_label": "Primary mortgage",
+      "classification_reason": "The mortgage record identifies this as lien position 1."
+     }
+    ],
+    "credits": {
+     "properties": 1,
+     "people": 2
+    }
+   },
+   "dm_enrichment_status": "enriched",
+   "enrichment_sources": [
+    "dealmachine"
+   ],
+   "owner_name_source": "dealmachine",
+   "owner_resolution_status_prior": "DANIELS_LAW_REDACTED",
+   "daniels_law_backfilled": true,
+   "owner_occupied": false,
+   "owner_mailing_address": "2 ALANA DR",
+   "owner_mailing_city": "WARREN",
+   "owner_mailing_state": "NJ",
+   "owner_mailing_zip": "07059",
+   "absentee": true,
+   "out_of_state": false
+  },
+  {
+   "lead_id": "sheriff_foreclosure:CH_780835",
+   "lead_origin_type": "RECORDED_EVENT",
+   "primary_event_date": "2027-01-05",
+   "scheduled_event_category": "UPCOMING_SALE",
+   "qualification_status": "QUALIFIED",
+   "source_ids": [
+    "sheriff_foreclosure",
+    "njogis_parcels_modiv"
+   ],
+   "evidence_ids": [
+    "sheriff_foreclosure:CH_780835",
+    "njogis_parcels_modiv:1507_755_37_C6302"
+   ],
+   "lead_status": "APPROVED_FOR_DASHBOARD",
+   "doc_type": "sheriff_sale_listing",
+   "distress_signal": "foreclosure_sale_scheduled",
+   "chancery_docket": "CH 780835",
+   "plaintiff": "LAUREL BROOK I CONDOMINIUM ASSOCIAT",
+   "defendant_name": "PAUL ANDREJACK",
+   "upset_amount": 21023.53,
+   "sale_date": "2027-01-05",
+   "adjournment_date": null,
+   "sheriff_status": null,
+   "attorney_firm": "GIORDANO, HALLERAN & CIESLA",
+   "attorney_phone": "732-741-3900",
+   "property_address": "432D LAUREL BROOK DRIVE",
+   "property_city": "BRICK",
+   "property_state": "NJ",
+   "property_zip": "08724",
+   "block": "755",
+   "lot": "37, QUAL. C1804",
+   "owner_name": null,
+   "owner_resolved": false,
+   "owner_resolution_status": "DANIELS_LAW_REDACTED",
+   "parcel_id": "1507_755_37_C6302",
+   "parcel_muni": "BRICK TWP",
+   "parcel_address": "450B LAUREL BROOK DR",
+   "land_value": 75000,
+   "improvement_value": 54800,
+   "net_value": 129800,
+   "year_built": 1970,
+   "acreage": 0.1337,
+   "dwelling_units": 1,
+   "last_sale_price": 237000,
+   "last_sale_date": "2006-04-28",
+   "prop_class": "2",
+   "dealmachine": {
+    "source": "dealmachine",
+    "scope": "COMMERCIAL_ENRICHMENT_SOURCE",
+    "matched": true,
+    "enrichment_status": "enriched",
+    "matched_by": "address",
+    "enriched_at": "2026-12-16T17:01:34.763663+00:00",
+    "billing_cycle": "2026-12-07T18:06:43.000Z",
+    "owner_name": null,
+    "owner_names": [],
+    "phones": [],
+    "emails": [],
+    "contacts": [],
+    "mailing_address": "432D Laurel Brook Dr Brick, NJ 08724",
+    "property": {
+     "dm_property_id": "prop_86749756",
+     "full_address": "432D Laurel Brook Dr Brick, NJ 08724",
+     "address": "432D Laurel Brook Dr",
+     "city": "Brick",
+     "state": "NJ",
+     "zip": "08724",
+     "latitude": 40.078646,
+     "longitude": -74.145662,
+     "estimated_value": 312000,
+     "estimated_equity_amount": 158147,
+     "estimated_equity_percentage": 51,
+     "year_built": 1970,
+     "living_area_sqft": 888,
+     "lot_size_sqft": 6016,
+     "num_bedrooms": 1,
+     "num_bathrooms": 2,
+     "last_sale_date": "2006-08-04",
+     "last_sale_amount": 215000,
+     "total_assessed_value": 162500,
+     "annual_property_tax_amount": 4456,
+     "num_mortgages": 4,
+     "total_original_loan_amount": 251516,
+     "total_estimated_loan_balance": 153853,
+     "owner_occupied": true,
+     "apn": "07-00755-0000-00037-0000-C1804"
+    },
+    "mortgages": [
+     {
+      "mortgage_number": 1,
+      "id": "1192540224",
+      "transaction_id": "1192540224",
+      "lender_name": "Oceanfirst Bank",
+      "is_private_lender": false,
+      "loan_type_id": 12,
+      "loan_type": "FHA",
+      "loan_financing_type": "Unknown Financing Type",
+      "loan_amount": 207050,
+      "loan_balance": 115241,
+      "loan_interest_rate": 6.7,
+      "loan_term_months": 360,
+      "loan_start_date": "2006-08-04",
+      "loan_recording_date": "2006-08-04",
+      "loan_due_date": "2036-09-01",
+      "has_adjustable_rate_rider": false,
+      "lien_position": 1,
+      "estimated_payment_amount": 1336.05,
+      "classification": "primary",
+      "classification_label": "Primary mortgage",
+      "classification_reason": "The mortgage record identifies this as lien position 1."
+     },
+     {
+      "mortgage_number": 2,
+      "id": "21269128245",
+      "transaction_id": "21269128245",
+      "lender_name": "Secretary/Housing & Urban Dev",
+      "is_private_lender": false,
+      "loan_type_id": 12,
+      "loan_type": "FHA",
+      "loan_financing_type": "Unknown Financing Type",
+      "loan_amount": 10486,
+      "loan_balance": 10166,
+      "loan_interest_rate": 6.74,
+      "loan_term_months": 212,
+      "loan_start_date": "2025-09-24",
+      "loan_recording_date": "2025-09-24",
+      "loan_due_date": "2043-05-01",
+      "has_adjustable_rate_rider": false,
+      "lien_position": 2,
+      "estimated_payment_amount": 84.74,
+      "classification": "subordinate",
+      "classification_label": "Possible second lien",
+      "classification_reason": "The mortgage record identifies this as lien position 2."
+     },
+     {
+      "mortgage_number": 3,
+      "id": "2106507097",
+      "transaction_id": "2106507097",
+      "lender_name": "Secretary Housing Urban Develo",
+      "is_private_lender": false,
+      "loan_type_id": 12,
+      "loan_type": "FHA",
+      "loan_financing_type": "Unknown Financing Type",
+      "loan_amount": 12326,
+      "loan_balance": 8388,
+      "loan_interest_rate": 3.45,
+      "loan_term_months": 360,
+      "loan_start_date": "2013-07-11",
+      "loan_recording_date": "2013-07-11",
+      "loan_due_date": "2043-05-01",
+      "has_adjustable_rate_rider": false,
+      "lien_position": 3,
+      "estimated_payment_amount": 55.01,
+      "classification": "subordinate",
+      "classification_label": "Possible third lien",
+      "classification_reason": "The mortgage record identifies this as lien position 3."
+     },
+     {
+      "mortgage_number": 4,
+      "id": "21250340737",
+      "transaction_id": "21250340737",
+      "lender_name": "Secretary/Housing & Urban Dev",
+      "is_private_lender": false,
+      "loan_type_id": 12,
+      "loan_type": "FHA",
+      "loan_financing_type": "Unknown Financing Type",
+      "loan_amount": 21654,
+      "loan_balance": 20058,
+      "loan_interest_rate": 6.61,
+      "loan_term_months": 229,
+      "loan_start_date": "2024-03-06",
+      "loan_recording_date": "2024-03-06",
+      "loan_due_date": "2043-05-01",
+      "has_adjustable_rate_rider": false,
+      "lien_position": 4,
+      "estimated_payment_amount": 166.64,
+      "classification": "subordinate",
+      "classification_label": "Possible junior lien",
+      "classification_reason": "The mortgage record identifies this as lien position 4."
+     }
+    ],
+    "credits": {
+     "properties": 1,
+     "people": 0
+    }
+   },
+   "dm_enrichment_status": "enriched",
+   "enrichment_sources": [
+    "dealmachine"
+   ],
+   "owner_occupied": true,
+   "owner_mailing_address": "652 HILLSIDE AVE",
+   "owner_mailing_city": "BRICK",
+   "owner_mailing_state": "NJ",
+   "owner_mailing_zip": "08724",
+   "absentee": false,
+   "out_of_state": false
+  },
+  {
+   "lead_id": "sheriff_foreclosure:CH_780836",
+   "lead_origin_type": "RECORDED_EVENT",
+   "primary_event_date": "2027-01-05",
+   "scheduled_event_category": "UPCOMING_SALE",
+   "qualification_status": "QUALIFIED",
+   "source_ids": [
+    "sheriff_foreclosure"
+   ],
+   "evidence_ids": [
+    "sheriff_foreclosure:CH_780836"
+   ],
+   "lead_status": "APPROVED_FOR_DASHBOARD",
+   "doc_type": "sheriff_sale_listing",
+   "distress_signal": "foreclosure_sale_scheduled",
+   "chancery_docket": "CH 780836",
+   "plaintiff": "SIWELL INC, DBA CAPITAL MORTGAGE SE",
+   "defendant_name": "LYNN DELESKY, ET ALS",
+   "upset_amount": 721731.45,
+   "sale_date": "2027-01-05",
+   "adjournment_date": null,
+   "sheriff_status": null,
+   "attorney_firm": "MCCALLA RAYMER LEIBERRT PIERCE LLP",
+   "attorney_phone": "732-902-5399",
+   "property_address": "155 NATICK TRAIL",
+   "property_city": "BRICK",
+   "property_state": "NJ",
+   "property_zip": "08724",
+   "block": "903.22FKA00",
+   "lot": "21 FKA 00021",
+   "owner_name": null,
+   "owner_resolved": false,
+   "owner_resolution_status": "PARCEL_NOT_JOINED",
+   "parcel_id": null,
+   "parcel_muni": null,
+   "parcel_address": null,
+   "land_value": null,
+   "improvement_value": null,
+   "net_value": null,
+   "year_built": null,
+   "acreage": null,
+   "dwelling_units": null,
+   "last_sale_price": null,
+   "last_sale_date": null,
+   "prop_class": null,
+   "dealmachine": {
+    "source": "dealmachine",
+    "scope": "COMMERCIAL_ENRICHMENT_SOURCE",
+    "matched": true,
+    "enrichment_status": "enriched",
+    "matched_by": "address",
+    "enriched_at": "2026-12-16T17:01:34.763663+00:00",
+    "billing_cycle": "2026-12-07T18:06:43.000Z",
+    "owner_name": null,
+    "owner_names": [],
+    "phones": [],
+    "emails": [],
+    "contacts": [],
+    "mailing_address": null,
+    "property": {
+     "dm_property_id": "prop_86755025",
+     "full_address": "155 Natick Trl Brick, NJ 08724",
+     "address": "155 Natick Trl",
+     "city": "Brick",
+     "state": "NJ",
+     "zip": "08724",
+     "latitude": 40.069747,
+     "longitude": -74.095141,
+     "estimated_value": 707000,
+     "estimated_equity_amount": 707000,
+     "estimated_equity_percentage": 100,
+     "year_built": 1970,
+     "living_area_sqft": 1446,
+     "lot_size_sqft": 10498,
+     "num_bedrooms": 3,
+     "num_bathrooms": 2,
+     "last_sale_date": null,
+     "last_sale_amount": null,
+     "total_assessed_value": 268100,
+     "annual_property_tax_amount": 7351,
+     "num_mortgages": 0,
+     "total_original_loan_amount": 435000,
+     "total_estimated_loan_balance": 0,
+     "owner_occupied": false,
+     "apn": "07-00903-22-00021"
+    },
+    "mortgages": [
+     {
+      "mortgage_number": 1,
+      "id": "2109145816",
+      "transaction_id": "2109145816",
+      "lender_name": "Metlife Home Loans",
+      "is_private_lender": false,
+      "loan_type_id": 32,
+      "loan_type": "Reverse Mortgage",
+      "loan_financing_type_id": 2,
+      "loan_financing_type": "Fixed Rate",
+      "loan_amount": 435000,
+      "loan_interest_rate": 4.86,
+      "loan_term_months": 999,
+      "loan_start_date": "2009-12-03",
+      "loan_recording_date": "2009-12-03",
+      "loan_due_date": "2086-12-08",
+      "has_adjustable_rate_rider": false,
+      "lien_position": 1,
+      "classification": "primary",
+      "classification_label": "Primary mortgage",
+      "classification_reason": "The mortgage record identifies this as lien position 1."
+     }
+    ],
+    "credits": {
+     "properties": 1,
+     "people": 0
+    }
+   },
+   "dm_enrichment_status": "enriched",
+   "enrichment_sources": [
+    "dealmachine"
+   ],
+   "owner_occupied": false,
+   "owner_mailing_address": null,
+   "owner_mailing_city": null,
+   "owner_mailing_state": null,
+   "owner_mailing_zip": null,
+   "absentee": true,
+   "out_of_state": false
+  },
+  {
+   "lead_id": "sheriff_foreclosure:CH_780837",
+   "lead_origin_type": "RECORDED_EVENT",
+   "primary_event_date": "2027-01-05",
+   "scheduled_event_category": "UPCOMING_SALE",
+   "qualification_status": "QUALIFIED",
+   "source_ids": [
+    "sheriff_foreclosure",
+    "njogis_parcels_modiv"
+   ],
+   "evidence_ids": [
+    "sheriff_foreclosure:CH_780837",
+    "njogis_parcels_modiv:1517_285.02_23"
+   ],
+   "lead_status": "APPROVED_FOR_DASHBOARD",
+   "doc_type": "sheriff_sale_listing",
+   "distress_signal": "foreclosure_sale_scheduled",
+   "chancery_docket": "CH 780837",
+   "plaintiff": "MIDFIRST BANK",
+   "defendant_name": "DANIEL P. STEWART, ET ALS",
+   "upset_amount": 234586.5,
+   "sale_date": "2027-01-05",
+   "adjournment_date": null,
+   "sheriff_status": null,
+   "attorney_firm": "KML LAW GROUP, P.C.",
+   "attorney_phone": "215-627-1322",
+   "property_address": "35 FAZIO COURT LITTLE EGG",
+   "property_city": "HARB",
+   "property_state": "NJ",
+   "property_zip": "08087",
+   "block": "285.02",
+   "lot": "23",
+   "owner_name": null,
+   "owner_resolved": false,
+   "owner_resolution_status": "DANIELS_LAW_REDACTED",
+   "parcel_id": "1517_285.02_23",
+   "parcel_muni": "LITTLE EGG HARBOR TWP",
+   "parcel_address": "35 FAZIO COURT",
+   "land_value": 84600,
+   "improvement_value": 104300,
+   "net_value": 188900,
+   "year_built": 1973,
+   "acreage": 0.0,
+   "dwelling_units": 1,
+   "last_sale_price": 1,
+   "last_sale_date": "2013-08-14",
+   "prop_class": "2",
+   "dealmachine": {
+    "source": "dealmachine",
+    "scope": "COMMERCIAL_ENRICHMENT_SOURCE",
+    "matched": true,
+    "enrichment_status": "enriched",
+    "matched_by": "apn",
+    "enriched_at": "2026-12-16T17:01:34.763663+00:00",
+    "billing_cycle": "2026-12-07T18:06:43.000Z",
+    "owner_name": null,
+    "owner_names": [],
+    "phones": [],
+    "emails": [],
+    "contacts": [],
+    "mailing_address": null,
+    "property": {
+     "dm_property_id": "prop_86935183",
+     "full_address": "35 Fazio Ct Little Egg Harbor Twp, NJ 08087",
+     "address": "35 Fazio Ct",
+     "city": "Little Egg Harbor Twp",
+     "state": "NJ",
+     "zip": "08087",
+     "latitude": 39.583111,
+     "longitude": -74.361324,
+     "estimated_value": 425000,
+     "estimated_equity_amount": 237205,
+     "estimated_equity_percentage": 56,
+     "year_built": 1973,
+     "living_area_sqft": 1944,
+     "lot_size_sqft": 9570,
+     "num_bedrooms": 3,
+     "num_bathrooms": 3,
+     "last_sale_date": "2005-11-29",
+     "last_sale_amount": 244500,
+     "total_assessed_value": 188900,
+     "annual_property_tax_amount": 6202,
+     "num_mortgages": 2,
+     "total_original_loan_amount": 277728,
+     "total_estimated_loan_balance": 187795,
+     "owner_occupied": false,
+     "apn": "17-00285-02-00023"
+    },
+    "mortgages": [
+     {
+      "mortgage_number": 1,
+      "id": "2023587236",
+      "transaction_id": "2023587236",
+      "lender_name": "Freedom Mortgage Corp",
+      "is_private_lender": false,
+      "loan_type_id": 12,
+      "loan_type": "FHA",
+      "loan_financing_type": "Unknown Financing Type",
+      "loan_amount": 256886,
+      "loan_balance": 169583,
+      "loan_interest_rate": 3.37,
+      "loan_term_months": 360,
+      "loan_start_date": "2012-12-12",
+      "loan_recording_date": "2012-12-12",
+      "loan_due_date": "2042-12-01",
+      "has_adjustable_rate_rider": false,
+      "lien_position": 1,
+      "estimated_payment_amount": 1134.97,
+      "classification": "primary",
+      "classification_label": "Primary mortgage",
+      "classification_reason": "The mortgage record identifies this as lien position 1."
+     },
+     {
+      "mortgage_number": 2,
+      "id": "21239141207",
+      "transaction_id": "21239141207",
+      "lender_name": "Secretary Of Housing And Urban",
+      "is_private_lender": false,
+      "loan_type_id": 12,
+      "loan_type": "FHA",
+      "loan_financing_type": "Unknown Financing Type",
+      "loan_amount": 20842,
+      "loan_balance": 18212,
+      "loan_interest_rate": 5.7,
+      "loan_term_months": 240,
+      "loan_start_date": "2022-08-11",
+      "loan_recording_date": "2022-08-11",
+      "loan_due_date": "2042-12-01",
+      "has_adjustable_rate_rider": false,
+      "lien_position": 2,
+      "estimated_payment_amount": 145.73,
+      "classification": "subordinate",
+      "classification_label": "Possible second lien",
+      "classification_reason": "The mortgage record identifies this as lien position 2."
+     }
+    ],
+    "credits": {
+     "properties": 1,
+     "people": 0
+    }
+   },
+   "dm_enrichment_status": "enriched",
+   "enrichment_sources": [
+    "dealmachine"
+   ],
+   "owner_occupied": false,
+   "owner_mailing_address": "35 FAZIO CT",
+   "owner_mailing_city": "LITTLE EGG HARBOR",
+   "owner_mailing_state": "NJ",
+   "owner_mailing_zip": "08087",
+   "absentee": true,
+   "out_of_state": false
+  },
+  {
+   "lead_id": "sheriff_foreclosure:CH_780838",
+   "lead_origin_type": "RECORDED_EVENT",
+   "primary_event_date": "2027-01-05",
+   "scheduled_event_category": "UPCOMING_SALE",
+   "qualification_status": "QUALIFIED",
+   "source_ids": [
+    "sheriff_foreclosure",
+    "njogis_parcels_modiv"
+   ],
+   "evidence_ids": [
+    "sheriff_foreclosure:CH_780838",
+    "njogis_parcels_modiv:1530_21.14_5"
+   ],
+   "lead_status": "APPROVED_FOR_DASHBOARD",
+   "doc_type": "sheriff_sale_listing",
+   "distress_signal": "foreclosure_sale_scheduled",
+   "chancery_docket": "CH 780838",
+   "plaintiff": "CARRINGTON MORTGAGE SERVICES, LLC",
+   "defendant_name": "MANUEL LUGO-CLARK, ET ALS",
+   "upset_amount": 149309.74,
+   "sale_date": "2027-01-05",
+   "adjournment_date": null,
+   "sheriff_status": null,
+   "attorney_firm": "MCCALLA RAYMER LEIBERT PIERCE, LLP",
+   "attorney_phone": "732-902-5399",
+   "property_address": null,
+   "property_city": null,
+   "property_state": "NJ",
+   "property_zip": null,
+   "block": "21.14",
+   "lot": "5",
+   "owner_name": "Manuel Lugo Clark",
+   "owner_resolved": true,
+   "owner_resolution_status": "DEALMACHINE_RESOLVED",
+   "parcel_id": "1530_21.14_5",
+   "parcel_muni": "SOUTH TOMS RIVER BORO",
+   "parcel_address": "26 BRANDIES RD",
+   "land_value": 67500,
+   "improvement_value": 114100,
+   "net_value": 181600,
+   "year_built": 1962,
+   "acreage": 0.225,
+   "dwelling_units": 1,
+   "last_sale_price": 140000,
+   "last_sale_date": "2011-11-02",
+   "prop_class": "2",
+   "dealmachine": {
+    "source": "dealmachine",
+    "scope": "COMMERCIAL_ENRICHMENT_SOURCE",
+    "matched": true,
+    "enrichment_status": "enriched",
+    "matched_by": "apn",
+    "enriched_at": "2026-12-16T17:01:34.763663+00:00",
+    "billing_cycle": "2026-12-07T18:06:43.000Z",
+    "owner_name": "Manuel Lugo Clark",
+    "owner_names": [
+     "Manuel Lugo Clark"
+    ],
+    "phones": [
+     "7325817736",
+     "7322442945"
+    ],
+    "emails": [
+     "MLTRS9@AOL.COM",
+     "MANUELLUGOCLARK@GMAIL.COM"
+    ],
+    "contacts": [
+     {
+      "dm_person_id": "per_150342198077",
+      "full_name": "Manuel Lugo Clark",
+      "first_name": "Manuel",
+      "last_name": "Lugo Clark",
+      "contact_type": "owner",
+      "is_resident": true,
+      "phones": [
+       {
+        "number": "7325817736",
+        "type": "wireless",
+        "do_not_call": false
+       },
+       {
+        "number": "7322442945",
+        "type": "landline",
+        "do_not_call": false
+       }
+      ],
+      "emails": [
+       "MLTRS9@AOL.COM",
+       "MANUELLUGOCLARK@GMAIL.COM"
+      ]
+     }
+    ],
+    "mailing_address": "26 Brandies Rd Toms River, NJ 08757",
+    "property": {
+     "dm_property_id": "prop_86959626",
+     "full_address": "26 Brandies Rd Toms River, NJ 08757",
+     "address": "26 Brandies Rd",
+     "city": "Toms River",
+     "state": "NJ",
+     "zip": "08757",
+     "latitude": 39.936178,
+     "longitude": -74.218738,
+     "estimated_value": 428000,
+     "estimated_equity_amount": 309079,
+     "estimated_equity_percentage": 73,
+     "year_built": 1962,
+     "living_area_sqft": 1152,
+     "lot_size_sqft": 9801,
+     "num_bedrooms": 4,
+     "num_bathrooms": 1,
+     "last_sale_date": "2011-11-18",
+     "last_sale_amount": 140000,
+     "total_assessed_value": 181600,
+     "annual_property_tax_amount": 6392,
+     "num_mortgages": 2,
+     "total_original_loan_amount": 176559,
+     "total_estimated_loan_balance": 118921,
+     "owner_occupied": true,
+     "apn": "30-00021-14-00005"
+    },
+    "mortgages": [
+     {
+      "mortgage_number": 1,
+      "id": "1120437936",
+      "transaction_id": "1120437936",
+      "lender_name": "Residential Home Funding Corp",
+      "is_private_lender": false,
+      "loan_type_id": 12,
+      "loan_type": "FHA",
+      "loan_financing_type": "Unknown Financing Type",
+      "loan_amount": 136451,
+      "loan_balance": 89583,
+      "loan_interest_rate": 4.25,
+      "loan_term_months": 360,
+      "loan_start_date": "2011-11-18",
+      "loan_recording_date": "2011-11-18",
+      "loan_due_date": "2041-12-01",
+      "has_adjustable_rate_rider": false,
+      "lien_position": 1,
+      "estimated_payment_amount": 671.26,
+      "classification": "primary",
+      "classification_label": "Primary mortgage",
+      "classification_reason": "The mortgage record identifies this as lien position 1."
+     },
+     {
+      "mortgage_number": 2,
+      "id": "2104194393",
+      "transaction_id": "2104194393",
+      "lender_name": "Secretary Housing Urban Develo",
+      "is_private_lender": false,
+      "loan_type_id": 12,
+      "loan_type": "FHA",
+      "loan_financing_type": "Unknown Financing Type",
+      "loan_amount": 40108,
+      "loan_balance": 29338,
+      "loan_interest_rate": 4.52,
+      "loan_term_months": 360,
+      "loan_start_date": "2014-02-28",
+      "loan_recording_date": "2014-02-28",
+      "loan_due_date": "2044-02-01",
+      "has_adjustable_rate_rider": false,
+      "lien_position": 2,
+      "estimated_payment_amount": 203.7,
+      "classification": "subordinate",
+      "classification_label": "Possible second lien",
+      "classification_reason": "The mortgage record identifies this as lien position 2."
+     }
+    ],
+    "credits": {
+     "properties": 1,
+     "people": 1
+    }
+   },
+   "dm_enrichment_status": "enriched",
+   "enrichment_sources": [
+    "dealmachine"
+   ],
+   "owner_name_source": "dealmachine",
+   "owner_resolution_status_prior": "DANIELS_LAW_REDACTED",
+   "daniels_law_backfilled": true,
+   "owner_occupied": true,
+   "owner_mailing_address": "26 BRANDIES ROAD",
+   "owner_mailing_city": "SOUTH TOMS RIVER",
+   "owner_mailing_state": "NJ",
+   "owner_mailing_zip": "08757",
+   "absentee": false,
+   "out_of_state": false
+  },
+  {
+   "lead_id": "sheriff_foreclosure:CH_780839",
+   "lead_origin_type": "RECORDED_EVENT",
+   "primary_event_date": "2027-01-05",
+   "scheduled_event_category": "UPCOMING_SALE",
+   "qualification_status": "QUALIFIED",
+   "source_ids": [
+    "sheriff_foreclosure",
+    "njogis_parcels_modiv"
+   ],
+   "evidence_ids": [
+    "sheriff_foreclosure:CH_780839",
+    "njogis_parcels_modiv:1515_524.01_90"
+   ],
+   "lead_status": "APPROVED_FOR_DASHBOARD",
+   "doc_type": "sheriff_sale_listing",
+   "distress_signal": "foreclosure_sale_scheduled",
+   "chancery_docket": "CH 780839",
+   "plaintiff": "FIRST ATLANTIC FEDERAL CREDIT UNION",
+   "defendant_name": "KAREN COHEN, ETC., ET ALS",
+   "upset_amount": 430242.41,
+   "sale_date": "2027-01-05",
+   "adjournment_date": null,
+   "sheriff_status": null,
+   "attorney_firm": "MCCABE, WEISBERG & CONWAY, LLC",
+   "attorney_phone": "856-858-7080",
+   "property_address": "32 IVY HILL ROAD",
+   "property_city": "LAKEWOOD",
+   "property_state": "NJ",
+   "property_zip": "08701",
+   "block": "524.01",
+   "lot": "90",
+   "owner_name": "Joseph Cohen",
+   "owner_resolved": true,
+   "owner_resolution_status": "DEALMACHINE_RESOLVED",
+   "parcel_id": "1515_524.01_90",
+   "parcel_muni": "LAKEWOOD TWP",
+   "parcel_address": "32 IVY HILL ROAD",
+   "land_value": 67000,
+   "improvement_value": 199900,
+   "net_value": 266900,
+   "year_built": 1999,
+   "acreage": 0.1434,
+   "dwelling_units": 1,
+   "last_sale_price": 214900,
+   "last_sale_date": "2001-11-21",
+   "prop_class": "2",
+   "dealmachine": {
+    "source": "dealmachine",
+    "scope": "COMMERCIAL_ENRICHMENT_SOURCE",
+    "matched": true,
+    "enrichment_status": "enriched",
+    "matched_by": "apn",
+    "enriched_at": "2026-12-16T17:01:34.763663+00:00",
+    "billing_cycle": "2026-12-07T18:06:43.000Z",
+    "owner_name": "Joseph Cohen",
+    "owner_names": [
+     "Joseph Cohen",
+     "Joseph Cohen"
+    ],
+    "phones": [
+     "7329052641",
+     "7183759644",
+     "7329965950"
+    ],
+    "emails": [
+     "AVRAHAMCOHEN615@GMAIL.COM",
+     "RABBIJCOHEN@GMAIL.COM"
+    ],
+    "contacts": [
+     {
+      "dm_person_id": "per_15055439820",
+      "full_name": "Joseph Cohen",
+      "first_name": "Joseph",
+      "last_name": "Cohen",
+      "contact_type": "owner",
+      "is_resident": true,
+      "phones": [
+       {
+        "number": "7329052641",
+        "type": "landline",
+        "do_not_call": true
+       },
+       {
+        "number": "7183759644",
+        "type": "landline",
+        "do_not_call": true
+       }
+      ],
+      "emails": []
+     },
+     {
+      "dm_person_id": "per_150293373716",
+      "full_name": "Joseph Cohen",
+      "first_name": "Joseph",
+      "last_name": "Cohen",
+      "contact_type": "owner",
+      "is_resident": true,
+      "phones": [
+       {
+        "number": "7329965950",
+        "type": "wireless",
+        "do_not_call": false
+       }
+      ],
+      "emails": [
+       "AVRAHAMCOHEN615@GMAIL.COM",
+       "RABBIJCOHEN@GMAIL.COM"
+      ]
+     }
+    ],
+    "mailing_address": "32 Ivy Hill Rd Lakewood, NJ 08701",
+    "property": {
+     "dm_property_id": "prop_86824065",
+     "full_address": "32 Ivy Hill Rd Lakewood, NJ 08701",
+     "address": "32 Ivy Hill Rd",
+     "city": "Lakewood",
+     "state": "NJ",
+     "zip": "08701",
+     "latitude": 40.0602,
+     "longitude": -74.230207,
+     "estimated_value": 552000,
+     "estimated_equity_amount": 471286,
+     "estimated_equity_percentage": 86,
+     "year_built": 1999,
+     "living_area_sqft": 2074,
+     "lot_size_sqft": 6247,
+     "num_bedrooms": 2,
+     "num_bathrooms": 2,
+     "last_sale_date": "2001-11-28",
+     "last_sale_amount": 214900,
+     "total_assessed_value": 266900,
+     "annual_property_tax_amount": 6905,
+     "num_mortgages": 1,
+     "total_original_loan_amount": 136000,
+     "total_estimated_loan_balance": 80714,
+     "owner_occupied": true,
+     "apn": "15-00524-01-00090"
+    },
+    "mortgages": [
+     {
+      "mortgage_number": 1,
+      "id": "2023534413",
+      "transaction_id": "2023534413",
+      "lender_name": "Sovereign Bank",
+      "is_private_lender": false,
+      "loan_type_id": 11,
+      "loan_type": "Credit Line",
+      "loan_financing_type": "Unknown Financing Type",
+      "loan_amount": 136000,
+      "loan_balance": 80714,
+      "loan_interest_rate": 6.27,
+      "loan_term_months": 360,
+      "loan_start_date": "2008-01-04",
+      "loan_recording_date": "2008-01-04",
+      "loan_due_date": "2037-11-14",
+      "has_adjustable_rate_rider": false,
+      "lien_position": 1,
+      "estimated_payment_amount": 839.15,
+      "classification": "primary",
+      "classification_label": "Primary mortgage",
+      "classification_reason": "The mortgage record identifies this as lien position 1."
+     }
+    ],
+    "credits": {
+     "properties": 1,
+     "people": 2
+    }
+   },
+   "dm_enrichment_status": "enriched",
+   "enrichment_sources": [
+    "dealmachine"
+   ],
+   "owner_name_source": "dealmachine",
+   "owner_resolution_status_prior": "DANIELS_LAW_REDACTED",
+   "daniels_law_backfilled": true,
+   "owner_occupied": true,
+   "owner_mailing_address": "32 IVY HILL ROAD",
+   "owner_mailing_city": "LAKEWOOD",
+   "owner_mailing_state": "NJ",
+   "owner_mailing_zip": "08701",
+   "absentee": false,
+   "out_of_state": false
+  },
+  {
+   "lead_id": "sheriff_foreclosure:CH_780840",
+   "lead_origin_type": "RECORDED_EVENT",
+   "primary_event_date": "2027-01-05",
+   "scheduled_event_category": "UPCOMING_SALE",
+   "qualification_status": "QUALIFIED",
+   "source_ids": [
+    "sheriff_foreclosure",
+    "njogis_parcels_modiv"
+   ],
+   "evidence_ids": [
+    "sheriff_foreclosure:CH_780840",
+    "njogis_parcels_modiv:1501_92.82_7"
+   ],
+   "lead_status": "APPROVED_FOR_DASHBOARD",
+   "doc_type": "sheriff_sale_listing",
+   "distress_signal": "foreclosure_sale_scheduled",
+   "chancery_docket": "CH 780840",
+   "plaintiff": "U.S. BANK TRUST NATIONAL ASSOCIATIO",
+   "defendant_name": "MARK A. STANISH, ETC., ET ALS",
+   "upset_amount": 558908.8,
+   "sale_date": "2027-01-05",
+   "adjournment_date": null,
+   "sheriff_status": null,
+   "attorney_firm": "ROBERTSON ANSCHUTZ SCHNEID CRANE & PARTNERS PLLC.",
+   "attorney_phone": "973-575-0707",
+   "property_address": "9 SAVANNAH DRIVE",
+   "property_city": "BARNEGAT",
+   "property_state": "NJ",
+   "property_zip": "08005",
+   "block": "92.82",
+   "lot": "7",
+   "owner_name": "Mark Stanish",
+   "owner_resolved": true,
+   "owner_resolution_status": "DEALMACHINE_RESOLVED",
+   "parcel_id": "1501_92.82_7",
+   "parcel_muni": "BARNEGAT TWP",
+   "parcel_address": "9 SAVANNAH DR",
+   "land_value": 86000,
+   "improvement_value": 216200,
+   "net_value": 302200,
+   "year_built": 2006,
+   "acreage": 0.2277,
+   "dwelling_units": 1,
+   "last_sale_price": 322417,
+   "last_sale_date": "2005-04-22",
+   "prop_class": "2",
+   "dealmachine": {
+    "source": "dealmachine",
+    "scope": "COMMERCIAL_ENRICHMENT_SOURCE",
+    "matched": true,
+    "enrichment_status": "enriched",
+    "matched_by": "apn",
+    "enriched_at": "2026-12-16T17:01:34.763663+00:00",
+    "billing_cycle": "2026-12-07T18:06:43.000Z",
+    "owner_name": "Mark Stanish",
+    "owner_names": [
+     "Mark Stanish",
+     "Danielle Stanish"
+    ],
+    "phones": [
+     "6096600989",
+     "6096983576",
+     "6097093005"
+    ],
+    "emails": [
+     "DANANDMARK@COMCAST.NET",
+     "DANIELLESTANISH@HOTMAIL.COM",
+     "DANISTANISH@GMAIL.COM",
+     "DAVEJETS80@HOTMAIL.COM"
+    ],
+    "contacts": [
+     {
+      "dm_person_id": "per_150410926381",
+      "full_name": "Mark Stanish",
+      "first_name": "Mark",
+      "last_name": "Stanish",
+      "contact_type": "owner",
+      "is_resident": true,
+      "phones": [
+       {
+        "number": "6096600989",
+        "type": "landline",
+        "do_not_call": true
+       },
+       {
+        "number": "6096983576",
+        "type": "landline",
+        "do_not_call": true
+       }
+      ],
+      "emails": [
+       "DANANDMARK@COMCAST.NET"
+      ]
+     },
+     {
+      "dm_person_id": "per_150884161261",
+      "full_name": "Danielle Stanish",
+      "first_name": "Danielle",
+      "last_name": "Stanish",
+      "contact_type": "owner",
+      "is_resident": true,
+      "phones": [
+       {
+        "number": "6097093005",
+        "type": "wireless",
+        "do_not_call": true
+       },
+       {
+        "number": "6096600989",
+        "type": "landline",
+        "do_not_call": true
+       }
+      ],
+      "emails": [
+       "DANIELLESTANISH@HOTMAIL.COM",
+       "DANISTANISH@GMAIL.COM",
+       "DAVEJETS80@HOTMAIL.COM"
+      ]
+     }
+    ],
+    "mailing_address": "9 Savannah Dr Barnegat, NJ 08005",
+    "property": {
+     "dm_property_id": "prop_86678393",
+     "full_address": "9 Savannah Dr Barnegat, NJ 08005",
+     "address": "9 Savannah Dr",
+     "city": "Barnegat",
+     "state": "NJ",
+     "zip": "08005",
+     "latitude": 39.752703,
+     "longitude": -74.268781,
+     "estimated_value": 675000,
+     "estimated_equity_amount": 442483,
+     "estimated_equity_percentage": 66,
+     "year_built": 2006,
+     "living_area_sqft": 2198,
+     "lot_size_sqft": 9919,
+     "num_bedrooms": 4,
+     "num_bathrooms": 3,
+     "last_sale_date": "2005-04-26",
+     "last_sale_amount": 322417,
+     "total_assessed_value": 302200,
+     "annual_property_tax_amount": 9317,
+     "num_mortgages": 2,
+     "total_original_loan_amount": 394107,
+     "total_estimated_loan_balance": 232517,
+     "owner_occupied": true,
+     "apn": "01-00092-82-00007"
+    },
+    "mortgages": [
+     {
+      "mortgage_number": 1,
+      "id": "2100621892",
+      "transaction_id": "2100621892",
+      "lender_name": "Concord Mortgage Corp",
+      "is_private_lender": false,
+      "loan_type_id": 20,
+      "loan_type": "New Conventional",
+      "loan_financing_type_id": 2,
+      "loan_financing_type": "Fixed Rate",
+      "loan_amount": 340000,
+      "loan_balance": 179625,
+      "loan_interest_rate": 6.25,
+      "loan_term_months": 360,
+      "loan_start_date": "2006-04-19",
+      "loan_recording_date": "2006-04-19",
+      "loan_due_date": "2036-05-01",
+      "has_adjustable_rate_rider": true,
+      "lien_position": 1,
+      "estimated_payment_amount": 2093.44,
+      "classification": "primary",
+      "classification_label": "Primary mortgage",
+      "classification_reason": "The mortgage record identifies this as lien position 1."
+     },
+     {
+      "mortgage_number": 2,
+      "id": "21254237557",
+      "transaction_id": "21254237557",
+      "lender_name": "Nj Hsng & Mtg Finance Agency",
+      "is_private_lender": false,
+      "loan_type_id": 20,
+      "loan_type": "New Conventional",
+      "loan_financing_type": "Unknown Financing Type",
+      "loan_amount": 54107,
+      "loan_balance": 52892,
+      "loan_interest_rate": 6.89,
+      "loan_term_months": 360,
+      "loan_start_date": "2024-09-06",
+      "loan_recording_date": "2024-09-06",
+      "loan_due_date": "2054-09-06",
+      "has_adjustable_rate_rider": false,
+      "lien_position": 2,
+      "estimated_payment_amount": 355.99,
+      "classification": "subordinate",
+      "classification_label": "Possible second lien",
+      "classification_reason": "The mortgage record identifies this as lien position 2."
+     }
+    ],
+    "credits": {
+     "properties": 1,
+     "people": 2
+    }
+   },
+   "dm_enrichment_status": "enriched",
+   "enrichment_sources": [
+    "dealmachine"
+   ],
+   "owner_name_source": "dealmachine",
+   "owner_resolution_status_prior": "DANIELS_LAW_REDACTED",
+   "daniels_law_backfilled": true,
+   "owner_occupied": true,
+   "owner_mailing_address": "9 SAVANNAH DR",
+   "owner_mailing_city": "BARNEGAT",
+   "owner_mailing_state": "NJ",
+   "owner_mailing_zip": "08005",
+   "absentee": false,
+   "out_of_state": false
+  },
+  {
+   "lead_id": "sheriff_foreclosure:CH_780841",
+   "lead_origin_type": "RECORDED_EVENT",
+   "primary_event_date": "2027-01-05",
+   "scheduled_event_category": "UPCOMING_SALE",
+   "qualification_status": "QUALIFIED",
+   "source_ids": [
+    "sheriff_foreclosure",
+    "njogis_parcels_modiv"
+   ],
+   "evidence_ids": [
+    "sheriff_foreclosure:CH_780841",
+    "njogis_parcels_modiv:1508_414.02_3"
+   ],
+   "lead_status": "APPROVED_FOR_DASHBOARD",
+   "doc_type": "sheriff_sale_listing",
+   "distress_signal": "foreclosure_sale_scheduled",
+   "chancery_docket": "CH 780841",
+   "plaintiff": "MIDFIRST BANK",
+   "defendant_name": "BRUCE A. BURDGE, ET ALS",
+   "upset_amount": 114379.73,
+   "sale_date": "2027-01-05",
+   "adjournment_date": null,
+   "sheriff_status": null,
+   "attorney_firm": "KML LAW GROUP, P.C.",
+   "attorney_phone": "215-627-1322",
+   "property_address": "936 INDIAN HILL ROAD TOMS",
+   "property_city": "RIVER",
+   "property_state": "NJ",
+   "property_zip": "08753",
+   "block": "414.02",
+   "lot": "3",
+   "owner_name": "Bruce Burdge",
+   "owner_resolved": true,
+   "owner_resolution_status": "DEALMACHINE_RESOLVED",
+   "parcel_id": "1508_414.02_3",
+   "parcel_muni": "TOMS RIVER TWP",
+   "parcel_address": "936 INDIAN HILL ROAD",
+   "land_value": 94000,
+   "improvement_value": 212900,
+   "net_value": 306900,
+   "year_built": 1966,
+   "acreage": 0.287,
+   "dwelling_units": 1,
+   "last_sale_price": 137000,
+   "last_sale_date": "2014-11-18",
+   "prop_class": "2",
+   "dealmachine": {
+    "source": "dealmachine",
+    "scope": "COMMERCIAL_ENRICHMENT_SOURCE",
+    "matched": true,
+    "enrichment_status": "enriched",
+    "matched_by": "apn",
+    "enriched_at": "2026-12-16T17:01:34.763663+00:00",
+    "billing_cycle": "2026-12-07T18:06:43.000Z",
+    "owner_name": "Bruce Burdge",
+    "owner_names": [
+     "Bruce Burdge"
+    ],
+    "phones": [
+     "7325222981"
+    ],
+    "emails": [],
+    "contacts": [
+     {
+      "dm_person_id": "per_15066575805",
+      "full_name": "Bruce Burdge",
+      "first_name": "Bruce",
+      "last_name": "Burdge",
+      "contact_type": "owner",
+      "is_resident": true,
+      "phones": [
+       {
+        "number": "7325222981",
+        "type": "wireless",
+        "do_not_call": false
+       }
+      ],
+      "emails": []
+     }
+    ],
+    "mailing_address": "936 Indian Hill Rd Toms River, NJ 08753",
+    "property": {
+     "dm_property_id": "prop_86774411",
+     "full_address": "936 Indian Hill Rd Toms River, NJ 08753",
+     "address": "936 Indian Hill Rd",
+     "city": "Toms River",
+     "state": "NJ",
+     "zip": "08753",
+     "latitude": 39.976183171,
+     "longitude": -74.17065496,
+     "estimated_value": 409000,
+     "estimated_equity_amount": 300892,
+     "estimated_equity_percentage": 74,
+     "year_built": 1966,
+     "living_area_sqft": 1022,
+     "lot_size_sqft": 12502,
+     "num_bedrooms": 3,
+     "num_bathrooms": 2,
+     "last_sale_date": "2014-12-03",
+     "last_sale_amount": 137000,
+     "total_assessed_value": 306900,
+     "annual_property_tax_amount": 5997,
+     "num_mortgages": 2,
+     "total_original_loan_amount": 140870,
+     "total_estimated_loan_balance": 108108,
+     "owner_occupied": true,
+     "apn": "08-00414-02-00003"
+    },
+    "mortgages": [
+     {
+      "mortgage_number": 1,
+      "id": "2314804763",
+      "transaction_id": "2314804763",
+      "lender_name": "First Guaranty Mortgage Corp",
+      "is_private_lender": false,
+      "loan_type_id": 12,
+      "loan_type": "FHA",
+      "loan_financing_type": "Unknown Financing Type",
+      "loan_amount": 133841,
+      "loan_balance": 101270,
+      "loan_interest_rate": 3.75,
+      "loan_term_months": 360,
+      "loan_start_date": "2015-12-02",
+      "loan_recording_date": "2015-12-02",
+      "loan_due_date": "2045-12-01",
+      "has_adjustable_rate_rider": false,
+      "lien_position": 1,
+      "estimated_payment_amount": 619.84,
+      "classification": "primary",
+      "classification_label": "Primary mortgage",
+      "classification_reason": "The mortgage record identifies this as lien position 1."
+     },
+     {
+      "mortgage_number": 2,
+      "id": "21269282207",
+      "transaction_id": "21269282207",
+      "lender_name": "Secretary/Housing & Urban Dev",
+      "is_private_lender": false,
+      "loan_type_id": 12,
+      "loan_type": "FHA",
+      "loan_financing_type": "Unknown Financing Type",
+      "loan_amount": 7029,
+      "loan_balance": 6838,
+      "loan_interest_rate": 6.58,
+      "loan_term_months": 240,
+      "loan_start_date": "2025-09-30",
+      "loan_recording_date": "2025-09-30",
+      "loan_due_date": "2045-12-01",
+      "has_adjustable_rate_rider": false,
+      "lien_position": 2,
+      "estimated_payment_amount": 52.74,
+      "classification": "subordinate",
+      "classification_label": "Possible second lien",
+      "classification_reason": "The mortgage record identifies this as lien position 2."
+     }
+    ],
+    "credits": {
+     "properties": 1,
+     "people": 1
+    }
+   },
+   "dm_enrichment_status": "enriched",
+   "enrichment_sources": [
+    "dealmachine"
+   ],
+   "owner_name_source": "dealmachine",
+   "owner_resolution_status_prior": "DANIELS_LAW_REDACTED",
+   "daniels_law_backfilled": true,
+   "owner_occupied": true,
+   "owner_mailing_address": "936 INDIAN HILL ROAD",
+   "owner_mailing_city": "TOMS RIVER",
+   "owner_mailing_state": "NJ",
+   "owner_mailing_zip": "08753",
+   "absentee": false,
+   "out_of_state": false
+  },
+  {
+   "lead_id": "sheriff_foreclosure:CH_780842",
+   "lead_origin_type": "RECORDED_EVENT",
+   "primary_event_date": "2027-01-05",
+   "scheduled_event_category": "UPCOMING_SALE",
+   "qualification_status": "QUALIFIED",
+   "source_ids": [
+    "sheriff_foreclosure",
+    "njogis_parcels_modiv"
+   ],
+   "evidence_ids": [
+    "sheriff_foreclosure:CH_780842",
+    "njogis_parcels_modiv:1517_326.20_4"
+   ],
+   "lead_status": "APPROVED_FOR_DASHBOARD",
+   "doc_type": "sheriff_sale_listing",
+   "distress_signal": "foreclosure_sale_scheduled",
+   "chancery_docket": "CH 780842",
+   "plaintiff": "U.S. BANK TRUST NATIONAL ASSOCIATIO",
+   "defendant_name": "ELIZABETH GIANANTONIO, ETC., ET ALS",
+   "upset_amount": 129755.82,
+   "sale_date": "2027-01-05",
+   "adjournment_date": null,
+   "sheriff_status": null,
+   "attorney_firm": "ROBERTSON ANSCHUTZ SCHNEID CRANE & PARTNERS PLLC.",
+   "attorney_phone": "973-575-0707",
+   "property_address": "8 BRISTOL TER LITTLE EGG",
+   "property_city": "HARB",
+   "property_state": "NJ",
+   "property_zip": "08087",
+   "block": "326.20",
+   "lot": "4",
+   "owner_name": "ELIZABETH GIANANTONIO",
+   "owner_resolved": true,
+   "owner_resolution_status": "DEALMACHINE_RESOLVED",
+   "parcel_id": "1517_326.20_4",
+   "parcel_muni": "LITTLE EGG HARBOR TWP",
+   "parcel_address": "8 BRISTOL TERRACE",
+   "land_value": 66800,
+   "improvement_value": 153000,
+   "net_value": 219800,
+   "year_built": 2002,
+   "acreage": 0.199,
+   "dwelling_units": 1,
+   "last_sale_price": 162254,
+   "last_sale_date": "2002-01-09",
+   "prop_class": "15F",
+   "dealmachine": {
+    "source": "dealmachine",
+    "scope": "COMMERCIAL_ENRICHMENT_SOURCE",
+    "matched": true,
+    "enrichment_status": "enriched",
+    "matched_by": "apn",
+    "enriched_at": "2026-12-16T17:01:34.763663+00:00",
+    "billing_cycle": "2026-12-07T18:06:43.000Z",
+    "owner_name": "ELIZABETH GIANANTONIO",
+    "owner_names": [
+     "ELIZABETH GIANANTONIO"
+    ],
+    "phones": [
+     "6098129881",
+     "6095130277",
+     "6092768180"
+    ],
+    "emails": [
+     "LISAGIAN33@HOTMAIL.COM",
+     "KAYLEEGIAN@HOTMAIL.COM"
+    ],
+    "contacts": [
+     {
+      "dm_person_id": "per_150233101158",
+      "full_name": "ELIZABETH GIANANTONIO",
+      "first_name": "ELIZABETH",
+      "last_name": "GIANANTONIO",
+      "contact_type": "owner",
+      "is_resident": true,
+      "phones": [
+       {
+        "number": "6098129881",
+        "type": "landline",
+        "do_not_call": true
+       },
+       {
+        "number": "6095130277",
+        "type": "wireless",
+        "do_not_call": true
+       },
+       {
+        "number": "6092768180",
+        "type": "wireless",
+        "do_not_call": false
+       }
+      ],
+      "emails": [
+       "LISAGIAN33@HOTMAIL.COM",
+       "KAYLEEGIAN@HOTMAIL.COM"
+      ]
+     }
+    ],
+    "mailing_address": null,
+    "property": {
+     "dm_property_id": "prop_86939176",
+     "full_address": "8 Bristol Ter Little Egg Harbor Twp, NJ, 08087",
+     "address": "8 Bristol Ter",
+     "city": "Little Egg Harbor Twp",
+     "state": "NJ",
+     "zip": "08087",
+     "latitude": 39.573351,
+     "longitude": -74.36205,
+     "estimated_value": 219800,
+     "estimated_equity_amount": 162456,
+     "estimated_equity_percentage": null,
+     "year_built": 2002,
+     "living_area_sqft": 1932,
+     "lot_size_sqft": 8668,
+     "num_bedrooms": 3,
+     "num_bathrooms": 3,
+     "last_sale_date": "2002-02-11T00:00:00.000Z",
+     "last_sale_amount": 162253,
+     "total_assessed_value": 219800,
+     "annual_property_tax_amount": null,
+     "num_mortgages": 1,
+     "total_original_loan_amount": 290573,
+     "total_estimated_loan_balance": 57344,
+     "owner_occupied": false,
+     "apn": "17-00326-20-00004"
+    },
+    "mortgages": [
+     {
+      "mortgage_number": 1,
+      "id": "2023606971",
+      "transaction_id": "2023606971",
+      "lender_name": "WACHOVIA BANK NA",
+      "is_private_lender": false,
+      "loan_type_id": 11,
+      "loan_type": "Credit Line",
+      "loan_financing_type": "Unknown Financing Type",
+      "loan_amount": 95000,
+      "loan_balance": 57344,
+      "loan_interest_rate": 6.3,
+      "loan_term_months": 360,
+      "loan_start_date": "2007-12-31T00:00:00.000Z",
+      "loan_recording_date": "2007-12-31T00:00:00.000Z",
+      "loan_due_date": "2037-12-05T00:00:00.000Z",
+      "has_adjustable_rate_rider": false,
+      "lien_position": 1,
+      "estimated_payment_amount": 588.02,
+      "classification": "primary",
+      "classification_label": "Primary mortgage",
+      "classification_reason": "The mortgage record identifies this as lien position 1."
+     },
+     {
+      "mortgage_number": 2,
+      "id": "219342862",
+      "transaction_id": "219342862",
+      "lender_name": "WELLS FARGO BANK NA",
+      "is_private_lender": false,
+      "loan_type_id": 19,
+      "loan_type": "Mortgage Modification",
+      "loan_financing_type": "Unknown Financing Type",
+      "loan_amount": 94694,
+      "loan_term_months": 180,
+      "loan_start_date": "2023-05-04T00:00:00.000Z",
+      "loan_recording_date": "2023-05-04T00:00:00.000Z",
+      "loan_due_date": "2038-04-21T00:00:00.000Z",
+      "has_adjustable_rate_rider": false,
+      "lien_position": 2,
+      "classification": "subordinate",
+      "classification_label": "Possible second lien",
+      "classification_reason": "The mortgage record identifies this as lien position 2."
+     },
+     {
+      "mortgage_number": 3,
+      "id": "213032548",
+      "transaction_id": "213032548",
+      "lender_name": "WELLS FARGO BANK, NATIONAL ASS",
+      "is_private_lender": false,
+      "loan_type_id": 19,
+      "loan_type": "Mortgage Modification",
+      "loan_financing_type": "Unknown Financing Type",
+      "loan_amount": 100879,
+      "loan_term_months": 478,
+      "loan_start_date": "2023-03-14T00:00:00.000Z",
+      "loan_recording_date": "2023-03-14T00:00:00.000Z",
+      "loan_due_date": "2063-02-01T00:00:00.000Z",
+      "has_adjustable_rate_rider": false,
+      "lien_position": 3,
+      "classification": "subordinate",
+      "classification_label": "Possible third lien",
+      "classification_reason": "The mortgage record identifies this as lien position 3."
+     }
+    ],
+    "credits": {
+     "properties": 1,
+     "people": 1
+    }
+   },
+   "dm_enrichment_status": "enriched",
+   "enrichment_sources": [
+    "dealmachine"
+   ],
+   "owner_name_source": "dealmachine",
+   "owner_resolution_status_prior": "DANIELS_LAW_REDACTED",
+   "daniels_law_backfilled": true,
+   "owner_occupied": false,
+   "owner_mailing_address": "8 BRISTOL TER",
+   "owner_mailing_city": "LITTLE EGG HARBOR",
+   "owner_mailing_state": "NJ",
+   "owner_mailing_zip": "08087",
+   "absentee": true,
+   "out_of_state": false
+  },
+  {
+   "lead_id": "sheriff_foreclosure:CH_780843",
+   "lead_origin_type": "RECORDED_EVENT",
+   "primary_event_date": "2027-01-05",
+   "scheduled_event_category": "UPCOMING_SALE",
+   "qualification_status": "QUALIFIED",
+   "source_ids": [
+    "sheriff_foreclosure",
+    "njogis_parcels_modiv"
+   ],
+   "evidence_ids": [
+    "sheriff_foreclosure:CH_780843",
+    "njogis_parcels_modiv:1508_400.06_16"
+   ],
+   "lead_status": "APPROVED_FOR_DASHBOARD",
+   "doc_type": "sheriff_sale_listing",
+   "distress_signal": "foreclosure_sale_scheduled",
+   "chancery_docket": "CH 780843",
+   "plaintiff": "COMPUTERSHARE DELAWARE TRUST COMPAN",
+   "defendant_name": "CHRISTOPHER S. HAMILTON",
+   "upset_amount": 396168.55,
+   "sale_date": "2027-01-05",
+   "adjournment_date": null,
+   "sheriff_status": null,
+   "attorney_firm": "ROBERTSON ANSCHUTZ SCHNEID CRANE & PARTNERS PLLC.",
+   "attorney_phone": "973-575-0707",
+   "property_address": "786 PINE SHORE TD TOMS",
+   "property_city": "RIVER",
+   "property_state": "NJ",
+   "property_zip": "08753",
+   "block": "400.06",
+   "lot": "16",
+   "owner_name": null,
+   "owner_resolved": false,
+   "owner_resolution_status": "DANIELS_LAW_REDACTED",
+   "parcel_id": "1508_400.06_16",
+   "parcel_muni": "TOMS RIVER TWP",
+   "parcel_address": "786 PINE SHORE ROAD",
+   "land_value": 114000,
+   "improvement_value": 139000,
+   "net_value": 253000,
+   "year_built": 1973,
+   "acreage": 0.2365,
+   "dwelling_units": 1,
+   "last_sale_price": 1,
+   "last_sale_date": "2003-10-11",
+   "prop_class": "2",
+   "dealmachine": {
+    "source": "dealmachine",
+    "scope": "COMMERCIAL_ENRICHMENT_SOURCE",
+    "matched": true,
+    "enrichment_status": "enriched",
+    "matched_by": "apn",
+    "enriched_at": "2026-12-16T17:01:34.763663+00:00",
+    "billing_cycle": "2026-12-07T18:06:43.000Z",
+    "owner_name": null,
+    "owner_names": [],
+    "phones": [],
+    "emails": [],
+    "contacts": [],
+    "mailing_address": null,
+    "property": {
+     "dm_property_id": "prop_86755913",
+     "full_address": "786 Pine Shore Rd Toms River, NJ 08753",
+     "address": "786 Pine Shore Rd",
+     "city": "Toms River",
+     "state": "NJ",
+     "zip": "08753",
+     "latitude": 39.96594,
+     "longitude": -74.134707,
+     "estimated_value": 444000,
+     "estimated_equity_amount": 312245,
+     "estimated_equity_percentage": 71,
+     "year_built": 1973,
+     "living_area_sqft": 1244,
+     "lot_size_sqft": 10302,
+     "num_bedrooms": 3,
+     "num_bathrooms": 1,
+     "last_sale_date": "1999-03-26",
+     "last_sale_amount": 112000,
+     "total_assessed_value": 253000,
+     "annual_property_tax_amount": 4944,
+     "num_mortgages": 1,
+     "total_original_loan_amount": 221624,
+     "total_estimated_loan_balance": 131755,
+     "owner_occupied": false,
+     "apn": "08-00400-06-00016"
+    },
+    "mortgages": [
+     {
+      "mortgage_number": 1,
+      "id": "2106566021",
+      "transaction_id": "2106566021",
+      "lender_name": "Wachovia Bank NA",
+      "is_private_lender": false,
+      "loan_type_id": 27,
+      "loan_type": "Unknown",
+      "loan_financing_type": "Unknown Financing Type",
+      "loan_amount": 221624,
+      "loan_balance": 131755,
+      "loan_interest_rate": 6.3,
+      "loan_term_months": 360,
+      "loan_start_date": "2007-12-19",
+      "loan_recording_date": "2007-12-19",
+      "loan_due_date": "2037-12-19",
+      "has_adjustable_rate_rider": false,
+      "lien_position": 1,
+      "estimated_payment_amount": 1371.79,
+      "classification": "primary",
+      "classification_label": "Primary mortgage",
+      "classification_reason": "The mortgage record identifies this as lien position 1."
+     }
+    ],
+    "credits": {
+     "properties": 1,
+     "people": 0
+    }
+   },
+   "dm_enrichment_status": "enriched",
+   "enrichment_sources": [
+    "dealmachine"
+   ],
+   "owner_occupied": false,
+   "owner_mailing_address": "786 PINE SHORE DRIVE",
+   "owner_mailing_city": "TOMS RIVER,",
+   "owner_mailing_state": "NJ",
+   "owner_mailing_zip": "08753",
+   "absentee": true,
+   "out_of_state": false
+  },
+  {
+   "lead_id": "surrogate_probate:270700",
+   "lead_origin_type": "RECORDED_EVENT",
+   "additional_lead_origin_types": [
+    "OWNER_STATUS"
+   ],
+   "primary_event_date": "2026-12-04",
+   "qualification_status": "REVIEW_REQUIRED",
+   "source_ids": [
+    "surrogate_probate"
+   ],
+   "evidence_ids": [
+    "surrogate_probate:270700"
+   ],
+   "lead_status": "REVIEW_REQUIRED",
+   "doc_type": "probate_filing",
+   "distress_signal": "probate_filing_recent",
+   "probate_docket": "270700",
+   "probate_case_type": "Probate",
+   "filed_date": "2026-12-04",
+   "decedent_name": "Amatucci Ruth S.",
+   "decedent_date_of_birth": "1939-09-04",
+   "decedent_date_of_death": "2026-11-25",
+   "property_city": "Pt.Pleasant",
+   "property_state": "NJ",
+   "owner_name": null,
+   "owner_resolved": false,
+   "owner_resolution_status": "DANIELS_LAW_REDACTED_AND_NO_PROBATE_ADDRESS",
+   "enrichment_join_unavailable": true
+  },
+  {
+   "lead_id": "surrogate_probate:259632",
+   "lead_origin_type": "RECORDED_EVENT",
+   "additional_lead_origin_types": [
+    "OWNER_STATUS"
+   ],
+   "primary_event_date": "2026-12-08",
+   "qualification_status": "REVIEW_REQUIRED",
+   "source_ids": [
+    "surrogate_probate"
+   ],
+   "evidence_ids": [
+    "surrogate_probate:259632"
+   ],
+   "lead_status": "REVIEW_REQUIRED",
+   "doc_type": "probate_filing",
+   "distress_signal": "probate_filing_recent",
+   "probate_docket": "259632",
+   "probate_case_type": "Probate",
+   "filed_date": "2026-12-08",
+   "decedent_name": "Karge Rose",
+   "decedent_date_of_birth": "1934-04-07",
+   "decedent_date_of_death": "2026-11-23",
+   "property_city": "Berkeley",
+   "property_state": "NJ",
+   "owner_name": null,
+   "owner_resolved": false,
+   "owner_resolution_status": "DANIELS_LAW_REDACTED_AND_NO_PROBATE_ADDRESS",
+   "enrichment_join_unavailable": true
+  },
+  {
+   "lead_id": "surrogate_probate:270856",
+   "lead_origin_type": "RECORDED_EVENT",
+   "additional_lead_origin_types": [
+    "OWNER_STATUS"
+   ],
+   "primary_event_date": "2026-12-16",
+   "qualification_status": "REVIEW_REQUIRED",
+   "source_ids": [
+    "surrogate_probate"
+   ],
+   "evidence_ids": [
+    "surrogate_probate:270856"
+   ],
+   "lead_status": "REVIEW_REQUIRED",
+   "doc_type": "probate_filing",
+   "distress_signal": "probate_filing_recent",
+   "probate_docket": "270856",
+   "probate_case_type": "Affidavit Next of Kin",
+   "filed_date": "2026-12-16",
+   "decedent_name": "Carney James L.",
+   "decedent_date_of_birth": "1950-03-19",
+   "decedent_date_of_death": "2026-11-09",
+   "property_city": "Little Egg Harbor Township",
+   "property_state": "NJ",
+   "owner_name": null,
+   "owner_resolved": false,
+   "owner_resolution_status": "DANIELS_LAW_REDACTED_AND_NO_PROBATE_ADDRESS",
+   "enrichment_join_unavailable": true
+  },
+  {
+   "lead_id": "surrogate_probate:270861",
+   "lead_origin_type": "RECORDED_EVENT",
+   "additional_lead_origin_types": [
+    "OWNER_STATUS"
+   ],
+   "primary_event_date": "2026-12-16",
+   "qualification_status": "REVIEW_REQUIRED",
+   "source_ids": [
+    "surrogate_probate"
+   ],
+   "evidence_ids": [
+    "surrogate_probate:270861"
+   ],
+   "lead_status": "REVIEW_REQUIRED",
+   "doc_type": "probate_filing",
+   "distress_signal": "probate_filing_recent",
+   "probate_docket": "270861",
+   "probate_case_type": "Probate",
+   "filed_date": "2026-12-16",
+   "decedent_name": "DeCosta Mary F.",
+   "decedent_date_of_birth": "1952-08-02",
+   "decedent_date_of_death": "2026-12-04",
+   "property_city": "Toms River",
+   "property_state": "NJ",
+   "owner_name": null,
+   "owner_resolved": false,
+   "owner_resolution_status": "DANIELS_LAW_REDACTED_AND_NO_PROBATE_ADDRESS",
+   "enrichment_join_unavailable": true
+  },
+  {
+   "lead_id": "surrogate_probate:270863",
+   "lead_origin_type": "RECORDED_EVENT",
+   "additional_lead_origin_types": [
+    "OWNER_STATUS"
+   ],
+   "primary_event_date": "2026-12-16",
+   "qualification_status": "REVIEW_REQUIRED",
+   "source_ids": [
+    "surrogate_probate"
+   ],
+   "evidence_ids": [
+    "surrogate_probate:270863"
+   ],
+   "lead_status": "REVIEW_REQUIRED",
+   "doc_type": "probate_filing",
+   "distress_signal": "probate_filing_recent",
+   "probate_docket": "270863",
+   "probate_case_type": "Probate",
+   "filed_date": "2026-12-16",
+   "decedent_name": "Ream Neal G.",
+   "decedent_date_of_birth": "1953-12-29",
+   "decedent_date_of_death": "2026-11-22",
+   "property_city": "Beachwood",
+   "property_state": "NJ",
+   "owner_name": null,
+   "owner_resolved": false,
+   "owner_resolution_status": "DANIELS_LAW_REDACTED_AND_NO_PROBATE_ADDRESS",
+   "enrichment_join_unavailable": true
   }
  ],
  "dealmachine_enrichment": {
-  "enriched_at": "2026-12-16T02:11:52.579591+00:00",
+  "enriched_at": "2026-12-16T17:01:34.763663+00:00",
   "scope": "COMMERCIAL_ENRICHMENT_SOURCE",
   "source": "dealmachine",
-  "actionable_targets": 768,
-  "api_calls_this_run": 1,
+  "actionable_targets": 789,
+  "api_calls_this_run": 22,
   "reattached_from_cache": 767,
-  "enriched": 610,
-  "genuine_no_match": 157,
+  "enriched": 627,
+  "genuine_no_match": 161,
   "pending_retry": 0,
-  "owner_names_recovered": 394,
-  "daniels_law_backfilled": 88,
-  "contacts_attached": 580,
-  "phones_attached": 1028,
-  "emails_attached": 990,
+  "owner_names_recovered": 407,
+  "daniels_law_backfilled": 101,
+  "contacts_attached": 599,
+  "phones_attached": 1063,
+  "emails_attached": 1022,
   "credits_before": {
    "included": 100000,
-   "total_available": 31662,
+   "total_available": 31135,
    "total_cap": 100000,
    "base_included": 100000,
    "monthly_credit_grant_cap": 0,
    "monthly_included": 100000,
    "additional_credit_balance": 0,
-   "used": 68338,
-   "remaining": 31662,
-   "monthly_remaining": 31662,
+   "used": 68865,
+   "remaining": 31135,
+   "monthly_remaining": 31135,
    "additional_remaining": 0,
    "overage": 0,
    "pools": {
     "monthly": {
      "included": 100000,
-     "used": 68338,
-     "remaining": 31662
+     "used": 68865,
+     "remaining": 31135
     },
     "additional": {
      "available": 0,
@@ -223073,29 +226560,29 @@
     }
    },
    "breakdown": {
-    "properties": 63271,
-    "people": 5067,
+    "properties": 63485,
+    "people": 5380,
     "companies": 0
    }
   },
   "credits_after": {
    "included": 100000,
-   "total_available": 31662,
+   "total_available": 31103,
    "total_cap": 100000,
    "base_included": 100000,
    "monthly_credit_grant_cap": 0,
    "monthly_included": 100000,
    "additional_credit_balance": 0,
-   "used": 68338,
-   "remaining": 31662,
-   "monthly_remaining": 31662,
+   "used": 68897,
+   "remaining": 31103,
+   "monthly_remaining": 31103,
    "additional_remaining": 0,
    "overage": 0,
    "pools": {
     "monthly": {
      "included": 100000,
-     "used": 68338,
-     "remaining": 31662
+     "used": 68897,
+     "remaining": 31103
     },
     "additional": {
      "available": 0,
@@ -223104,8 +226591,8 @@
     }
    },
    "breakdown": {
-    "properties": 63271,
-    "people": 5067,
+    "properties": 63485,
+    "people": 5380,
     "companies": 0
    }
   }
