@@ -2340,6 +2340,7 @@
     "sheriff_foreclosure:CH_778965",
     "sheriff_foreclosure:CH_779164",
     "sheriff_foreclosure:CH_779224",
+    "sheriff_foreclosure:CH_779531",
     "sheriff_foreclosure:CH_779632",
     "sheriff_foreclosure:CH_779734",
     "sheriff_foreclosure:CH_779761",
@@ -2347,6 +2348,7 @@
     "sheriff_foreclosure:CH_779848",
     "sheriff_foreclosure:CH_780102",
     "sheriff_foreclosure:CH_780230",
+    "sheriff_foreclosure:CH_780275",
     "sheriff_foreclosure:CH_780305",
     "sheriff_foreclosure:CH_780337",
     "sheriff_foreclosure:CH_780364",
@@ -2364,6 +2366,7 @@
     "sheriff_foreclosure:CH_780551",
     "sheriff_foreclosure:CH_780552",
     "sheriff_foreclosure:CH_780589",
+    "sheriff_foreclosure:CH_780594",
     "sheriff_foreclosure:CH_780599",
     "sheriff_foreclosure:CH_780606",
     "sheriff_foreclosure:CH_780608",
@@ -2431,6 +2434,15 @@
     "sheriff_foreclosure:CH_780795",
     "sheriff_foreclosure:CH_780797",
     "sheriff_foreclosure:CH_780798",
-    "sheriff_foreclosure:CH_780807"
+    "sheriff_foreclosure:CH_780807",
+    "sheriff_foreclosure:CH_780828",
+    "sheriff_foreclosure:CH_780829",
+    "sheriff_foreclosure:CH_780831",
+    "sheriff_foreclosure:CH_780834",
+    "sheriff_foreclosure:CH_780838",
+    "sheriff_foreclosure:CH_780839",
+    "sheriff_foreclosure:CH_780840",
+    "sheriff_foreclosure:CH_780841",
+    "sheriff_foreclosure:CH_780842"
   ]
 }

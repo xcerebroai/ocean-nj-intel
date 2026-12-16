@@ -1,4 +1,80 @@
 {
   "mode": "live",
-  "pushed": 0
+  "tag": "Ocean County",
+  "attempted": 12,
+  "pushed": 12,
+  "results": [
+    {
+      "key": "sheriff_foreclosure:CH_779531",
+      "status": 201,
+      "contact_id": "Iiwc75Ye51yzVXdPk6XM",
+      "tagged": true
+    },
+    {
+      "key": "sheriff_foreclosure:CH_780275",
+      "status": 201,
+      "contact_id": "LXgWHd5yx2MGnBxKakE8",
+      "tagged": true
+    },
+    {
+      "key": "sheriff_foreclosure:CH_780594",
+      "status": 201,
+      "contact_id": "62ynGGMpZJg1zbvJgdU2",
+      "tagged": true
+    },
+    {
+      "key": "sheriff_foreclosure:CH_780828",
+      "status": 201,
+      "contact_id": "Njhev81k7EJkMvjRFKFd",
+      "tagged": true
+    },
+    {
+      "key": "sheriff_foreclosure:CH_780829",
+      "status": 201,
+      "contact_id": "B4lTlyn0BVpp7NHeK8lQ",
+      "tagged": true
+    },
+    {
+      "key": "sheriff_foreclosure:CH_780831",
+      "status": 201,
+      "contact_id": "nN63R7eAQVBg77S6seRc",
+      "tagged": true
+    },
+    {
+      "key": "sheriff_foreclosure:CH_780834",
+      "status": 201,
+      "contact_id": "2OXC8TFzv2EChB5bIXU2",
+      "tagged": true
+    },
+    {
+      "key": "sheriff_foreclosure:CH_780838",
+      "status": 201,
+      "contact_id": "FnWzpS5ssjz0eEldhOb6",
+      "tagged": true
+    },
+    {
+      "key": "sheriff_foreclosure:CH_780839",
+      "status": 201,
+      "contact_id": "mdxkyAvLVEmypVT9qBcy",
+      "tagged": true
+    },
+    {
+      "key": "sheriff_foreclosure:CH_780840",
+      "status": 201,
+      "contact_id": "IOf6u3NIl5A2MOjlol1f",
+      "tagged": true
+    },
+    {
+      "key": "sheriff_foreclosure:CH_780841",
+      "status": 201,
+      "contact_id": "pXobUrwgGiGy6hCPl31G",
+      "tagged": true
+    },
+    {
+      "key": "sheriff_foreclosure:CH_780842",
+      "status": 201,
+      "contact_id": "O4K2Oywy1jLsgRRofkd6",
+      "tagged": true
+    }
+  ]
 }
