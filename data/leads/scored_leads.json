@@ -3,7 +3,7 @@
  "county_name": "Ocean County",
  "state_name": "New Jersey",
  "framework_version": "v5.5.0",
- "build_timestamp": "2026-12-19T11:52:47Z",
+ "build_timestamp": "2026-12-20T11:57:07Z",
  "build_mode": "PARTIAL_BUILD",
  "total_leads": 4547,
  "lead_counts_by_signal": {
@@ -59,7 +59,7 @@
     "OWNER_STATUS"
    ],
    "source_role": "BLOCKED_SOURCE",
-   "reported_at": "2026-12-19T11:49:15Z",
+   "reported_at": "2026-12-20T11:55:56Z",
    "v5_5_0_recon_anchor": "runs/ocean_nj/recon/source_of_record_matrix.json#sources"
   },
   {
@@ -76,7 +76,7 @@
     "RECORDED_EVENT"
    ],
    "source_role": "BLOCKED_SOURCE",
-   "reported_at": "2026-12-19T11:49:15Z",
+   "reported_at": "2026-12-20T11:55:56Z",
    "v5_5_0_recon_anchor": "runs/ocean_nj/recon/source_of_record_matrix.json#sources"
   },
   {
@@ -94,7 +94,7 @@
     "TAX_DEFAULT"
    ],
    "source_role": "BLOCKED_SOURCE",
-   "reported_at": "2026-12-19T11:49:15Z",
+   "reported_at": "2026-12-20T11:55:56Z",
    "v5_5_0_recon_anchor": "runs/ocean_nj/recon/source_of_record_matrix.json#sources"
   },
   {
@@ -109,7 +109,7 @@
    ],
    "intended_lead_origins": [],
    "source_role": "BLOCKED_SOURCE",
-   "reported_at": "2026-12-19T11:49:15Z",
+   "reported_at": "2026-12-20T11:55:56Z",
    "v5_5_0_recon_anchor": "runs/ocean_nj/recon/source_of_record_matrix.json#sources"
   }
  ],
@@ -227540,7 +227540,7 @@
   }
  ],
  "dealmachine_enrichment": {
-  "enriched_at": "2026-12-19T11:52:56.521889+00:00",
+  "enriched_at": "2026-12-20T11:57:17.577697+00:00",
   "scope": "COMMERCIAL_ENRICHMENT_SOURCE",
   "source": "dealmachine",
   "actionable_targets": 789,
@@ -227556,22 +227556,22 @@
   "emails_attached": 1022,
   "credits_before": {
    "included": 100000,
-   "total_available": 28427,
+   "total_available": 25465,
    "total_cap": 100000,
    "base_included": 100000,
    "monthly_credit_grant_cap": 0,
    "monthly_included": 100000,
    "additional_credit_balance": 0,
-   "used": 71573,
-   "remaining": 28427,
-   "monthly_remaining": 28427,
+   "used": 74535,
+   "remaining": 25465,
+   "monthly_remaining": 25465,
    "additional_remaining": 0,
    "overage": 0,
    "pools": {
     "monthly": {
      "included": 100000,
-     "used": 71573,
-     "remaining": 28427
+     "used": 74535,
+     "remaining": 25465
     },
     "additional": {
      "available": 0,
@@ -227580,29 +227580,29 @@
     }
    },
    "breakdown": {
-    "properties": 64548,
-    "people": 7025,
+    "properties": 64655,
+    "people": 9880,
     "companies": 0
    }
   },
   "credits_after": {
    "included": 100000,
-   "total_available": 28427,
+   "total_available": 25465,
    "total_cap": 100000,
    "base_included": 100000,
    "monthly_credit_grant_cap": 0,
    "monthly_included": 100000,
    "additional_credit_balance": 0,
-   "used": 71573,
-   "remaining": 28427,
-   "monthly_remaining": 28427,
+   "used": 74535,
+   "remaining": 25465,
+   "monthly_remaining": 25465,
    "additional_remaining": 0,
    "overage": 0,
    "pools": {
     "monthly": {
      "included": 100000,
-     "used": 71573,
-     "remaining": 28427
+     "used": 74535,
+     "remaining": 25465
     },
     "additional": {
      "available": 0,
@@ -227611,8 +227611,8 @@
     }
    },
    "breakdown": {
-    "properties": 64548,
-    "people": 7025,
+    "properties": 64655,
+    "people": 9880,
     "companies": 0
    }
   }
