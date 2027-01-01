@@ -3,13 +3,13 @@
  "county_name": "Ocean County",
  "state_name": "New Jersey",
  "framework_version": "v5.5.0",
- "build_timestamp": "2026-12-31T14:17:26Z",
+ "build_timestamp": "2027-01-01T15:06:24Z",
  "build_mode": "PARTIAL_BUILD",
- "total_leads": 4652,
+ "total_leads": 4661,
  "lead_counts_by_signal": {
   "foreclosure_sale_scheduled": 285,
   "foreclosure_notice_published": 2,
-  "probate_filing_recent": 3861,
+  "probate_filing_recent": 3870,
   "tax_default_brick": 504
  },
  "hls_brick_status": {
@@ -31,7 +31,7 @@
  "tax_board_detail_indexed": 10,
  "lead_counts_by_status": {
   "APPROVED_FOR_DASHBOARD": 595,
-  "REVIEW_REQUIRED": 4057
+  "REVIEW_REQUIRED": 4066
  },
  "parcel_join": {
   "hits": 26,
@@ -59,7 +59,7 @@
     "OWNER_STATUS"
    ],
    "source_role": "BLOCKED_SOURCE",
-   "reported_at": "2026-12-31T14:15:25Z",
+   "reported_at": "2027-01-01T14:49:04Z",
    "v5_5_0_recon_anchor": "runs/ocean_nj/recon/source_of_record_matrix.json#sources"
   },
   {
@@ -76,7 +76,7 @@
     "RECORDED_EVENT"
    ],
    "source_role": "BLOCKED_SOURCE",
-   "reported_at": "2026-12-31T14:15:25Z",
+   "reported_at": "2027-01-01T14:49:04Z",
    "v5_5_0_recon_anchor": "runs/ocean_nj/recon/source_of_record_matrix.json#sources"
   },
   {
@@ -94,7 +94,7 @@
     "TAX_DEFAULT"
    ],
    "source_role": "BLOCKED_SOURCE",
-   "reported_at": "2026-12-31T14:15:25Z",
+   "reported_at": "2027-01-01T14:49:04Z",
    "v5_5_0_recon_anchor": "runs/ocean_nj/recon/source_of_record_matrix.json#sources"
   },
   {
@@ -109,7 +109,7 @@
    ],
    "intended_lead_origins": [],
    "source_role": "BLOCKED_SOURCE",
-   "reported_at": "2026-12-31T14:15:25Z",
+   "reported_at": "2027-01-01T14:49:04Z",
    "v5_5_0_recon_anchor": "runs/ocean_nj/recon/source_of_record_matrix.json#sources"
   }
  ],
@@ -211041,7 +211041,7 @@
    "chancery_docket": "CH 780807",
    "plaintiff": "LAKEVIEW LOAN SERVICING, LLC",
    "defendant_name": "THOMAS J. SCANLON JR, ET ALS",
-   "upset_amount": 317939.25,
+   "upset_amount": 317967.25,
    "sale_date": "2027-01-05",
    "adjournment_date": "2027-02-02",
    "sheriff_status": "ADJOURNED UNTIL",
@@ -230687,10 +230687,280 @@
    "owner_resolved": false,
    "owner_resolution_status": "DANIELS_LAW_REDACTED_AND_NO_PROBATE_ADDRESS",
    "enrichment_join_unavailable": true
+  },
+  {
+   "lead_id": "surrogate_probate:270890",
+   "lead_origin_type": "RECORDED_EVENT",
+   "additional_lead_origin_types": [
+    "OWNER_STATUS"
+   ],
+   "primary_event_date": "2026-12-17",
+   "qualification_status": "REVIEW_REQUIRED",
+   "source_ids": [
+    "surrogate_probate"
+   ],
+   "evidence_ids": [
+    "surrogate_probate:270890"
+   ],
+   "lead_status": "REVIEW_REQUIRED",
+   "doc_type": "probate_filing",
+   "distress_signal": "probate_filing_recent",
+   "probate_docket": "270890",
+   "probate_case_type": "Probate",
+   "filed_date": "2026-12-17",
+   "decedent_name": "Lister Harold",
+   "decedent_date_of_birth": "1943-01-21",
+   "decedent_date_of_death": "2025-02-20",
+   "property_city": "Berkeley",
+   "property_state": "NJ",
+   "owner_name": null,
+   "owner_resolved": false,
+   "owner_resolution_status": "DANIELS_LAW_REDACTED_AND_NO_PROBATE_ADDRESS",
+   "enrichment_join_unavailable": true
+  },
+  {
+   "lead_id": "surrogate_probate:271006",
+   "lead_origin_type": "RECORDED_EVENT",
+   "additional_lead_origin_types": [
+    "OWNER_STATUS"
+   ],
+   "primary_event_date": "2026-12-30",
+   "qualification_status": "REVIEW_REQUIRED",
+   "source_ids": [
+    "surrogate_probate"
+   ],
+   "evidence_ids": [
+    "surrogate_probate:271006"
+   ],
+   "lead_status": "REVIEW_REQUIRED",
+   "doc_type": "probate_filing",
+   "distress_signal": "probate_filing_recent",
+   "probate_docket": "271006",
+   "probate_case_type": "Probate",
+   "filed_date": "2026-12-30",
+   "decedent_name": "Crowe Dominic",
+   "decedent_date_of_birth": "1932-08-14",
+   "decedent_date_of_death": "2023-12-27",
+   "property_city": "Pine Beach",
+   "property_state": "NJ",
+   "owner_name": null,
+   "owner_resolved": false,
+   "owner_resolution_status": "DANIELS_LAW_REDACTED_AND_NO_PROBATE_ADDRESS",
+   "enrichment_join_unavailable": true
+  },
+  {
+   "lead_id": "surrogate_probate:271011",
+   "lead_origin_type": "RECORDED_EVENT",
+   "additional_lead_origin_types": [
+    "OWNER_STATUS"
+   ],
+   "primary_event_date": "2026-12-31",
+   "qualification_status": "REVIEW_REQUIRED",
+   "source_ids": [
+    "surrogate_probate"
+   ],
+   "evidence_ids": [
+    "surrogate_probate:271011"
+   ],
+   "lead_status": "REVIEW_REQUIRED",
+   "doc_type": "probate_filing",
+   "distress_signal": "probate_filing_recent",
+   "probate_docket": "271011",
+   "probate_case_type": "Probate",
+   "filed_date": "2026-12-31",
+   "decedent_name": "Ormando James John",
+   "decedent_date_of_birth": "1946-08-11",
+   "decedent_date_of_death": "2026-10-29",
+   "property_city": "Berkeley",
+   "property_state": "NJ",
+   "owner_name": null,
+   "owner_resolved": false,
+   "owner_resolution_status": "DANIELS_LAW_REDACTED_AND_NO_PROBATE_ADDRESS",
+   "enrichment_join_unavailable": true
+  },
+  {
+   "lead_id": "surrogate_probate:271013",
+   "lead_origin_type": "RECORDED_EVENT",
+   "additional_lead_origin_types": [
+    "OWNER_STATUS"
+   ],
+   "primary_event_date": "2026-12-31",
+   "qualification_status": "REVIEW_REQUIRED",
+   "source_ids": [
+    "surrogate_probate"
+   ],
+   "evidence_ids": [
+    "surrogate_probate:271013"
+   ],
+   "lead_status": "REVIEW_REQUIRED",
+   "doc_type": "probate_filing",
+   "distress_signal": "probate_filing_recent",
+   "probate_docket": "271013",
+   "probate_case_type": "Probate",
+   "filed_date": "2026-12-31",
+   "decedent_name": "Ravese Verna L.",
+   "decedent_date_of_birth": "1937-08-01",
+   "decedent_date_of_death": "2026-12-13",
+   "property_city": "Berkeley",
+   "property_state": "NJ",
+   "owner_name": null,
+   "owner_resolved": false,
+   "owner_resolution_status": "DANIELS_LAW_REDACTED_AND_NO_PROBATE_ADDRESS",
+   "enrichment_join_unavailable": true
+  },
+  {
+   "lead_id": "surrogate_probate:271014",
+   "lead_origin_type": "RECORDED_EVENT",
+   "additional_lead_origin_types": [
+    "OWNER_STATUS"
+   ],
+   "primary_event_date": "2026-12-31",
+   "qualification_status": "REVIEW_REQUIRED",
+   "source_ids": [
+    "surrogate_probate"
+   ],
+   "evidence_ids": [
+    "surrogate_probate:271014"
+   ],
+   "lead_status": "REVIEW_REQUIRED",
+   "doc_type": "probate_filing",
+   "distress_signal": "probate_filing_recent",
+   "probate_docket": "271014",
+   "probate_case_type": "Probate",
+   "filed_date": "2026-12-31",
+   "decedent_name": "Atwell Ann M.",
+   "decedent_date_of_birth": "1941-05-20",
+   "decedent_date_of_death": "2026-12-20",
+   "property_city": "Manchester",
+   "property_state": "NJ",
+   "owner_name": null,
+   "owner_resolved": false,
+   "owner_resolution_status": "DANIELS_LAW_REDACTED_AND_NO_PROBATE_ADDRESS",
+   "enrichment_join_unavailable": true
+  },
+  {
+   "lead_id": "surrogate_probate:271015",
+   "lead_origin_type": "RECORDED_EVENT",
+   "additional_lead_origin_types": [
+    "OWNER_STATUS"
+   ],
+   "primary_event_date": "2026-12-31",
+   "qualification_status": "REVIEW_REQUIRED",
+   "source_ids": [
+    "surrogate_probate"
+   ],
+   "evidence_ids": [
+    "surrogate_probate:271015"
+   ],
+   "lead_status": "REVIEW_REQUIRED",
+   "doc_type": "probate_filing",
+   "distress_signal": "probate_filing_recent",
+   "probate_docket": "271015",
+   "probate_case_type": "Affidavit Next of Kin",
+   "filed_date": "2026-12-31",
+   "decedent_name": "Bongiovanni Jeanette",
+   "decedent_date_of_birth": "1926-07-08",
+   "decedent_date_of_death": "2021-07-03",
+   "property_city": "Toms River",
+   "property_state": "NJ",
+   "owner_name": null,
+   "owner_resolved": false,
+   "owner_resolution_status": "DANIELS_LAW_REDACTED_AND_NO_PROBATE_ADDRESS",
+   "enrichment_join_unavailable": true
+  },
+  {
+   "lead_id": "surrogate_probate:271019",
+   "lead_origin_type": "RECORDED_EVENT",
+   "additional_lead_origin_types": [
+    "OWNER_STATUS"
+   ],
+   "primary_event_date": "2026-12-31",
+   "qualification_status": "REVIEW_REQUIRED",
+   "source_ids": [
+    "surrogate_probate"
+   ],
+   "evidence_ids": [
+    "surrogate_probate:271019"
+   ],
+   "lead_status": "REVIEW_REQUIRED",
+   "doc_type": "probate_filing",
+   "distress_signal": "probate_filing_recent",
+   "probate_docket": "271019",
+   "probate_case_type": "Caveats",
+   "filed_date": "2026-12-31",
+   "decedent_name": "Kaminski  Alexander  D.",
+   "decedent_date_of_birth": null,
+   "decedent_date_of_death": "2026-12-23",
+   "property_city": "Brick",
+   "property_state": "NJ",
+   "owner_name": null,
+   "owner_resolved": false,
+   "owner_resolution_status": "DANIELS_LAW_REDACTED_AND_NO_PROBATE_ADDRESS",
+   "enrichment_join_unavailable": true
+  },
+  {
+   "lead_id": "surrogate_probate:271020",
+   "lead_origin_type": "RECORDED_EVENT",
+   "additional_lead_origin_types": [
+    "OWNER_STATUS"
+   ],
+   "primary_event_date": "2026-12-31",
+   "qualification_status": "REVIEW_REQUIRED",
+   "source_ids": [
+    "surrogate_probate"
+   ],
+   "evidence_ids": [
+    "surrogate_probate:271020"
+   ],
+   "lead_status": "REVIEW_REQUIRED",
+   "doc_type": "probate_filing",
+   "distress_signal": "probate_filing_recent",
+   "probate_docket": "271020",
+   "probate_case_type": "Affidavit Next of Kin",
+   "filed_date": "2026-12-31",
+   "decedent_name": "Carty Gina Ann",
+   "decedent_date_of_birth": "1969-08-02",
+   "decedent_date_of_death": "2026-12-03",
+   "property_city": "Berkeley",
+   "property_state": "NJ",
+   "owner_name": null,
+   "owner_resolved": false,
+   "owner_resolution_status": "DANIELS_LAW_REDACTED_AND_NO_PROBATE_ADDRESS",
+   "enrichment_join_unavailable": true
+  },
+  {
+   "lead_id": "surrogate_probate:271021",
+   "lead_origin_type": "RECORDED_EVENT",
+   "additional_lead_origin_types": [
+    "OWNER_STATUS"
+   ],
+   "primary_event_date": "2026-12-31",
+   "qualification_status": "REVIEW_REQUIRED",
+   "source_ids": [
+    "surrogate_probate"
+   ],
+   "evidence_ids": [
+    "surrogate_probate:271021"
+   ],
+   "lead_status": "REVIEW_REQUIRED",
+   "doc_type": "probate_filing",
+   "distress_signal": "probate_filing_recent",
+   "probate_docket": "271021",
+   "probate_case_type": "Affidavit Next of Kin",
+   "filed_date": "2026-12-31",
+   "decedent_name": "Boyle Patrice E.",
+   "decedent_date_of_birth": "1951-02-23",
+   "decedent_date_of_death": "2026-12-01",
+   "property_city": "Toms River",
+   "property_state": "NJ",
+   "owner_name": null,
+   "owner_resolved": false,
+   "owner_resolution_status": "DANIELS_LAW_REDACTED_AND_NO_PROBATE_ADDRESS",
+   "enrichment_join_unavailable": true
   }
  ],
  "dealmachine_enrichment": {
-  "enriched_at": "2026-12-31T14:17:36.287648+00:00",
+  "enriched_at": "2027-01-01T15:06:33.652305+00:00",
   "scope": "COMMERCIAL_ENRICHMENT_SOURCE",
   "source": "dealmachine",
   "actionable_targets": 789,
@@ -230706,22 +230976,22 @@
   "emails_attached": 1022,
   "credits_before": {
    "included": 100000,
-   "total_available": 1943,
+   "total_available": 1628,
    "total_cap": 100000,
    "base_included": 100000,
    "monthly_credit_grant_cap": 0,
    "monthly_included": 100000,
    "additional_credit_balance": 0,
-   "used": 98057,
-   "remaining": 1943,
-   "monthly_remaining": 1943,
+   "used": 98372,
+   "remaining": 1628,
+   "monthly_remaining": 1628,
    "additional_remaining": 0,
    "overage": 0,
    "pools": {
     "monthly": {
      "included": 100000,
-     "used": 98057,
-     "remaining": 1943
+     "used": 98372,
+     "remaining": 1628
     },
     "additional": {
      "available": 0,
@@ -230730,29 +231000,29 @@
     }
    },
    "breakdown": {
-    "properties": 75275,
-    "people": 22782,
+    "properties": 75418,
+    "people": 22954,
     "companies": 0
    }
   },
   "credits_after": {
    "included": 100000,
-   "total_available": 1943,
+   "total_available": 1628,
    "total_cap": 100000,
    "base_included": 100000,
    "monthly_credit_grant_cap": 0,
    "monthly_included": 100000,
    "additional_credit_balance": 0,
-   "used": 98057,
-   "remaining": 1943,
-   "monthly_remaining": 1943,
+   "used": 98372,
+   "remaining": 1628,
+   "monthly_remaining": 1628,
    "additional_remaining": 0,
    "overage": 0,
    "pools": {
     "monthly": {
      "included": 100000,
-     "used": 98057,
-     "remaining": 1943
+     "used": 98372,
+     "remaining": 1628
     },
     "additional": {
      "available": 0,
@@ -230761,8 +231031,8 @@
     }
    },
    "breakdown": {
-    "properties": 75275,
-    "people": 22782,
+    "properties": 75418,
+    "people": 22954,
     "companies": 0
    }
   }
